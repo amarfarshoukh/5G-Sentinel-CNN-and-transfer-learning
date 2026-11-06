@@ -1,0 +1,10 @@
+# Day 1 — WALDO dataset audit only (no TensorFlow needed yet)
+# Install with the SAME interpreter selected as the VS Code/Jupyter kernel:
+# python -m pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.1
+Pillow>=10.0
+matplotlib>=3.8
+scikit-image>=0.22
+ipykernel>=6.29
+jupyter>=1.0

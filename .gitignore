@@ -1,0 +1,16 @@
+# Dataset
+data/*
+!data/*.zip
+!data/.gitkeep
+data/waldo_dataset/
+neu_4f234r19m.zip
+# Python
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Model outputs
+models/
+checkpoints/
