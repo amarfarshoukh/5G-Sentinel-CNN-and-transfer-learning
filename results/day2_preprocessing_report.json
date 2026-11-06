@@ -47,5 +47,46 @@
     "224x224 selection was based on reconstruction quality, not model performance.",
     "The held-out test split must not be used for model tuning."
   ],
+  "data_integrity_audit": {
+    "rows_examined": 1151,
+    "critical_issues": 0,
+    "unusual_dimensions_review_only": 1,
+    "metadata_missing_values": {
+      "id": 0,
+      "image_relpath": 0,
+      "xml_relpath": 0,
+      "has_5g": 0,
+      "image_hash": 0,
+      "split": 0
+    },
+    "data_quality_csv": "results/day2_data_quality_audit.csv"
+  },
+  "outlier_screening": {
+    "threshold_source": "training split only; per-feature 1st and 99th percentiles",
+    "thresholds": {
+      "mean_grayscale_0_255": {
+        "p01": 164.88551025390626,
+        "p99": 187.68472412109378
+      },
+      "std_grayscale_0_255": {
+        "p01": 2.3027534008026125,
+        "p99": 5.316611862182618
+      },
+      "entropy_bits": {
+        "p01": 3.1073611984945755,
+        "p99": 4.181023032139384
+      }
+    },
+    "training_images_flagged_for_review": 45,
+    "images_removed": 0,
+    "training_flags_csv": "results/day2_training_outlier_flags.csv"
+  },
+  "augmentation": {
+    "implemented": true,
+    "enabled_by_default": false,
+    "eligible_split": "train only",
+    "operations": "gain +/-2% and Gaussian noise std 0.005 in CNN [0,1] space",
+    "warning": "colormap encodes spectral content; enable only after validating effects on validation metrics"
+  },
   "next": "Day 3: train a small baseline CNN on train, select changes on val"
 }
