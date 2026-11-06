@@ -1,0 +1,51 @@
+{
+  "project": "5G Sentinel",
+  "dataset": "WALDO",
+  "task": "binary image classification: 5G absent (0) versus present (1)",
+  "unique_images": 1151,
+  "original_images": 1229,
+  "exact_duplicates_removed": 78,
+  "split_seed": 42,
+  "split_rule": "stratified random train/val/test, 70/15/15; manifest reused on later runs",
+  "split_counts": {
+    "train": {
+      "total": 805,
+      "class_0_5g_absent": 197,
+      "class_1_5g_present": 608
+    },
+    "val": {
+      "total": 173,
+      "class_0_5g_absent": 42,
+      "class_1_5g_present": 131
+    },
+    "test": {
+      "total": 173,
+      "class_0_5g_absent": 43,
+      "class_1_5g_present": 130
+    }
+  },
+  "manifest_path": "results/day2_split_manifest.csv",
+  "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+  "image_size": [
+    224,
+    224
+  ],
+  "channels": "RGB",
+  "resize_method": "Pillow LANCZOS direct resizing",
+  "normalization": {
+    "cnn": "float32 RGB / 255.0",
+    "mobilenetv2": "float32 RGB / 127.5 - 1.0 (same behavior as MobileNetV2 preprocess_input)"
+  },
+  "class_weights_from_train_only": {
+    "0": 2.0431472081218276,
+    "1": 0.6620065789473685
+  },
+  "leakage_check": "Exact pixel hashes do not cross splits; generation-group independence not established",
+  "warnings": [
+    "XML source folders are not verified independent recording/generation IDs.",
+    "High image IDs are concentrated in class 1; check for dataset-specific shortcuts.",
+    "224x224 selection was based on reconstruction quality, not model performance.",
+    "The held-out test split must not be used for model tuning."
+  ],
+  "next": "Day 3: train a small baseline CNN on train, select changes on val"
+}
