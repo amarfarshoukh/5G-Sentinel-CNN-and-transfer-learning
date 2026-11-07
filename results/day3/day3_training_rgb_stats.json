@@ -1,0 +1,19 @@
+{
+  "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+  "image_size": [
+    224,
+    224
+  ],
+  "source": "training images ONLY, resized uint8 RGB divided by 255",
+  "normalization": "(RGB/255 - train_mean) / train_std",
+  "channel_mean": [
+    0.7035924196243286,
+    0.7657454609870911,
+    0.2506439685821533
+  ],
+  "channel_std": [
+    0.13498222827911377,
+    0.01967441290616989,
+    0.05911461263895035
+  ]
+}

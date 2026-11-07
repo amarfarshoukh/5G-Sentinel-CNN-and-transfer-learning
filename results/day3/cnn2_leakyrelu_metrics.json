@@ -1,0 +1,74 @@
+{
+  "run_key": "a7e8ac492afa8a6cbbae8c387fe37fb266a7c49777f6f167aacb7d4cb58ca1a9",
+  "run_info": {
+    "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+    "training_stats": {
+      "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+      "image_size": [
+        224,
+        224
+      ],
+      "source": "training images ONLY, resized uint8 RGB divided by 255",
+      "normalization": "(RGB/255 - train_mean) / train_std",
+      "channel_mean": [
+        0.7035924196243286,
+        0.7657454609870911,
+        0.2506439685821533
+      ],
+      "channel_std": [
+        0.13498222827911377,
+        0.01967441290616989,
+        0.05911461263895035
+      ]
+    },
+    "architecture_sha256": "ed2cb52c30baad645828cc28c7a7ad1a6dc2f512df77e102f06df1ec9b0602fd",
+    "config": {
+      "name": "cnn2_leakyrelu",
+      "reference": "cnn1_baseline_relu",
+      "change": "Only activation: LeakyReLU",
+      "filters": [
+        16,
+        32
+      ],
+      "activation": "leaky_relu",
+      "use_batchnorm": false,
+      "dropout_rate": 0.0
+    },
+    "hyperparameters": {
+      "seed": 42,
+      "batch_size": 16,
+      "max_epochs": 20,
+      "learning_rate": 0.001,
+      "early_stop_patience": 4,
+      "class_weights": {
+        "0": 2.0431472081218276,
+        "1": 0.6620065789473685
+      },
+      "augmentation": false
+    },
+    "tensorflow_version": "2.19.0"
+  },
+  "scores": {
+    "val_accuracy": 0.8208092485549133,
+    "val_precision_5g": 0.8125,
+    "val_recall_5g": 0.9923664122137404,
+    "val_recall_no5g": 0.2857142857142857,
+    "val_f1_5g": 0.8934707903780069,
+    "val_macro_f1": 0.6649172133708217,
+    "val_balanced_accuracy": 0.6390403489640131,
+    "val_average_precision_5g": 0.8617623433551226,
+    "tn": 12,
+    "fp": 30,
+    "fn": 1,
+    "tp": 130,
+    "model": "cnn2_leakyrelu",
+    "reference": "cnn1_baseline_relu",
+    "change": "Only activation: LeakyReLU",
+    "parameters": 7265,
+    "epochs_trained": 5,
+    "best_val_loss_epoch": 1,
+    "best_val_loss": 0.6074632406234741,
+    "training_seconds": 21.5,
+    "checkpoint": "results/day3/checkpoints/cnn2_leakyrelu.keras"
+  }
+}

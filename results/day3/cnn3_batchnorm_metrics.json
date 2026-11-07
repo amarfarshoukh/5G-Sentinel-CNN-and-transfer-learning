@@ -1,0 +1,74 @@
+{
+  "run_key": "f5fd310904484ceb5df3bba971fad31553e622083de04bee415739ed8999b9b8",
+  "run_info": {
+    "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+    "training_stats": {
+      "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+      "image_size": [
+        224,
+        224
+      ],
+      "source": "training images ONLY, resized uint8 RGB divided by 255",
+      "normalization": "(RGB/255 - train_mean) / train_std",
+      "channel_mean": [
+        0.7035924196243286,
+        0.7657454609870911,
+        0.2506439685821533
+      ],
+      "channel_std": [
+        0.13498222827911377,
+        0.01967441290616989,
+        0.05911461263895035
+      ]
+    },
+    "architecture_sha256": "f326291a70d0500521c80bfc64ef0e6ad0d19d0883221c72ddea32b0fbc51943",
+    "config": {
+      "name": "cnn3_batchnorm",
+      "reference": "cnn1_baseline_relu",
+      "change": "Only BatchNormalization added",
+      "filters": [
+        16,
+        32
+      ],
+      "activation": "relu",
+      "use_batchnorm": true,
+      "dropout_rate": 0.0
+    },
+    "hyperparameters": {
+      "seed": 42,
+      "batch_size": 16,
+      "max_epochs": 20,
+      "learning_rate": 0.001,
+      "early_stop_patience": 4,
+      "class_weights": {
+        "0": 2.0431472081218276,
+        "1": 0.6620065789473685
+      },
+      "augmentation": false
+    },
+    "tensorflow_version": "2.19.0"
+  },
+  "scores": {
+    "val_accuracy": 0.6416184971098265,
+    "val_precision_5g": 0.8053097345132744,
+    "val_recall_5g": 0.6946564885496184,
+    "val_recall_no5g": 0.47619047619047616,
+    "val_f1_5g": 0.7459016393442623,
+    "val_macro_f1": 0.5690292510446802,
+    "val_balanced_accuracy": 0.5854234823700473,
+    "val_average_precision_5g": 0.863742255462526,
+    "tn": 20,
+    "fp": 22,
+    "fn": 40,
+    "tp": 91,
+    "model": "cnn3_batchnorm",
+    "reference": "cnn1_baseline_relu",
+    "change": "Only BatchNormalization added",
+    "parameters": 7457,
+    "epochs_trained": 6,
+    "best_val_loss_epoch": 2,
+    "best_val_loss": 0.6096155643463135,
+    "training_seconds": 58.5,
+    "checkpoint": "results/day3/checkpoints/cnn3_batchnorm.keras"
+  }
+}

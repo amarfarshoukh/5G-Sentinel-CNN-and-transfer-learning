@@ -1,0 +1,75 @@
+{
+  "run_key": "d1b886f73db9b5c5bee95e20b5dec9bd9226d461b0dd5a0844bdabd9ded7b0c1",
+  "run_info": {
+    "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+    "training_stats": {
+      "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+      "image_size": [
+        224,
+        224
+      ],
+      "source": "training images ONLY, resized uint8 RGB divided by 255",
+      "normalization": "(RGB/255 - train_mean) / train_std",
+      "channel_mean": [
+        0.7035924196243286,
+        0.7657454609870911,
+        0.2506439685821533
+      ],
+      "channel_std": [
+        0.13498222827911377,
+        0.01967441290616989,
+        0.05911461263895035
+      ]
+    },
+    "architecture_sha256": "e2af1ded6f0abf3f00b6f349633b16f9346699253e8389cdde126da31199660c",
+    "config": {
+      "name": "cnn5_deeper_dropout",
+      "reference": "cnn4_deeper",
+      "change": "Only Dropout(0.30) added",
+      "filters": [
+        16,
+        32,
+        64
+      ],
+      "activation": "relu",
+      "use_batchnorm": false,
+      "dropout_rate": 0.3
+    },
+    "hyperparameters": {
+      "seed": 42,
+      "batch_size": 16,
+      "max_epochs": 20,
+      "learning_rate": 0.001,
+      "early_stop_patience": 4,
+      "class_weights": {
+        "0": 2.0431472081218276,
+        "1": 0.6620065789473685
+      },
+      "augmentation": false
+    },
+    "tensorflow_version": "2.19.0"
+  },
+  "scores": {
+    "val_accuracy": 0.7861271676300579,
+    "val_precision_5g": 0.7797619047619048,
+    "val_recall_5g": 1.0,
+    "val_recall_no5g": 0.11904761904761904,
+    "val_f1_5g": 0.8762541806020067,
+    "val_macro_f1": 0.5445100690244076,
+    "val_balanced_accuracy": 0.5595238095238095,
+    "val_average_precision_5g": 0.8495099858217676,
+    "tn": 5,
+    "fp": 37,
+    "fn": 0,
+    "tp": 131,
+    "model": "cnn5_deeper_dropout",
+    "reference": "cnn4_deeper",
+    "change": "Only Dropout(0.30) added",
+    "parameters": 27809,
+    "epochs_trained": 5,
+    "best_val_loss_epoch": 1,
+    "best_val_loss": 0.647578239440918,
+    "training_seconds": 25.4,
+    "checkpoint": "results/day3/checkpoints/cnn5_deeper_dropout.keras"
+  }
+}

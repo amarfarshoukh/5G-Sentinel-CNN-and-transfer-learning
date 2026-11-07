@@ -1,0 +1,75 @@
+{
+  "run_key": "ce29bfc79643e5c9a665e6346cba2d3a9bdcb92d66224241cc1e1ceb81874e3c",
+  "run_info": {
+    "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+    "training_stats": {
+      "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+      "image_size": [
+        224,
+        224
+      ],
+      "source": "training images ONLY, resized uint8 RGB divided by 255",
+      "normalization": "(RGB/255 - train_mean) / train_std",
+      "channel_mean": [
+        0.7035924196243286,
+        0.7657454609870911,
+        0.2506439685821533
+      ],
+      "channel_std": [
+        0.13498222827911377,
+        0.01967441290616989,
+        0.05911461263895035
+      ]
+    },
+    "architecture_sha256": "47eaacadd0cf3a738b68e8e2564ea3c45bdf46389aa9d62d14187d8a62616627",
+    "config": {
+      "name": "cnn4_deeper",
+      "reference": "cnn1_baseline_relu",
+      "change": "Only one extra Conv(64)+Pool block",
+      "filters": [
+        16,
+        32,
+        64
+      ],
+      "activation": "relu",
+      "use_batchnorm": false,
+      "dropout_rate": 0.0
+    },
+    "hyperparameters": {
+      "seed": 42,
+      "batch_size": 16,
+      "max_epochs": 20,
+      "learning_rate": 0.001,
+      "early_stop_patience": 4,
+      "class_weights": {
+        "0": 2.0431472081218276,
+        "1": 0.6620065789473685
+      },
+      "augmentation": false
+    },
+    "tensorflow_version": "2.19.0"
+  },
+  "scores": {
+    "val_accuracy": 0.7456647398843931,
+    "val_precision_5g": 0.8129496402877698,
+    "val_recall_5g": 0.8625954198473282,
+    "val_recall_no5g": 0.38095238095238093,
+    "val_f1_5g": 0.837037037037037,
+    "val_macro_f1": 0.6290448343079922,
+    "val_balanced_accuracy": 0.6217739003998546,
+    "val_average_precision_5g": 0.8638143642548497,
+    "tn": 16,
+    "fp": 26,
+    "fn": 18,
+    "tp": 113,
+    "model": "cnn4_deeper",
+    "reference": "cnn1_baseline_relu",
+    "change": "Only one extra Conv(64)+Pool block",
+    "parameters": 27809,
+    "epochs_trained": 5,
+    "best_val_loss_epoch": 1,
+    "best_val_loss": 0.6100539565086365,
+    "training_seconds": 26.0,
+    "checkpoint": "results/day3/checkpoints/cnn4_deeper.keras"
+  }
+}
