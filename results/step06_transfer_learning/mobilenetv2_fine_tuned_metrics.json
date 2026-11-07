@@ -1,0 +1,47 @@
+{
+  "recipe_key": "b413d3a591bb686cea6024b67fa0a7c901d71cfadc27a38c4271e22aae620690",
+  "recipe": {
+    "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+    "image_size": [
+      224,
+      224
+    ],
+    "seed": 42,
+    "batch_size": 16,
+    "tf_version": "2.19.0",
+    "weights_source": "ImageNet / Keras MobileNetV2 (include_top=False, alpha=1.0)",
+    "input_preprocessing": "raw RGB uint8 -> Rescaling(1/127.5, offset=-1) in saved model",
+    "class_weights_train_only": {
+      "0": 2.0431472081218276,
+      "1": 0.6620065789473685
+    },
+    "head_dropout": 0.25,
+    "patience": 4,
+    "augmentation": "none",
+    "stage": "fine_tuned",
+    "frozen_recipe_key": "aa5d9ef2421272d575fb8fea762ce2d23164e123191c20f1ec1f83175707a168",
+    "learning_rate": 1e-05,
+    "epoch_limit": 10,
+    "unfreeze_top_n_layers": 30,
+    "batchnorm_frozen": true,
+    "backbone_forward_training": false
+  },
+  "stage": "fine_tuned",
+  "validation_at_0_50": {
+    "val_accuracy": 0.976878612716763,
+    "val_macro_f1": 0.9680339985218034,
+    "val_balanced_accuracy": 0.9604689203925845,
+    "val_precision_5g": 0.9774436090225563,
+    "val_recall_5g": 0.9923664122137404,
+    "val_recall_no5g": 0.9285714285714286,
+    "tn": 39,
+    "fp": 3,
+    "fn": 1,
+    "tp": 130
+  },
+  "epochs_trained": 10,
+  "best_val_loss": 0.08109844475984573,
+  "training_seconds": 151.2639993999619,
+  "checkpoint": "results/step06_transfer_learning/checkpoints/mobilenetv2_fine_tuned.keras",
+  "test_set_used": false
+}

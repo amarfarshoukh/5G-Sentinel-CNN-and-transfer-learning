@@ -1,0 +1,69 @@
+{
+  "project": "5G Sentinel",
+  "stage": "Day 4 hyperparameter tuning",
+  "dataset": "WALDO",
+  "task": "5G absent (0) vs 5G present (1)",
+  "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+  "image_size": [
+    224,
+    224
+  ],
+  "cnn_preprocessing": "(RGB/255 - train_channel_mean) / train_channel_std",
+  "rgb_stats_file": "results/day3/day3_training_rgb_stats.json",
+  "checkpoint": "results/day4/checkpoints/t01_adam_1e3.keras",
+  "selected_trial": "t01_adam_1e3",
+  "selected_hyperparameters": {
+    "name": "t01_adam_1e3",
+    "reference": "Day 3 leaky baseline",
+    "change": "Reference: Adam LR=0.001",
+    "optimizer": "adam",
+    "lr": 0.001,
+    "batch_size": 16,
+    "dropout": 0.0,
+    "max_epochs": 30
+  },
+  "selected_validation_threshold": 0.5,
+  "architecture": "Day 3 two-block LeakyReLU custom CNN",
+  "selection_rule": "Rank trials by macro-F1 at threshold 0.5; then balanced accuracy, no-5G recall, val loss",
+  "threshold_rule": "Select validation macro-F1 over thresholds 0.25 to 0.75 step 0.05 (secondary tuning)",
+  "validation_metrics_at_0_5": {
+    "val_accuracy": 0.8208092485549133,
+    "val_precision_5g": 0.8125,
+    "val_recall_5g": 0.9923664122137404,
+    "val_recall_no5g": 0.2857142857142857,
+    "val_f1_5g": 0.8934707903780069,
+    "val_macro_f1": 0.6649172133708217,
+    "val_balanced_accuracy": 0.6390403489640131,
+    "val_average_precision_5g": 0.8617623433551226,
+    "tn": 12,
+    "fp": 30,
+    "fn": 1,
+    "tp": 130
+  },
+  "validation_metrics_at_selected_threshold": {
+    "val_accuracy": 0.8208092485549133,
+    "val_precision_5g": 0.8125,
+    "val_recall_5g": 0.9923664122137404,
+    "val_recall_no5g": 0.2857142857142857,
+    "val_f1_5g": 0.8934707903780069,
+    "val_macro_f1": 0.6649172133708217,
+    "val_balanced_accuracy": 0.6390403489640131,
+    "val_average_precision_5g": 0.8617623433551226,
+    "tn": 12,
+    "fp": 30,
+    "fn": 1,
+    "tp": 130
+  },
+  "completed_trials": 8,
+  "planned_trials": 8,
+  "results_csv": "results/day4/day4_hyperparameter_results.csv",
+  "threshold_csv": "results/day4/day4_validation_thresholds.csv",
+  "day3_reference_model": "cnn2_leakyrelu",
+  "day3_reference_macro_f1": 0.6649172133708217,
+  "test_set_used": false,
+  "limitations": [
+    "Val set has only 42 negative examples; threshold tuning on the same validation set can overfit.",
+    "Original image-generation/capture independence has not been established.",
+    "This classifies annotated 5G-signal presence, not spectrum anomalies or real deployment performance."
+  ]
+}

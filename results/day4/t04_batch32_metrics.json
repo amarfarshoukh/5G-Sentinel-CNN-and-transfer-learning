@@ -1,0 +1,75 @@
+{
+  "run_key": "a1315830b7ba10fbd348e5a38bd20e057033a896842707f8c555a346cde5b6a1",
+  "recipe": {
+    "split_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+    "rgb_stats": {
+      "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+      "image_size": [
+        224,
+        224
+      ],
+      "source": "training images ONLY, resized uint8 RGB divided by 255",
+      "normalization": "(RGB/255 - train_mean) / train_std",
+      "channel_mean": [
+        0.7035924196243286,
+        0.7657454609870911,
+        0.2506439685821533
+      ],
+      "channel_std": [
+        0.13498222827911377,
+        0.01967441290616989,
+        0.05911461263895035
+      ]
+    },
+    "architecture_sha256": "ed2cb52c30baad645828cc28c7a7ad1a6dc2f512df77e102f06df1ec9b0602fd",
+    "trial": {
+      "name": "t04_batch32",
+      "reference": "t02_adam_3e4",
+      "change": "Increase batch size to 32",
+      "optimizer": "adam",
+      "lr": 0.0003,
+      "batch_size": 32,
+      "dropout": 0.0,
+      "max_epochs": 30
+    },
+    "seed": 42,
+    "patience": 6,
+    "class_weights": {
+      "0": 2.0431472081218276,
+      "1": 0.6620065789473685
+    },
+    "tf_version": "2.19.0",
+    "input_pixels": "224x224 LANCZOS RGB; Z-score training-only",
+    "augmentation": false,
+    "checkpoint_monitor": "val_loss"
+  },
+  "scores": {
+    "val_accuracy": 0.6994219653179191,
+    "val_precision_5g": 0.8110236220472441,
+    "val_recall_5g": 0.7862595419847328,
+    "val_recall_no5g": 0.42857142857142855,
+    "val_f1_5g": 0.7984496124031008,
+    "val_macro_f1": 0.6037702607470049,
+    "val_balanced_accuracy": 0.6074154852780806,
+    "val_average_precision_5g": 0.8615987726338132,
+    "tn": 18,
+    "fp": 24,
+    "fn": 28,
+    "tp": 103,
+    "trial": "t04_batch32",
+    "reference": "t02_adam_3e4",
+    "change": "Increase batch size to 32",
+    "optimizer": "adam",
+    "lr": 0.0003,
+    "batch_size": 32,
+    "dropout": 0.0,
+    "max_epochs": 30,
+    "parameters": 7265,
+    "epochs_trained": 12,
+    "best_val_loss_epoch": 6,
+    "best_val_loss": 0.6479322910308838,
+    "training_seconds": 46.4,
+    "checkpoint": "results/day4/checkpoints/t04_batch32.keras",
+    "threshold": 0.5
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "run_key": "005b5f8ee900abccdb047a63438c1a62ef7c875d7afd9cf26aa591cdfd101e72",
+  "recipe": {
+    "split_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+    "rgb_stats": {
+      "manifest_sha256": "ce94e2725f33bdf371e9199c5a9a886a26fcbe4befe01afd85213cfead969e08",
+      "image_size": [
+        224,
+        224
+      ],
+      "source": "training images ONLY, resized uint8 RGB divided by 255",
+      "normalization": "(RGB/255 - train_mean) / train_std",
+      "channel_mean": [
+        0.7035924196243286,
+        0.7657454609870911,
+        0.2506439685821533
+      ],
+      "channel_std": [
+        0.13498222827911377,
+        0.01967441290616989,
+        0.05911461263895035
+      ]
+    },
+    "architecture_sha256": "ed2cb52c30baad645828cc28c7a7ad1a6dc2f512df77e102f06df1ec9b0602fd",
+    "trial": {
+      "name": "t03_adam_1e4",
+      "reference": "t02_adam_3e4",
+      "change": "Lower learning rate to 0.0001",
+      "optimizer": "adam",
+      "lr": 0.0001,
+      "batch_size": 16,
+      "dropout": 0.0,
+      "max_epochs": 30
+    },
+    "seed": 42,
+    "patience": 6,
+    "class_weights": {
+      "0": 2.0431472081218276,
+      "1": 0.6620065789473685
+    },
+    "tf_version": "2.19.0",
+    "input_pixels": "224x224 LANCZOS RGB; Z-score training-only",
+    "augmentation": false,
+    "checkpoint_monitor": "val_loss"
+  },
+  "scores": {
+    "val_accuracy": 0.6416184971098265,
+    "val_precision_5g": 0.7948717948717948,
+    "val_recall_5g": 0.7099236641221374,
+    "val_recall_no5g": 0.42857142857142855,
+    "val_f1_5g": 0.75,
+    "val_macro_f1": 0.5586734693877551,
+    "val_balanced_accuracy": 0.569247546346783,
+    "val_average_precision_5g": 0.8585059803591972,
+    "tn": 18,
+    "fp": 24,
+    "fn": 38,
+    "tp": 93,
+    "trial": "t03_adam_1e4",
+    "reference": "t02_adam_3e4",
+    "change": "Lower learning rate to 0.0001",
+    "optimizer": "adam",
+    "lr": 0.0001,
+    "batch_size": 16,
+    "dropout": 0.0,
+    "max_epochs": 30,
+    "parameters": 7265,
+    "epochs_trained": 12,
+    "best_val_loss_epoch": 6,
+    "best_val_loss": 0.656601071357727,
+    "training_seconds": 47.7,
+    "checkpoint": "results/day4/checkpoints/t03_adam_1e4.keras",
+    "threshold": 0.5
+  }
+}
