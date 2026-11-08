@@ -1,0 +1,23 @@
+{
+  "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "image_size": [
+    224,
+    224
+  ],
+  "train_channel_mean": [
+    0.7035924196243286,
+    0.7657454609870911,
+    0.2506439685821533
+  ],
+  "train_channel_std": [
+    0.13498222827911377,
+    0.019674260169267654,
+    0.05911459028720856
+  ],
+  "class_weights": {
+    "0": 2.0431472081218276,
+    "1": 0.6620065789473685
+  },
+  "cnn_scaling": "(RGB / 255 - training_mean) / training_std",
+  "mobilenet_scaling": "RGB 0..255; Rescaling(1/127.5, offset=-1) inside model"
+}

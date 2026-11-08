@@ -1,0 +1,33 @@
+{
+  "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "filtered_manifest_sha256": "e5a2b676d016d98df7d5a8e67d64dd4e3ac5ef8e69ef2fcf9f9538fdfe515ef8",
+  "excluded_severe_outlier_ids": [
+    "283",
+    "372",
+    "654",
+    "815",
+    "845",
+    "923"
+  ],
+  "training_count": 799,
+  "image_size": [
+    224,
+    224
+  ],
+  "train_channel_mean": [
+    0.7019840478897095,
+    0.7658262252807617,
+    0.2509581446647644
+  ],
+  "train_channel_std": [
+    0.13414765894412994,
+    0.019635898992419243,
+    0.059195298701524734
+  ],
+  "class_weights": {
+    "0": 2.038265306122449,
+    "1": 0.6625207296849088
+  },
+  "cnn_scaling": "(RGB / 255 - training_mean) / training_std",
+  "mobilenet_scaling": "RGB 0..255; Rescaling(1/127.5, offset=-1) inside model"
+}

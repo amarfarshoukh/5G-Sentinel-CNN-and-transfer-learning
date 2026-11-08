@@ -1,0 +1,58 @@
+{
+  "recipe": {
+    "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+    "filtered_manifest_sha256": "e5a2b676d016d98df7d5a8e67d64dd4e3ac5ef8e69ef2fcf9f9538fdfe515ef8",
+    "excluded_severe_outlier_ids": [
+      "283",
+      "372",
+      "654",
+      "815",
+      "845",
+      "923"
+    ],
+    "channel_mean": [
+      0.7019840478897095,
+      0.7658262252807617,
+      0.2509581446647644
+    ],
+    "channel_std": [
+      0.13414765894412994,
+      0.019635898992419243,
+      0.059195298701524734
+    ],
+    "tensorflow_version": "2.19.0",
+    "seed": 42,
+    "filters": [
+      16,
+      32
+    ],
+    "activation": "relu",
+    "batchnorm": false,
+    "dropout": 0.0,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 20,
+    "patience": 4
+  },
+  "scores": {
+    "accuracy": 0.7225433526011561,
+    "precision_5g": 0.8074074074074075,
+    "recall_5g": 0.8320610687022901,
+    "recall_no5g": 0.38095238095238093,
+    "f1_5g": 0.8195488721804511,
+    "macro_f1": 0.6097744360902255,
+    "balanced_accuracy": 0.6065067248273355,
+    "average_precision_5g": 0.8678006354135677,
+    "tn": 16,
+    "fp": 26,
+    "fn": 22,
+    "tp": 109,
+    "model": "cnn1_baseline_relu",
+    "parameters": 7265,
+    "epochs_trained": 9,
+    "best_val_loss": 0.6334785223007202,
+    "training_seconds": 41.6,
+    "model_file": "Severe_Outlier_Experiment/Step03_Baseline_CNN_Filtered/Models/cnn1_baseline_relu.keras"
+  }
+}

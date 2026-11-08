@@ -1,0 +1,1152 @@
+id,image_relpath,xml_relpath,signal_types,has_5g,has_radar,image_hash,original_folder,original_path_folder,width,height,split
+1,data/waldo_dataset/images/1.jpg,data/waldo_dataset/annotations/1.xml,"LTE, Radar",0,1,46bedd2b87b260440ccd1f5d2ad35791,images_v1,images_v1,676,535,train
+10,data/waldo_dataset/images/10.jpg,data/waldo_dataset/annotations/10.xml,"LTE, Radar",0,1,8d76219b6c95bdd73c7bd9894c11fd90,images,images,690,535,val
+100,data/waldo_dataset/images/100.jpg,data/waldo_dataset/annotations/100.xml,"DSSS, LTE, Radar",0,1,5f4628a44686e744282cce03d282dd28,images,images,690,535,train
+1000,data/waldo_dataset/images/1000.jpg,data/waldo_dataset/annotations/1000.xml,"5G, Radar",1,1,478621ff31c71c42962ac70db97c2ddb,images_v2,images_v2,690,535,train
+1001,data/waldo_dataset/images/1001.jpg,data/waldo_dataset/annotations/1001.xml,"5G, Radar",1,1,1c7d73e7042079b19142dc0775e616ac,images_v2,images_v2,690,535,train
+1002,data/waldo_dataset/images/1002.jpg,data/waldo_dataset/annotations/1002.xml,"5G, Radar",1,1,4fa0a257bf1d1ad5b5c76ddcc7e73a07,images_v2,images_v2,690,535,train
+1003,data/waldo_dataset/images/1003.jpg,data/waldo_dataset/annotations/1003.xml,"5G, Radar",1,1,82cf6a18a0b597da26893e4d7e543a6f,images_v2,images_v2,690,535,train
+1004,data/waldo_dataset/images/1004.jpg,data/waldo_dataset/annotations/1004.xml,"5G, Radar",1,1,ed5a028bed789eac3ff5297f1bd57180,images_v2,images_v2,690,535,val
+1005,data/waldo_dataset/images/1005.jpg,data/waldo_dataset/annotations/1005.xml,"5G, Radar",1,1,c7b0cb11a4dad611aa13eb23d8006f84,images_v2,images_v2,690,535,train
+1006,data/waldo_dataset/images/1006.jpg,data/waldo_dataset/annotations/1006.xml,"5G, Radar",1,1,18adceaffb4219b219b8ca77383067db,images_v2,images_v2,690,535,train
+1007,data/waldo_dataset/images/1007.jpg,data/waldo_dataset/annotations/1007.xml,"5G, Radar",1,1,532f76bb7cd175480e6b7e80628face9,images_v2,images_v2,690,535,train
+1008,data/waldo_dataset/images/1008.jpg,data/waldo_dataset/annotations/1008.xml,"5G, Radar",1,1,389b49ccceda5479e78e46884520a325,images_v2,images_v2,690,535,train
+1009,data/waldo_dataset/images/1009.jpg,data/waldo_dataset/annotations/1009.xml,"5G, Radar",1,1,0163b76b3f160e25e88ccb039bb65ee8,images_v2,images_v2,690,535,train
+101,data/waldo_dataset/images/101.jpg,data/waldo_dataset/annotations/101.xml,"DSSS, LTE, Radar",0,1,abb1f25383f9bfc79ffcedad7e0c563e,images,images,690,535,test
+1010,data/waldo_dataset/images/1010.jpg,data/waldo_dataset/annotations/1010.xml,"5G, Radar",1,1,948a58094f0dbcfa4c27499fa78d6708,images_v2,images_v2,690,535,train
+1011,data/waldo_dataset/images/1011.jpg,data/waldo_dataset/annotations/1011.xml,"5G, Radar",1,1,cf2dad671840af22be177e0c70b3722d,images_v2,images_v2,690,535,val
+1012,data/waldo_dataset/images/1012.jpg,data/waldo_dataset/annotations/1012.xml,"5G, Radar",1,1,abc12694de209c097443360b9d7e8ca8,images_v2,images_v2,690,535,train
+1013,data/waldo_dataset/images/1013.jpg,data/waldo_dataset/annotations/1013.xml,"5G, Radar",1,1,7f961604aec9807faeb7d095e62eb9a2,images_v2,images_v2,690,535,train
+1014,data/waldo_dataset/images/1014.jpg,data/waldo_dataset/annotations/1014.xml,"5G, Radar",1,1,d3f8f04d646c280c3d88228b1c498e73,images_v2,images_v2,690,535,train
+1015,data/waldo_dataset/images/1015.jpg,data/waldo_dataset/annotations/1015.xml,"5G, Radar",1,1,b30a72b201e49d502ac9dbbadea23fe4,images_v2,images_v2,690,535,val
+1016,data/waldo_dataset/images/1016.jpg,data/waldo_dataset/annotations/1016.xml,"5G, Radar",1,1,e4794529a0d618eef48a9d559e3d01dd,images_v2,images_v2,690,535,val
+1017,data/waldo_dataset/images/1017.jpg,data/waldo_dataset/annotations/1017.xml,"5G, Radar",1,1,1cd0dfd0e9726b21f3285614560a0db0,images_v2,images_v2,690,535,test
+1018,data/waldo_dataset/images/1018.jpg,data/waldo_dataset/annotations/1018.xml,"5G, Radar",1,1,10f311f12cbafa76ad6df7c39f9c8c14,images_v2,images_v2,690,535,test
+1019,data/waldo_dataset/images/1019.jpg,data/waldo_dataset/annotations/1019.xml,"5G, Radar",1,1,a46610dd07f92f62d0f2d86001a6ada1,images_v2,images_v2,690,535,test
+102,data/waldo_dataset/images/102.jpg,data/waldo_dataset/annotations/102.xml,"DSSS, LTE, Radar",0,1,c22587297b7965ba46c048e8e11a1169,images,images,690,535,train
+1020,data/waldo_dataset/images/1020.jpg,data/waldo_dataset/annotations/1020.xml,"5G, Radar",1,1,7645d9b3eafbfde4b3eb54265ac41632,images_v2,images_v2,690,535,train
+1021,data/waldo_dataset/images/1021.jpg,data/waldo_dataset/annotations/1021.xml,"5G, Radar",1,1,f26ed29ad1d61f140a7db12a7494baa6,images_v2,images_v2,690,535,test
+1022,data/waldo_dataset/images/1022.jpg,data/waldo_dataset/annotations/1022.xml,"5G, Radar",1,1,aead6dcce51e809863844fb441885326,images_v2,images_v2,690,535,test
+1023,data/waldo_dataset/images/1023.jpg,data/waldo_dataset/annotations/1023.xml,"5G, Radar",1,1,9aff79cf09076587b55c9524a7cdc3b6,images_v2,images_v2,690,535,train
+1024,data/waldo_dataset/images/1024.jpg,data/waldo_dataset/annotations/1024.xml,"5G, Radar",1,1,8c95f4479cafa96fdd71a194bf59e1dc,images_v2,images_v2,690,535,train
+1025,data/waldo_dataset/images/1025.jpg,data/waldo_dataset/annotations/1025.xml,"5G, Radar",1,1,a6bcb6ba5f95fa826040b90d24a3de5d,images_v2,images_v2,690,535,train
+1026,data/waldo_dataset/images/1026.jpg,data/waldo_dataset/annotations/1026.xml,"5G, Radar",1,1,3a30700409a654e5564c04eb3ff4ef92,images_v2,images_v2,690,535,test
+1027,data/waldo_dataset/images/1027.jpg,data/waldo_dataset/annotations/1027.xml,"5G, Radar",1,1,cb7331234f201e326ac5f1302939e955,images_v2,images_v2,690,535,train
+1028,data/waldo_dataset/images/1028.jpg,data/waldo_dataset/annotations/1028.xml,"5G, Radar",1,1,52220049ca1ef75207ca45684f80e302,images_v2,images_v2,690,535,train
+1029,data/waldo_dataset/images/1029.jpg,data/waldo_dataset/annotations/1029.xml,"5G, Radar",1,1,d02ed3a2f40a551ef6c3efefaed41788,images_v2,images_v2,690,535,train
+103,data/waldo_dataset/images/103.jpg,data/waldo_dataset/annotations/103.xml,"DSSS, LTE, Radar",0,1,63c7be2da6c1b4d53e21a063b97e6543,images,images,690,535,train
+1030,data/waldo_dataset/images/1030.jpg,data/waldo_dataset/annotations/1030.xml,"5G, Radar",1,1,acaf90c69e1b1f3882d0c4e6b5d98daa,images_v2,images_v2,690,535,train
+1031,data/waldo_dataset/images/1031.jpg,data/waldo_dataset/annotations/1031.xml,"DSSS, LTE, Radar",0,1,ba88cc2fb24482eb200f4979a894f2ab,images_v2,images_v2,690,535,train
+1032,data/waldo_dataset/images/1032.jpg,data/waldo_dataset/annotations/1032.xml,"DSSS, LTE, Radar",0,1,b02c117810533e8869dad684685d2910,images_v2,images_v2,690,535,val
+1033,data/waldo_dataset/images/1033.jpg,data/waldo_dataset/annotations/1033.xml,"DSSS, LTE, Radar",0,1,4fbf4c5267aa6fa922eb2dee1d5c20c3,images_v2,images_v2,690,535,val
+1034,data/waldo_dataset/images/1034.jpg,data/waldo_dataset/annotations/1034.xml,"DSSS, LTE, Radar",0,1,831db7191c9f80dc7328b37e597fd798,images_v2,images_v2,690,535,train
+1035,data/waldo_dataset/images/1035.jpg,data/waldo_dataset/annotations/1035.xml,"DSSS, LTE, Radar",0,1,dff4d86d2bc0a47c21647a4c701c3f44,images_v2,images_v2,690,535,train
+1036,data/waldo_dataset/images/1036.jpg,data/waldo_dataset/annotations/1036.xml,"DSSS, LTE, Radar",0,1,30e64bb841a2eaec097cf600ecf87bd1,images_v2,images_v2,690,535,train
+1037,data/waldo_dataset/images/1037.jpg,data/waldo_dataset/annotations/1037.xml,"DSSS, LTE, Radar",0,1,bd19fde0c75fca6f277388cbf1595b02,images_v2,images_v2,690,535,train
+1038,data/waldo_dataset/images/1038.jpg,data/waldo_dataset/annotations/1038.xml,"DSSS, LTE, Radar",0,1,d5e62d82853197339f4ea3af75e0ff7f,images_v2,images_v2,690,535,test
+1039,data/waldo_dataset/images/1039.jpg,data/waldo_dataset/annotations/1039.xml,"DSSS, LTE, Radar",0,1,28afc48a93e3a0e4a35b43b2372c5c6b,images_v2,images_v2,690,535,val
+104,data/waldo_dataset/images/104.jpg,data/waldo_dataset/annotations/104.xml,"DSSS, LTE, Radar",0,1,5475ec3110eac8514811e3d717dcf211,images,images,690,535,train
+1040,data/waldo_dataset/images/1040.jpg,data/waldo_dataset/annotations/1040.xml,"DSSS, LTE, Radar",0,1,03b72b99b14637c3351f1eee8785933d,images_v2,images_v2,690,535,train
+1041,data/waldo_dataset/images/1041.jpg,data/waldo_dataset/annotations/1041.xml,"DSSS, LTE, Radar",0,1,12c34afff2d0b02e94c90c6bd284f336,images_v2,images_v2,690,535,val
+1042,data/waldo_dataset/images/1042.jpg,data/waldo_dataset/annotations/1042.xml,"DSSS, LTE, Radar",0,1,3fbe5824b60e474d90f8cdedff9a6401,images_v2,images_v2,690,535,train
+1043,data/waldo_dataset/images/1043.jpg,data/waldo_dataset/annotations/1043.xml,"DSSS, LTE, Radar",0,1,02a79c36c1152819bb17a90582bb9cef,images_v2,images_v2,690,535,train
+1044,data/waldo_dataset/images/1044.jpg,data/waldo_dataset/annotations/1044.xml,"DSSS, LTE, Radar",0,1,b502fcce20c2408b5312e9335fdb3022,images_v2,images_v2,690,535,test
+1045,data/waldo_dataset/images/1045.jpg,data/waldo_dataset/annotations/1045.xml,"DSSS, LTE, Radar",0,1,84d7e2489fc5e39ba38e9e73f27f188c,images_v2,images_v2,690,535,val
+1046,data/waldo_dataset/images/1046.jpg,data/waldo_dataset/annotations/1046.xml,"DSSS, LTE, Radar",0,1,118ead59bedcc06beacf3ef71d9d9514,images_v2,images_v2,690,535,train
+1047,data/waldo_dataset/images/1047.jpg,data/waldo_dataset/annotations/1047.xml,"DSSS, LTE, Radar",0,1,8364f3418d1e142713d00c88a6fbf690,images_v2,images_v2,690,535,train
+1048,data/waldo_dataset/images/1048.jpg,data/waldo_dataset/annotations/1048.xml,"DSSS, LTE, Radar",0,1,a466eaca8af27e30ec5e45ea84ed0e3d,images_v2,images_v2,690,535,train
+1049,data/waldo_dataset/images/1049.jpg,data/waldo_dataset/annotations/1049.xml,"DSSS, LTE, Radar",0,1,e6da492c7cfd4819dfcf2c784b479029,images_v2,images_v2,690,535,train
+105,data/waldo_dataset/images/105.jpg,data/waldo_dataset/annotations/105.xml,"DSSS, LTE, Radar",0,1,e8830565cd878d316dadd9af977534b5,images,images,690,535,train
+1050,data/waldo_dataset/images/1050.jpg,data/waldo_dataset/annotations/1050.xml,"DSSS, LTE, Radar",0,1,c6d7a976a5f849c959f52ad302e1dc7e,images_v2,images_v2,690,535,train
+1051,data/waldo_dataset/images/1051.jpg,data/waldo_dataset/annotations/1051.xml,"DSSS, LTE, Radar",0,1,0fb8359b8cd7e2999e7609c9172d4fa8,images_v2,images_v2,690,535,train
+1054,data/waldo_dataset/images/1054.jpg,data/waldo_dataset/annotations/1054.xml,"DSSS, LTE, Radar",0,1,bcff4974549f85717a665917779250a7,images_v2,images_v2,690,535,train
+1058,data/waldo_dataset/images/1058.jpg,data/waldo_dataset/annotations/1058.xml,"DSSS, LTE, Radar",0,1,3dd14874ac16514276c5586d939b2b4b,images_v2,images_v2,690,535,train
+1059,data/waldo_dataset/images/1059.jpg,data/waldo_dataset/annotations/1059.xml,"DSSS, LTE, Radar",0,1,cb79bd66cc20d1c065540709cf838da9,images_v2,images_v2,690,535,train
+106,data/waldo_dataset/images/106.jpg,data/waldo_dataset/annotations/106.xml,"DSSS, LTE, Radar",0,1,e108ce4cf8a9c64f7adc2dff591d42d9,images,images,690,535,train
+1060,data/waldo_dataset/images/1060.jpg,data/waldo_dataset/annotations/1060.xml,"DSSS, LTE, Radar",0,1,3d9538f088f82b60e505d84e27a11483,images_v2,images_v2,690,535,train
+1061,data/waldo_dataset/images/1061.jpg,data/waldo_dataset/annotations/1061.xml,"DSSS, LTE, Radar",0,1,5ea80412e7ede9639319a332e7fbb8bf,images_v2,images_v2,690,535,test
+1062,data/waldo_dataset/images/1062.jpg,data/waldo_dataset/annotations/1062.xml,"DSSS, LTE, Radar",0,1,e19883f8e38044d8d96536b9ad362568,images_v2,images_v2,690,535,train
+1063,data/waldo_dataset/images/1063.jpg,data/waldo_dataset/annotations/1063.xml,"DSSS, LTE, Radar",0,1,c3f46cc0fc1a6f89c32ffa90b51d086e,images_v2,images_v2,690,535,train
+1064,data/waldo_dataset/images/1064.jpg,data/waldo_dataset/annotations/1064.xml,"DSSS, LTE, Radar",0,1,68d7692cbc2a1de7edc6c709f9fd8728,images_v2,images_v2,690,535,train
+1065,data/waldo_dataset/images/1065.jpg,data/waldo_dataset/annotations/1065.xml,"DSSS, LTE, Radar",0,1,4cbef31b3bc38c1df885f10ec05c58b7,images_v2,images_v2,690,535,train
+1066,data/waldo_dataset/images/1066.jpg,data/waldo_dataset/annotations/1066.xml,"DSSS, LTE, Radar",0,1,3e6808058e44a665d7f2b083cb8fa0ce,images_v2,images_v2,690,535,test
+1067,data/waldo_dataset/images/1067.jpg,data/waldo_dataset/annotations/1067.xml,"DSSS, LTE, Radar",0,1,e21c9640f79f2d74e0b3e28383136c90,images_v2,images_v2,690,535,train
+1068,data/waldo_dataset/images/1068.jpg,data/waldo_dataset/annotations/1068.xml,"DSSS, LTE, Radar",0,1,b97d5c6f71fe06d22d216be8d55055b6,images_v2,images_v2,690,535,train
+1069,data/waldo_dataset/images/1069.jpg,data/waldo_dataset/annotations/1069.xml,"DSSS, LTE, Radar",0,1,30bad722f8c5d26ff92570eb1e36c339,images_v2,images_v2,690,535,train
+107,data/waldo_dataset/images/107.jpg,data/waldo_dataset/annotations/107.xml,"DSSS, LTE, Radar",0,1,f9cdbab6c00e2ff36f53adfe9a72eacf,images,images,690,535,val
+1070,data/waldo_dataset/images/1070.jpg,data/waldo_dataset/annotations/1070.xml,"DSSS, LTE, Radar",0,1,bde0207a875cbf4f2590a74e7ff8df26,images_v2,images_v2,690,535,train
+1071,data/waldo_dataset/images/1071.jpg,data/waldo_dataset/annotations/1071.xml,"DSSS, LTE, Radar",0,1,0348e4fda511af5c63641f653678f538,images_v2,images_v2,690,535,train
+1072,data/waldo_dataset/images/1072.jpg,data/waldo_dataset/annotations/1072.xml,"DSSS, LTE, Radar",0,1,926a1304bb4bf89d1c20896fd36a7b3b,images_v2,images_v2,690,535,train
+1073,data/waldo_dataset/images/1073.jpg,data/waldo_dataset/annotations/1073.xml,"DSSS, LTE, Radar",0,1,2efb119e99a17215912e891812517136,images_v2,images_v2,690,535,test
+1074,data/waldo_dataset/images/1074.jpg,data/waldo_dataset/annotations/1074.xml,"DSSS, LTE, Radar",0,1,e754fa6023628c00166cb23f9eb12a92,images_v2,images_v2,690,535,test
+1075,data/waldo_dataset/images/1075.jpg,data/waldo_dataset/annotations/1075.xml,"DSSS, LTE, Radar",0,1,b9e5361003c5e1df7beb991c1f78b2cc,images_v2,images_v2,690,535,test
+1076,data/waldo_dataset/images/1076.jpg,data/waldo_dataset/annotations/1076.xml,"DSSS, LTE, Radar",0,1,4bf3492177921ea496685e5e9dbb0f73,images_v2,images_v2,690,535,val
+1077,data/waldo_dataset/images/1077.jpg,data/waldo_dataset/annotations/1077.xml,"DSSS, LTE, Radar",0,1,61eed2a3e827ccb8bafc71182ad7cf90,images_v2,images_v2,690,535,train
+1078,data/waldo_dataset/images/1078.jpg,data/waldo_dataset/annotations/1078.xml,"DSSS, LTE, Radar",0,1,c1edfa539053ffe7a99f2b194d771028,images_v2,images_v2,690,535,test
+1079,data/waldo_dataset/images/1079.jpg,data/waldo_dataset/annotations/1079.xml,"DSSS, LTE, Radar",0,1,7d721719a69abe6fa8b8235f5e97a18d,images_v2,images_v2,690,535,test
+1080,data/waldo_dataset/images/1080.jpg,data/waldo_dataset/annotations/1080.xml,"DSSS, LTE, Radar",0,1,48099f7014448fd8823c41bd64bd726e,images_v2,images_v2,690,535,val
+1081,data/waldo_dataset/images/1081.jpg,data/waldo_dataset/annotations/1081.xml,"5G, DSSS, Radar",1,1,cf4b5607877d16474271e32fad58e21f,images_v2,images_v2,690,535,train
+1082,data/waldo_dataset/images/1082.jpg,data/waldo_dataset/annotations/1082.xml,"5G, DSSS, Radar",1,1,8b49b754ddb39c09f76157a843191381,images_v2,images_v2,690,535,test
+1083,data/waldo_dataset/images/1083.jpg,data/waldo_dataset/annotations/1083.xml,"5G, DSSS, Radar",1,1,e591ff0255f5f0bcf21712c61f0c4785,images_v2,images_v2,690,535,train
+1084,data/waldo_dataset/images/1084.jpg,data/waldo_dataset/annotations/1084.xml,"5G, DSSS, Radar",1,1,36dd9160bc5535cc6e9494ce3b5b2652,images_v2,images_v2,690,535,test
+1085,data/waldo_dataset/images/1085.jpg,data/waldo_dataset/annotations/1085.xml,"5G, DSSS, Radar",1,1,d284aeedd52575faa6f1f6e94c162515,images_v2,images_v2,690,535,val
+1086,data/waldo_dataset/images/1086.jpg,data/waldo_dataset/annotations/1086.xml,"5G, DSSS, Radar",1,1,d97c6ecddea119d378cd78c234da1fc9,images_v2,images_v2,690,535,test
+1087,data/waldo_dataset/images/1087.jpg,data/waldo_dataset/annotations/1087.xml,"5G, DSSS, Radar",1,1,6e17d46d132668b46f701e0a1dc16aa6,images_v2,images_v2,690,535,val
+1088,data/waldo_dataset/images/1088.jpg,data/waldo_dataset/annotations/1088.xml,"5G, DSSS, Radar",1,1,7bdee3214c52b1b447474c04240cf35f,images_v2,images_v2,690,535,test
+1089,data/waldo_dataset/images/1089.jpg,data/waldo_dataset/annotations/1089.xml,"5G, DSSS, Radar",1,1,c1b5a71932ba59adc40210180a9a1aec,images_v2,images_v2,690,535,train
+1090,data/waldo_dataset/images/1090.jpg,data/waldo_dataset/annotations/1090.xml,"5G, DSSS, Radar",1,1,aa1fe2602c73207b0d08d3a8108c6bae,images_v2,images_v2,690,535,train
+1091,data/waldo_dataset/images/1091.jpg,data/waldo_dataset/annotations/1091.xml,"5G, DSSS, Radar",1,1,0a2004ebbfe181265349fef2a44335ae,images_v2,images_v2,690,535,train
+1092,data/waldo_dataset/images/1092.jpg,data/waldo_dataset/annotations/1092.xml,"5G, DSSS, Radar",1,1,fad120a21cd4b718bd15248e0d08e2fe,images_v2,images_v2,690,535,val
+1093,data/waldo_dataset/images/1093.jpg,data/waldo_dataset/annotations/1093.xml,"5G, DSSS, Radar",1,1,4e504eddbb1a02332da2e6dd68557ef5,images_v2,images_v2,690,535,train
+1094,data/waldo_dataset/images/1094.jpg,data/waldo_dataset/annotations/1094.xml,"5G, DSSS, Radar",1,1,51d11af3c6f2771c14c1fa578fce1749,images_v2,images_v2,690,535,train
+1095,data/waldo_dataset/images/1095.jpg,data/waldo_dataset/annotations/1095.xml,"5G, DSSS, Radar",1,1,bd0dabb4c1cd0c4ef22090cff385261d,images_v2,images_v2,690,535,test
+1096,data/waldo_dataset/images/1096.jpg,data/waldo_dataset/annotations/1096.xml,"5G, DSSS, Radar",1,1,2295ba8a447eac051be4a05395af41b2,images_v2,images_v2,690,535,test
+1097,data/waldo_dataset/images/1097.jpg,data/waldo_dataset/annotations/1097.xml,"5G, DSSS, Radar",1,1,5c3f316463a843b60d634b5af708e7b6,images_v2,images_v2,690,535,train
+1098,data/waldo_dataset/images/1098.jpg,data/waldo_dataset/annotations/1098.xml,"5G, DSSS, Radar",1,1,2893bb0b3dde1b671909572cc80d787f,images_v2,images_v2,690,535,test
+1099,data/waldo_dataset/images/1099.jpg,data/waldo_dataset/annotations/1099.xml,"5G, DSSS, Radar",1,1,5f67287e024607078d16fae228c2fc68,images_v2,images_v2,690,535,train
+11,data/waldo_dataset/images/11.jpg,data/waldo_dataset/annotations/11.xml,"LTE, Radar",0,1,7b653c7fd76b4992ae8b27dd92743d47,images,images,690,535,train
+1100,data/waldo_dataset/images/1100.jpg,data/waldo_dataset/annotations/1100.xml,"5G, DSSS, Radar",1,1,bd284a111e9e21e648a4304ac6a9fb9d,images_v2,images_v2,690,535,test
+1101,data/waldo_dataset/images/1101.jpg,data/waldo_dataset/annotations/1101.xml,"5G, DSSS, Radar",1,1,9db77f10bbaeb4197ec13b6699da2ac9,images_v2,images_v2,690,535,train
+1102,data/waldo_dataset/images/1102.jpg,data/waldo_dataset/annotations/1102.xml,"5G, DSSS, Radar",1,1,b2265f6e8b6716cbd45d5297c4e9e5c5,images_v2,images_v2,690,535,val
+1103,data/waldo_dataset/images/1103.jpg,data/waldo_dataset/annotations/1103.xml,"5G, DSSS, Radar",1,1,f56a4f0611629d5df6eb7b135adb9885,images_v2,images_v2,690,535,test
+1104,data/waldo_dataset/images/1104.jpg,data/waldo_dataset/annotations/1104.xml,"5G, DSSS, Radar",1,1,70aefc1ebbe2214164c33e5547a8fbeb,images_v2,images_v2,690,535,train
+1105,data/waldo_dataset/images/1105.jpg,data/waldo_dataset/annotations/1105.xml,"5G, DSSS, Radar",1,1,033d0c4a4222080b8e095904ba4081bc,images_v2,images_v2,690,535,train
+1106,data/waldo_dataset/images/1106.jpg,data/waldo_dataset/annotations/1106.xml,"5G, DSSS, Radar",1,1,aa228cf37f2188921e95f00919cbdde2,images_v2,images_v2,690,535,train
+1107,data/waldo_dataset/images/1107.jpg,data/waldo_dataset/annotations/1107.xml,"5G, DSSS, Radar",1,1,997c2646662a4c08e28b94f11bcf5e19,images_v2,images_v2,690,535,val
+1108,data/waldo_dataset/images/1108.jpg,data/waldo_dataset/annotations/1108.xml,"5G, DSSS, Radar",1,1,93f8d8fe3d4133276a7e07eb62598b92,images_v2,images_v2,690,535,train
+1109,data/waldo_dataset/images/1109.jpg,data/waldo_dataset/annotations/1109.xml,"5G, DSSS, Radar",1,1,9b21f4ad49ad5827e3ec27b5bfa1f878,images_v2,images_v2,690,535,train
+111,data/waldo_dataset/images/111.jpg,data/waldo_dataset/annotations/111.xml,"DSSS, LTE, Radar",0,1,100261ca7a9e0e00dc591dc97d5e05a4,images,images,690,535,train
+1110,data/waldo_dataset/images/1110.jpg,data/waldo_dataset/annotations/1110.xml,"5G, DSSS, Radar",1,1,b46c18bd73313efe2ecbd72dd74b835b,images_v2,images_v2,690,535,train
+1111,data/waldo_dataset/images/1111.jpg,data/waldo_dataset/annotations/1111.xml,"5G, DSSS, Radar",1,1,72cd6720e348d39e57b2c8c59cbf222e,images_v2,images_v2,690,535,val
+1112,data/waldo_dataset/images/1112.jpg,data/waldo_dataset/annotations/1112.xml,"5G, DSSS, Radar",1,1,4b1137b47ca5f31b99c73da0ad962b0a,images_v2,images_v2,690,535,train
+1113,data/waldo_dataset/images/1113.jpg,data/waldo_dataset/annotations/1113.xml,"5G, DSSS, Radar",1,1,e6667a4816b266216466f5e35bd42ddd,images_v2,images_v2,690,535,train
+1114,data/waldo_dataset/images/1114.jpg,data/waldo_dataset/annotations/1114.xml,"5G, DSSS, Radar",1,1,9f628114916cb59bfa7c6aedcbb6801c,images_v2,images_v2,690,535,train
+1115,data/waldo_dataset/images/1115.jpg,data/waldo_dataset/annotations/1115.xml,"5G, DSSS, Radar",1,1,f540aa691ffc022b7b93bccf19861af0,images_v2,images_v2,690,535,train
+1116,data/waldo_dataset/images/1116.jpg,data/waldo_dataset/annotations/1116.xml,"5G, DSSS, Radar",1,1,1d9c6ad16a37eb98fe6672fb69e5e012,images_v2,images_v2,690,535,train
+1117,data/waldo_dataset/images/1117.jpg,data/waldo_dataset/annotations/1117.xml,"5G, DSSS, Radar",1,1,93f0296cd036c52db1b488002fa5efee,images_v2,images_v2,690,535,train
+1118,data/waldo_dataset/images/1118.jpg,data/waldo_dataset/annotations/1118.xml,"5G, DSSS, Radar",1,1,9f0cc88a397dd4462700bc703ff311aa,images_v2,images_v2,690,535,test
+1119,data/waldo_dataset/images/1119.jpg,data/waldo_dataset/annotations/1119.xml,"5G, DSSS, Radar",1,1,ec0946f9da7c39194fc6b6422790d294,images_v2,images_v2,690,535,train
+112,data/waldo_dataset/images/112.jpg,data/waldo_dataset/annotations/112.xml,"DSSS, LTE, Radar",0,1,3d1d41efe6b0bde18ca760ce723d20e1,images,images,690,535,train
+1120,data/waldo_dataset/images/1120.jpg,data/waldo_dataset/annotations/1120.xml,"5G, DSSS, Radar",1,1,e66de3b51500425c8b4ac0af6f3b1e59,images_v2,images_v2,690,535,train
+1121,data/waldo_dataset/images/1121.jpg,data/waldo_dataset/annotations/1121.xml,"5G, DSSS, Radar",1,1,9d1ff728587515c33850fa6d3942ed92,images_v2,images_v2,690,535,train
+1122,data/waldo_dataset/images/1122.jpg,data/waldo_dataset/annotations/1122.xml,"5G, DSSS, Radar",1,1,dc046eb60453e499eb447ad52faf77c1,images_v2,images_v2,690,535,train
+1123,data/waldo_dataset/images/1123.jpg,data/waldo_dataset/annotations/1123.xml,"5G, DSSS, Radar",1,1,ce6f0624b395483545ff4091ea44b829,images_v2,images_v2,690,535,train
+1124,data/waldo_dataset/images/1124.jpg,data/waldo_dataset/annotations/1124.xml,"5G, DSSS, Radar",1,1,199feed1d5d24204072d3097512ac574,images_v2,images_v2,690,535,test
+1125,data/waldo_dataset/images/1125.jpg,data/waldo_dataset/annotations/1125.xml,"5G, DSSS, Radar",1,1,00ecbbda48f9d503f1f9120da6e4435f,images_v2,images_v2,690,535,test
+1126,data/waldo_dataset/images/1126.jpg,data/waldo_dataset/annotations/1126.xml,"5G, DSSS, Radar",1,1,6c324fbc400f8c274d9852cba8123f85,images_v2,images_v2,690,535,train
+1127,data/waldo_dataset/images/1127.jpg,data/waldo_dataset/annotations/1127.xml,"5G, DSSS, Radar",1,1,d37b835e2b567aa5faf603f759cae0fa,images_v2,images_v2,690,535,train
+1128,data/waldo_dataset/images/1128.jpg,data/waldo_dataset/annotations/1128.xml,"5G, DSSS, Radar",1,1,2a7078507d31edd2999859dad7bcc97b,images_v2,images_v2,690,535,train
+1129,data/waldo_dataset/images/1129.jpg,data/waldo_dataset/annotations/1129.xml,"5G, DSSS, Radar",1,1,7f731a48a6bde8486c2ecd695b95c913,images_v2,images_v2,690,535,train
+113,data/waldo_dataset/images/113.jpg,data/waldo_dataset/annotations/113.xml,"DSSS, LTE, Radar",0,1,4f4e4a51495b11f6983d22ca36595a26,images,images,690,535,test
+1130,data/waldo_dataset/images/1130.jpg,data/waldo_dataset/annotations/1130.xml,"5G, DSSS, Radar",1,1,76ed9a28e8b742c83a99bf26d191e34e,images_v2,images_v2,690,535,train
+1131,data/waldo_dataset/images/1131.jpg,data/waldo_dataset/annotations/1131.xml,"5G, LTE, Radar",1,1,63069611f2762159f4d28e5bf1016195,images_v2,images_v2,690,535,train
+1132,data/waldo_dataset/images/1132.jpg,data/waldo_dataset/annotations/1132.xml,"5G, LTE, Radar",1,1,72c95f6e19623fa5d6e0e645264edd49,images_v2,images_v2,690,535,train
+1133,data/waldo_dataset/images/1133.jpg,data/waldo_dataset/annotations/1133.xml,"5G, LTE, Radar",1,1,ebabde4bb2175c2f74e29dba47ba9a8f,images_v2,images_v2,690,535,train
+1134,data/waldo_dataset/images/1134.jpg,data/waldo_dataset/annotations/1134.xml,"5G, LTE, Radar",1,1,7df8a03fa158bac5ceadda501a7fb01f,images_v2,images_v2,690,535,train
+1135,data/waldo_dataset/images/1135.jpg,data/waldo_dataset/annotations/1135.xml,"5G, LTE, Radar",1,1,db0044a98fd4c8ff43c340095dddcbec,images_v2,images_v2,690,535,val
+1136,data/waldo_dataset/images/1136.jpg,data/waldo_dataset/annotations/1136.xml,"5G, LTE, Radar",1,1,3c31c97e02244138f24bce317acec004,images_v2,images_v2,690,535,train
+1137,data/waldo_dataset/images/1137.jpg,data/waldo_dataset/annotations/1137.xml,"5G, LTE, Radar",1,1,36c69c5532a2adff0bf28cb3e705227e,images_v2,images_v2,690,535,train
+1138,data/waldo_dataset/images/1138.jpg,data/waldo_dataset/annotations/1138.xml,"5G, LTE, Radar",1,1,5566d322dc9aea6c5193c7552808f86d,images_v2,images_v2,690,535,train
+1139,data/waldo_dataset/images/1139.jpg,data/waldo_dataset/annotations/1139.xml,"5G, LTE, Radar",1,1,1d1215743a000926477728c66a7abc59,images_v2,images_v2,690,535,test
+1140,data/waldo_dataset/images/1140.jpg,data/waldo_dataset/annotations/1140.xml,"5G, LTE, Radar",1,1,a42dfe4db7dbab761b90eb530a073e15,images_v2,images_v2,690,535,train
+1141,data/waldo_dataset/images/1141.jpg,data/waldo_dataset/annotations/1141.xml,"5G, LTE, Radar",1,1,a69898f5b4592d6cb74dd0a623fcb011,images_v2,images_v2,690,535,test
+1142,data/waldo_dataset/images/1142.jpg,data/waldo_dataset/annotations/1142.xml,"5G, LTE, Radar",1,1,1384c5c52e11037bb3e5f8c70bc57d55,images_v2,images_v2,690,535,train
+1143,data/waldo_dataset/images/1143.jpg,data/waldo_dataset/annotations/1143.xml,"5G, LTE, Radar",1,1,a65a33ae897e3c22153d06e7ddf243b2,images_v2,images_v2,690,535,val
+1144,data/waldo_dataset/images/1144.jpg,data/waldo_dataset/annotations/1144.xml,"5G, LTE, Radar",1,1,9317678b54d01a1a38d1374528ec285e,images_v2,images_v2,690,535,train
+1145,data/waldo_dataset/images/1145.jpg,data/waldo_dataset/annotations/1145.xml,"5G, LTE, Radar",1,1,0e8f1dbb609045e5be4d086ba3ca4706,images_v2,images_v2,690,535,test
+1146,data/waldo_dataset/images/1146.jpg,data/waldo_dataset/annotations/1146.xml,"5G, LTE, Radar",1,1,518dac02d0b43367f0bd89a26254f807,images_v2,images_v2,690,535,train
+1147,data/waldo_dataset/images/1147.jpg,data/waldo_dataset/annotations/1147.xml,"5G, LTE, Radar",1,1,e31fb9458a737b42cec7007ffea4731c,images_v2,images_v2,690,535,train
+1148,data/waldo_dataset/images/1148.jpg,data/waldo_dataset/annotations/1148.xml,"5G, LTE, Radar",1,1,fa5040f05aa4773d788ee4158e4376c9,images_v2,images_v2,690,535,test
+1149,data/waldo_dataset/images/1149.jpg,data/waldo_dataset/annotations/1149.xml,"5G, LTE, Radar",1,1,fa72cb4b460a5b2861f25099af450a2f,images_v2,images_v2,690,535,val
+1150,data/waldo_dataset/images/1150.jpg,data/waldo_dataset/annotations/1150.xml,"5G, LTE, Radar",1,1,9428ccffce355732c32fc79f256b077b,images_v2,images_v2,690,535,train
+1151,data/waldo_dataset/images/1151.jpg,data/waldo_dataset/annotations/1151.xml,"5G, LTE, Radar",1,1,944052b65ef99ad0604d3601cde357e8,images_v2,images_v2,690,535,train
+1152,data/waldo_dataset/images/1152.jpg,data/waldo_dataset/annotations/1152.xml,"5G, LTE, Radar",1,1,c4081dd1aeff1a7ee5e56f0678a14ee4,images_v2,images_v2,690,535,val
+1153,data/waldo_dataset/images/1153.jpg,data/waldo_dataset/annotations/1153.xml,"5G, LTE, Radar",1,1,b18b57e4fdaffbf88bb802f52d5594e9,images_v2,images_v2,690,535,val
+1154,data/waldo_dataset/images/1154.jpg,data/waldo_dataset/annotations/1154.xml,"5G, LTE, Radar",1,1,cffe66ba708623b41fbe2e70e8cf345d,images_v2,images_v2,690,535,train
+1155,data/waldo_dataset/images/1155.jpg,data/waldo_dataset/annotations/1155.xml,"5G, LTE, Radar",1,1,1dd8ba21443d303108db88aa6240d179,images_v2,images_v2,690,535,val
+1156,data/waldo_dataset/images/1156.jpg,data/waldo_dataset/annotations/1156.xml,"5G, LTE, Radar",1,1,acc845b3e61a273b8c4296e51f39ba9a,images_v2,images_v2,690,535,train
+1157,data/waldo_dataset/images/1157.jpg,data/waldo_dataset/annotations/1157.xml,"5G, LTE, Radar",1,1,80e15ba35633ce14fac1d9072a0c1b60,images_v2,images_v2,690,535,train
+1158,data/waldo_dataset/images/1158.jpg,data/waldo_dataset/annotations/1158.xml,"5G, LTE, Radar",1,1,9d3756167d1cf3a17b883430f0eb5116,images_v2,images_v2,690,535,train
+1159,data/waldo_dataset/images/1159.jpg,data/waldo_dataset/annotations/1159.xml,"5G, LTE, Radar",1,1,d6464671b9baac6306b3f903a63de3fd,images_v2,images_v2,690,535,train
+1160,data/waldo_dataset/images/1160.jpg,data/waldo_dataset/annotations/1160.xml,"5G, LTE, Radar",1,1,adc67e8ab037b347078c826e70942abd,images_v2,images_v2,690,535,train
+1161,data/waldo_dataset/images/1161.jpg,data/waldo_dataset/annotations/1161.xml,"5G, LTE, Radar",1,1,97c1e6629e103bbdc6131c3e9130b6a2,images_v2,images_v2,690,535,train
+1162,data/waldo_dataset/images/1162.jpg,data/waldo_dataset/annotations/1162.xml,"5G, LTE, Radar",1,1,f5316deb1cba2ab42964c7b9b66f7ee7,images_v2,images_v2,690,535,train
+1163,data/waldo_dataset/images/1163.jpg,data/waldo_dataset/annotations/1163.xml,"5G, LTE, Radar",1,1,b19afeb4d7d1bc65b8371d1c135e075c,images_v2,images_v2,690,535,train
+1164,data/waldo_dataset/images/1164.jpg,data/waldo_dataset/annotations/1164.xml,"5G, LTE, Radar",1,1,92622b0ecbf09c9696ca9b429749c5f6,images_v2,images_v2,690,535,val
+1165,data/waldo_dataset/images/1165.jpg,data/waldo_dataset/annotations/1165.xml,"5G, LTE, Radar",1,1,3a904532f898c744f3c7015d405c6e0d,images_v2,images_v2,690,535,val
+1166,data/waldo_dataset/images/1166.jpg,data/waldo_dataset/annotations/1166.xml,"5G, LTE, Radar",1,1,ad13a988677da7991cee70bc07a5c382,images_v2,images_v2,690,535,test
+1167,data/waldo_dataset/images/1167.jpg,data/waldo_dataset/annotations/1167.xml,"5G, LTE, Radar",1,1,cd4b2329f729552b87cfb366a59e8016,images_v2,images_v2,690,535,val
+1168,data/waldo_dataset/images/1168.jpg,data/waldo_dataset/annotations/1168.xml,"5G, LTE, Radar",1,1,a25a61dc47c36cbae7988029d74f27f1,images_v2,images_v2,690,535,train
+1169,data/waldo_dataset/images/1169.jpg,data/waldo_dataset/annotations/1169.xml,"5G, LTE, Radar",1,1,bd69f30b50fff31fc557ba81e55cf262,images_v2,images_v2,690,535,val
+1170,data/waldo_dataset/images/1170.jpg,data/waldo_dataset/annotations/1170.xml,"5G, LTE, Radar",1,1,9bcad51b7a02781a22129dc7b9b56dab,images_v2,images_v2,690,535,train
+1171,data/waldo_dataset/images/1171.jpg,data/waldo_dataset/annotations/1171.xml,"5G, DSSS, LTE, Radar",1,1,27698ffe5d08051780ea24af809e3fa2,images_v2,images_v2,690,535,train
+1172,data/waldo_dataset/images/1172.jpg,data/waldo_dataset/annotations/1172.xml,"5G, DSSS, LTE, Radar",1,1,9e826ea67c90950af24f6cae05615ccf,images_v2,images_v2,690,535,train
+1173,data/waldo_dataset/images/1173.jpg,data/waldo_dataset/annotations/1173.xml,"5G, DSSS, LTE, Radar",1,1,c7266ce934031ce1d2f2e20316edaa9c,images_v2,images_v2,690,535,train
+1174,data/waldo_dataset/images/1174.jpg,data/waldo_dataset/annotations/1174.xml,"5G, DSSS, LTE, Radar",1,1,960f52134f74b7a0dc2112cc32cffc9a,images_v2,images_v2,690,535,test
+1175,data/waldo_dataset/images/1175.jpg,data/waldo_dataset/annotations/1175.xml,"5G, DSSS, LTE, Radar",1,1,2545be23517197a79821d84474634e58,images_v2,images_v2,690,535,train
+1176,data/waldo_dataset/images/1176.jpg,data/waldo_dataset/annotations/1176.xml,"5G, DSSS, LTE, Radar",1,1,c8fa6d0faaba648b13c1061648a36ad3,images_v2,images_v2,690,535,test
+1177,data/waldo_dataset/images/1177.jpg,data/waldo_dataset/annotations/1177.xml,"5G, DSSS, LTE, Radar",1,1,c0b3b3028508e8d867350ee5a6c060f3,images_v2,images_v2,690,535,test
+1178,data/waldo_dataset/images/1178.jpg,data/waldo_dataset/annotations/1178.xml,"5G, DSSS, LTE, Radar",1,1,efdde2c5429abde896066c6c5ea6f55c,images_v2,images_v2,690,535,train
+1179,data/waldo_dataset/images/1179.jpg,data/waldo_dataset/annotations/1179.xml,"5G, DSSS, LTE, Radar",1,1,30b4aa15a36544114bea6c41d0cf6053,images_v2,images_v2,690,535,train
+1180,data/waldo_dataset/images/1180.jpg,data/waldo_dataset/annotations/1180.xml,"5G, DSSS, LTE, Radar",1,1,f38cd2c57ade7289d63312472995d347,images_v2,images_v2,690,535,train
+1181,data/waldo_dataset/images/1181.jpg,data/waldo_dataset/annotations/1181.xml,"5G, DSSS, LTE, Radar",1,1,379789b1e965f85a43068664df1bbf90,images_v2,images_v2,690,535,train
+1182,data/waldo_dataset/images/1182.jpg,data/waldo_dataset/annotations/1182.xml,"5G, DSSS, LTE, Radar",1,1,6dac6e56a2975ecd970667e0efebdc6c,images_v2,images_v2,690,535,train
+1183,data/waldo_dataset/images/1183.jpg,data/waldo_dataset/annotations/1183.xml,"5G, DSSS, LTE, Radar",1,1,377f9aaa8db09860dee90defe98a9129,images_v2,images_v2,690,535,train
+1184,data/waldo_dataset/images/1184.jpg,data/waldo_dataset/annotations/1184.xml,"5G, DSSS, LTE, Radar",1,1,18c434dd7791203975137aced177382a,images_v2,images_v2,690,535,test
+1185,data/waldo_dataset/images/1185.jpg,data/waldo_dataset/annotations/1185.xml,"5G, DSSS, LTE, Radar",1,1,4c08de844b30c68c402b521e5a3e4f8b,images_v2,images_v2,690,535,train
+1186,data/waldo_dataset/images/1186.jpg,data/waldo_dataset/annotations/1186.xml,"5G, DSSS, LTE, Radar",1,1,f6f65bf2d9ea59a3c4bd4ac45d004323,images_v2,images_v2,690,535,train
+1187,data/waldo_dataset/images/1187.jpg,data/waldo_dataset/annotations/1187.xml,"5G, DSSS, LTE, Radar",1,1,5b2832c180306e77b5f5bf6f20738a66,images_v2,images_v2,690,535,train
+1188,data/waldo_dataset/images/1188.jpg,data/waldo_dataset/annotations/1188.xml,"5G, DSSS, LTE, Radar",1,1,1686c42bb215ff56f1fe71b1bb0ebee8,images_v2,images_v2,690,535,train
+1189,data/waldo_dataset/images/1189.jpg,data/waldo_dataset/annotations/1189.xml,"5G, DSSS, LTE, Radar",1,1,44ac4e714a4c1f5dd26621bb77894a84,images_v2,images_v2,690,535,train
+1190,data/waldo_dataset/images/1190.jpg,data/waldo_dataset/annotations/1190.xml,"5G, DSSS, LTE, Radar",1,1,ef7e01a735211daa4a8808e065b32387,images_v2,images_v2,690,535,train
+1191,data/waldo_dataset/images/1191.jpg,data/waldo_dataset/annotations/1191.xml,"5G, DSSS, LTE, Radar",1,1,cd6adeb6654074bf8a96d9d27b5aa2eb,images_v2,images_v2,690,535,train
+1192,data/waldo_dataset/images/1192.jpg,data/waldo_dataset/annotations/1192.xml,"5G, DSSS, LTE, Radar",1,1,22fbac35f6ec026159734474838e8a58,images_v2,images_v2,690,535,val
+1193,data/waldo_dataset/images/1193.jpg,data/waldo_dataset/annotations/1193.xml,"5G, DSSS, LTE, Radar",1,1,3a98c9d6ff2b32cc3584e4e257f61fc4,images_v2,images_v2,690,535,train
+1194,data/waldo_dataset/images/1194.jpg,data/waldo_dataset/annotations/1194.xml,"5G, DSSS, LTE, Radar",1,1,5245816b6b509d06de50be29bd5e5b3b,images_v2,images_v2,690,535,train
+1195,data/waldo_dataset/images/1195.jpg,data/waldo_dataset/annotations/1195.xml,"5G, DSSS, LTE, Radar",1,1,5226424d216c32d45a9458001a437f39,images_v2,images_v2,690,535,train
+1196,data/waldo_dataset/images/1196.jpg,data/waldo_dataset/annotations/1196.xml,"5G, DSSS, LTE, Radar",1,1,5038f830ef8cc790d4e6b6bab70db0e1,images_v2,images_v2,690,535,train
+1197,data/waldo_dataset/images/1197.jpg,data/waldo_dataset/annotations/1197.xml,"5G, DSSS, LTE, Radar",1,1,c0e83609374f10696b7edb11f91b30e3,images_v2,images_v2,690,535,train
+1198,data/waldo_dataset/images/1198.jpg,data/waldo_dataset/annotations/1198.xml,"5G, DSSS, LTE, Radar",1,1,cf1ebf6365ba256348b58470e6b0bace,images_v2,images_v2,690,535,train
+1199,data/waldo_dataset/images/1199.jpg,data/waldo_dataset/annotations/1199.xml,"5G, DSSS, LTE, Radar",1,1,64b16e700aed48d1ad2c7b701d35e971,images_v2,images_v2,690,535,test
+12,data/waldo_dataset/images/12.jpg,data/waldo_dataset/annotations/12.xml,"LTE, Radar",0,1,c3436d7cc327ba8344bbfd70cbe3da7b,images,images,690,535,test
+1200,data/waldo_dataset/images/1200.jpg,data/waldo_dataset/annotations/1200.xml,"5G, DSSS, LTE, Radar",1,1,31aa85c9ad902343618dc8824f0a9dea,images_v2,images_v2,690,535,train
+1201,data/waldo_dataset/images/1201.jpg,data/waldo_dataset/annotations/1201.xml,"5G, DSSS, LTE, Radar",1,1,aca002f95dbb707e49d8d7140e32468b,images_v2,images_v2,690,535,train
+1202,data/waldo_dataset/images/1202.jpg,data/waldo_dataset/annotations/1202.xml,"5G, DSSS, LTE, Radar",1,1,8f2fd741bb4aa497f9fceba2520125a7,images_v2,images_v2,690,535,train
+1203,data/waldo_dataset/images/1203.jpg,data/waldo_dataset/annotations/1203.xml,"5G, DSSS, LTE, Radar",1,1,5b89564f8c40fd70916924e34966945c,images_v2,images_v2,690,535,test
+1204,data/waldo_dataset/images/1204.jpg,data/waldo_dataset/annotations/1204.xml,"5G, DSSS, LTE, Radar",1,1,4ce591cab9d463fd53b0b75aa06d5e1a,images_v2,images_v2,690,535,val
+1205,data/waldo_dataset/images/1205.jpg,data/waldo_dataset/annotations/1205.xml,"5G, DSSS, LTE, Radar",1,1,48885f90ccec34b5fa5dded7d0bc5a73,images_v2,images_v2,690,535,train
+1206,data/waldo_dataset/images/1206.jpg,data/waldo_dataset/annotations/1206.xml,"5G, DSSS, LTE, Radar",1,1,83ccb72ab9337d8e4d808f31a6a62e41,images_v2,images_v2,690,535,train
+1207,data/waldo_dataset/images/1207.jpg,data/waldo_dataset/annotations/1207.xml,"5G, DSSS, LTE, Radar",1,1,265350b332dcc2334f38116daf88fc46,images_v2,images_v2,690,535,val
+1208,data/waldo_dataset/images/1208.jpg,data/waldo_dataset/annotations/1208.xml,"5G, DSSS, LTE, Radar",1,1,cba1d82f2d2b71711f1a7ce3e4f293df,images_v2,images_v2,690,535,train
+1209,data/waldo_dataset/images/1209.jpg,data/waldo_dataset/annotations/1209.xml,"5G, DSSS, LTE, Radar",1,1,c6bfa92d339da26890301db2206ed4be,images_v2,images_v2,690,535,val
+121,data/waldo_dataset/images/121.jpg,data/waldo_dataset/annotations/121.xml,"DSSS, LTE, Radar",0,1,3efa20c5c3d521792ccef22469157491,images,images,690,535,train
+1210,data/waldo_dataset/images/1210.jpg,data/waldo_dataset/annotations/1210.xml,"5G, DSSS, LTE, Radar",1,1,381094257f7e3b34dd39b9f9bf3a925c,images_v2,images_v2,690,535,val
+1211,data/waldo_dataset/images/1211.jpg,data/waldo_dataset/annotations/1211.xml,"5G, DSSS, LTE, Radar",1,1,29f5bf2aabcfc91c0d42190ed09ccc73,images_v2,images_v2,690,535,train
+1212,data/waldo_dataset/images/1212.jpg,data/waldo_dataset/annotations/1212.xml,"5G, DSSS, LTE, Radar",1,1,4fa0e275b3b5c39c3ecd807abbe439d3,images_v2,images_v2,690,535,test
+1213,data/waldo_dataset/images/1213.jpg,data/waldo_dataset/annotations/1213.xml,"5G, DSSS, LTE, Radar",1,1,07fbf8518e02ad96fb3ddb6931a68a25,images_v2,images_v2,690,535,train
+1214,data/waldo_dataset/images/1214.jpg,data/waldo_dataset/annotations/1214.xml,"5G, DSSS, LTE, Radar",1,1,f84b13830ac688247d470063b38c9c51,images_v2,images_v2,690,535,train
+1215,data/waldo_dataset/images/1215.jpg,data/waldo_dataset/annotations/1215.xml,"5G, DSSS, LTE, Radar",1,1,366069745de961b5965faeae4ae24520,images_v2,images_v2,690,535,train
+1216,data/waldo_dataset/images/1216.jpg,data/waldo_dataset/annotations/1216.xml,"5G, DSSS, LTE, Radar",1,1,dd05b5bcb5958229cf96efc1f7614a5a,images_v2,images_v2,690,535,train
+1217,data/waldo_dataset/images/1217.jpg,data/waldo_dataset/annotations/1217.xml,"5G, DSSS, LTE, Radar",1,1,e3c5a9f495b899388f2d88222ae67032,images_v2,images_v2,690,535,test
+1218,data/waldo_dataset/images/1218.jpg,data/waldo_dataset/annotations/1218.xml,"5G, DSSS, LTE, Radar",1,1,472c15de2debcf077aeb7557fa963518,images_v2,images_v2,690,535,train
+1219,data/waldo_dataset/images/1219.jpg,data/waldo_dataset/annotations/1219.xml,"5G, DSSS, LTE, Radar",1,1,d7a6f8fb7a86990944b03dc1ed9388c7,images_v2,images_v2,690,535,train
+1220,data/waldo_dataset/images/1220.jpg,data/waldo_dataset/annotations/1220.xml,"5G, DSSS, LTE, Radar",1,1,53b971d23314a84c3410913de04ecc8d,images_v2,images_v2,690,535,train
+1221,data/waldo_dataset/images/1221.jpg,data/waldo_dataset/annotations/1221.xml,"5G, DSSS, LTE, Radar",1,1,0a2997c8bc181bb7e8dc03723bca1f20,images_v2,images_v2,690,535,val
+1222,data/waldo_dataset/images/1222.jpg,data/waldo_dataset/annotations/1222.xml,"5G, DSSS, LTE, Radar",1,1,0c160585128d0aa98b2cc3570d1554bb,images_v2,images_v2,690,535,train
+1223,data/waldo_dataset/images/1223.jpg,data/waldo_dataset/annotations/1223.xml,"5G, DSSS, LTE, Radar",1,1,00e2c89b4be0ef1aa942cd5f85fd1a1f,images_v2,images_v2,690,535,train
+1224,data/waldo_dataset/images/1224.jpg,data/waldo_dataset/annotations/1224.xml,"5G, DSSS, LTE, Radar",1,1,f6e7ef7cdb2908fc3421d58572a9df74,images_v2,images_v2,690,535,train
+1225,data/waldo_dataset/images/1225.jpg,data/waldo_dataset/annotations/1225.xml,"5G, DSSS, LTE, Radar",1,1,f5dbe43a66086820bc3c839ecec1e90e,images_v2,images_v2,690,535,val
+1226,data/waldo_dataset/images/1226.jpg,data/waldo_dataset/annotations/1226.xml,"5G, DSSS, LTE, Radar",1,1,ba51747c1c09050a4c55507b3e7e2f7d,images_v2,images_v2,690,535,test
+1227,data/waldo_dataset/images/1227.jpg,data/waldo_dataset/annotations/1227.xml,"5G, DSSS, LTE, Radar",1,1,77031b00d65d890cbe4a045f0cd81482,images_v2,images_v2,690,535,train
+1228,data/waldo_dataset/images/1228.jpg,data/waldo_dataset/annotations/1228.xml,"5G, DSSS, LTE, Radar",1,1,1315e01b086b7fc82bf31bfc939cdfcf,images_v2,images_v2,690,535,train
+1229,data/waldo_dataset/images/1229.jpg,data/waldo_dataset/annotations/1229.xml,"5G, DSSS, LTE, Radar",1,1,c91a307f4c96c4440b2046e2453746c5,images_v2,images_v2,690,535,val
+1230,data/waldo_dataset/images/1230.jpg,data/waldo_dataset/annotations/1230.xml,"5G, DSSS, LTE, Radar",1,1,756a25b7fc6c8c3304102d1e90299ca4,images_v2,images_v2,690,535,val
+1231,data/waldo_dataset/images/1231.jpg,data/waldo_dataset/annotations/1231.xml,"5G, DSSS, LTE, Radar",1,1,2b88a8c4fffe3b2e079d71253a64ed5b,images_v2,images_v2,690,535,train
+1232,data/waldo_dataset/images/1232.jpg,data/waldo_dataset/annotations/1232.xml,"5G, DSSS, LTE, Radar",1,1,ce7b9d0557fd885cf82d43f5aa90af19,images_v2,images_v2,690,535,train
+1233,data/waldo_dataset/images/1233.jpg,data/waldo_dataset/annotations/1233.xml,"5G, DSSS, LTE, Radar",1,1,058578020b90e1054bfac8d668ca9945,images_v2,images_v2,690,535,train
+1234,data/waldo_dataset/images/1234.jpg,data/waldo_dataset/annotations/1234.xml,"5G, DSSS, LTE, Radar",1,1,22681d6c9343ca78c02fa03a739a2433,images_v2,images_v2,690,535,train
+1235,data/waldo_dataset/images/1235.jpg,data/waldo_dataset/annotations/1235.xml,"5G, DSSS, LTE, Radar",1,1,ecca38a2bcb792c0e538c775265279cc,images_v2,images_v2,690,535,train
+1236,data/waldo_dataset/images/1236.jpg,data/waldo_dataset/annotations/1236.xml,"5G, DSSS, LTE, Radar",1,1,bf527c760e029daad1b33fdb977ca016,images_v2,images_v2,690,535,train
+1237,data/waldo_dataset/images/1237.jpg,data/waldo_dataset/annotations/1237.xml,"5G, DSSS, LTE, Radar",1,1,05768607958fbde3b2cf50b73b768f5a,images_v2,images_v2,690,535,train
+1238,data/waldo_dataset/images/1238.jpg,data/waldo_dataset/annotations/1238.xml,"5G, DSSS, LTE, Radar",1,1,16be477d6d06feb3c4bc14b511f0e060,images_v2,images_v2,690,535,val
+1239,data/waldo_dataset/images/1239.jpg,data/waldo_dataset/annotations/1239.xml,"5G, DSSS, LTE, Radar",1,1,e6094a2d01bafa31557c44ed4f59a74f,images_v2,images_v2,690,535,test
+1240,data/waldo_dataset/images/1240.jpg,data/waldo_dataset/annotations/1240.xml,"5G, DSSS, LTE, Radar",1,1,e3643e816e9a561288b07720e6b035e6,images_v2,images_v2,690,535,val
+1241,data/waldo_dataset/images/1241.jpg,data/waldo_dataset/annotations/1241.xml,"5G, DSSS, LTE, Radar",1,1,102e059fd37b2f55e56052fa850e8d5e,images_v2,images_v2,690,535,val
+1242,data/waldo_dataset/images/1242.jpg,data/waldo_dataset/annotations/1242.xml,"5G, DSSS, LTE, Radar",1,1,0c575bbf6241215aa7a81d9c7f633cfa,images_v2,images_v2,690,535,train
+1243,data/waldo_dataset/images/1243.jpg,data/waldo_dataset/annotations/1243.xml,"5G, DSSS, LTE, Radar",1,1,212b0b09fb255151631fbcf0b0befb82,images_v2,images_v2,690,535,train
+1244,data/waldo_dataset/images/1244.jpg,data/waldo_dataset/annotations/1244.xml,"5G, DSSS, LTE, Radar",1,1,a93ddd3238d658a7feb5d6fe4731fd23,images_v2,images_v2,690,535,val
+1245,data/waldo_dataset/images/1245.jpg,data/waldo_dataset/annotations/1245.xml,"5G, DSSS, LTE, Radar",1,1,9b8a6e4e166b529e8c377f7cc2851164,images_v2,images_v2,690,535,test
+1246,data/waldo_dataset/images/1246.jpg,data/waldo_dataset/annotations/1246.xml,"5G, DSSS, LTE, Radar",1,1,f14f49cd977a2438cedbd1a668549249,images_v2,images_v2,690,535,train
+1247,data/waldo_dataset/images/1247.jpg,data/waldo_dataset/annotations/1247.xml,"5G, DSSS, LTE, Radar",1,1,432910676038e3458602fbd263b416be,images_v2,images_v2,690,535,train
+1248,data/waldo_dataset/images/1248.jpg,data/waldo_dataset/annotations/1248.xml,"5G, DSSS, LTE, Radar",1,1,6f1689aa9ad6b8419e51694abbd6de17,images_v2,images_v2,690,535,train
+1249,data/waldo_dataset/images/1249.jpg,data/waldo_dataset/annotations/1249.xml,"5G, DSSS, LTE, Radar",1,1,cf077a64822d590cc2724f087ec984a2,images_v2,images_v2,690,535,train
+125,data/waldo_dataset/images/125.jpg,data/waldo_dataset/annotations/125.xml,"DSSS, LTE, Radar",0,1,fb4778a8ad41434f11bb9e1b2507bf91,images,images,690,535,train
+1250,data/waldo_dataset/images/1250.jpg,data/waldo_dataset/annotations/1250.xml,"5G, DSSS, LTE, Radar",1,1,5c592ac1867e7c104c8e10d2e97d8ccf,images_v2,images_v2,690,535,train
+1251,data/waldo_dataset/images/1251.jpg,data/waldo_dataset/annotations/1251.xml,"5G, DSSS, LTE, Radar",1,1,afb1908e84192a5e6786eca42a92e1cc,images_v2,images_v2,690,535,train
+1252,data/waldo_dataset/images/1252.jpg,data/waldo_dataset/annotations/1252.xml,"5G, DSSS, LTE, Radar",1,1,ba23983c996d136a8a828ddc16f4348e,images_v2,images_v2,690,535,train
+1253,data/waldo_dataset/images/1253.jpg,data/waldo_dataset/annotations/1253.xml,"5G, DSSS, LTE, Radar",1,1,0b6ee10cef2b8a02d96fe689eb817433,images_v2,images_v2,690,535,test
+1254,data/waldo_dataset/images/1254.jpg,data/waldo_dataset/annotations/1254.xml,"5G, DSSS, LTE, Radar",1,1,a45e908a7c9324337c74faca020eedb2,images_v2,images_v2,690,535,train
+1255,data/waldo_dataset/images/1255.jpg,data/waldo_dataset/annotations/1255.xml,"5G, DSSS, LTE, Radar",1,1,06f5e064faa46e6f56ef1fbf03957edf,images_v2,images_v2,690,535,train
+1256,data/waldo_dataset/images/1256.jpg,data/waldo_dataset/annotations/1256.xml,"5G, DSSS, LTE, Radar",1,1,852f68c240e6661906f2ca9ce6d87a66,images_v2,images_v2,690,535,train
+1257,data/waldo_dataset/images/1257.jpg,data/waldo_dataset/annotations/1257.xml,"5G, DSSS, LTE, Radar",1,1,cfe695e3e194a26fd222bffa2c38f997,images_v2,images_v2,690,535,train
+1258,data/waldo_dataset/images/1258.jpg,data/waldo_dataset/annotations/1258.xml,"5G, DSSS, LTE, Radar",1,1,22f3020160f817be626941ca31083044,images_v2,images_v2,690,535,train
+1259,data/waldo_dataset/images/1259.jpg,data/waldo_dataset/annotations/1259.xml,"5G, DSSS, LTE, Radar",1,1,66828681e9bccd62ec2f9fdd495f7f2c,images_v2,images_v2,690,535,train
+1260,data/waldo_dataset/images/1260.jpg,data/waldo_dataset/annotations/1260.xml,"5G, DSSS, LTE, Radar",1,1,04f6f99d2e2eac83568a747c8014119f,images_v2,images_v2,690,535,train
+1261,data/waldo_dataset/images/1261.jpg,data/waldo_dataset/annotations/1261.xml,"5G, DSSS, LTE, Radar",1,1,f04d27316efd6fb0083b0d033815bd45,images_v2,images_v2,690,535,train
+1262,data/waldo_dataset/images/1262.jpg,data/waldo_dataset/annotations/1262.xml,"5G, DSSS, LTE, Radar",1,1,08087429c13bf93fc1185e2ab8757a9e,images_v2,images_v2,690,535,train
+1263,data/waldo_dataset/images/1263.jpg,data/waldo_dataset/annotations/1263.xml,"5G, DSSS, LTE, Radar",1,1,2b6c0ca73fae77ff915f700b192b0729,images_v2,images_v2,690,535,train
+1264,data/waldo_dataset/images/1264.jpg,data/waldo_dataset/annotations/1264.xml,"5G, DSSS, LTE, Radar",1,1,c6b29a920706246a6982c817048648e4,images_v2,images_v2,690,535,train
+1265,data/waldo_dataset/images/1265.jpg,data/waldo_dataset/annotations/1265.xml,"5G, DSSS, LTE, Radar",1,1,d365f51a5c0a4caaa81413c7ee472488,images_v2,images_v2,690,535,train
+1266,data/waldo_dataset/images/1266.jpg,data/waldo_dataset/annotations/1266.xml,"5G, DSSS, LTE, Radar",1,1,3cbf1c39434247bd6db3d52049ace178,images_v2,images_v2,690,535,val
+1267,data/waldo_dataset/images/1267.jpg,data/waldo_dataset/annotations/1267.xml,"5G, DSSS, LTE, Radar",1,1,fdc08755b218d11bc1c45088a06e8b97,images_v2,images_v2,690,535,val
+1268,data/waldo_dataset/images/1268.jpg,data/waldo_dataset/annotations/1268.xml,"5G, DSSS, LTE, Radar",1,1,9486e8b8e9b3ac0eeb5001d2e6bd8001,images_v2,images_v2,690,535,train
+1269,data/waldo_dataset/images/1269.jpg,data/waldo_dataset/annotations/1269.xml,"5G, DSSS, LTE, Radar",1,1,53263fc45cb6c15ebc82340c3dec2892,images_v2,images_v2,690,535,test
+127,data/waldo_dataset/images/127.jpg,data/waldo_dataset/annotations/127.xml,"DSSS, LTE, Radar",0,1,af4af1d90976643a69d4804176d29bdc,images,images,690,535,train
+1270,data/waldo_dataset/images/1270.jpg,data/waldo_dataset/annotations/1270.xml,"5G, DSSS, LTE, Radar",1,1,430ca0c98bc43b0c371304733e5b7af1,images_v2,images_v2,690,535,train
+1271,data/waldo_dataset/images/1271.jpg,data/waldo_dataset/annotations/1271.xml,"5G, DSSS, LTE, Radar",1,1,316895198067d1654b2367e881ef44c2,images_v2,images_v2,690,535,train
+1272,data/waldo_dataset/images/1272.jpg,data/waldo_dataset/annotations/1272.xml,"5G, DSSS, LTE, Radar",1,1,50fdf1c804a1efd99b5fc432363a2604,images_v2,images_v2,690,535,test
+1273,data/waldo_dataset/images/1273.jpg,data/waldo_dataset/annotations/1273.xml,"5G, DSSS, LTE, Radar",1,1,9037fd0fb1068ee7deceebab89e01602,images_v2,images_v2,690,535,train
+1274,data/waldo_dataset/images/1274.jpg,data/waldo_dataset/annotations/1274.xml,"5G, DSSS, LTE, Radar",1,1,3107aa0ce251a3d61b2922ab70dea4a5,images_v2,images_v2,690,535,train
+1275,data/waldo_dataset/images/1275.jpg,data/waldo_dataset/annotations/1275.xml,"5G, DSSS, LTE, Radar",1,1,c86f95ae210fc1700bd4f692b047710f,images_v2,images_v2,690,535,test
+1276,data/waldo_dataset/images/1276.jpg,data/waldo_dataset/annotations/1276.xml,"5G, DSSS, LTE, Radar",1,1,d025edb4d1e95d7fbdacb2a2550bbfec,images_v2,images_v2,690,535,train
+1277,data/waldo_dataset/images/1277.jpg,data/waldo_dataset/annotations/1277.xml,"5G, DSSS, LTE, Radar",1,1,7334e7f055c6cf3a92265c7d37b2d9c9,images_v2,images_v2,690,535,train
+1278,data/waldo_dataset/images/1278.jpg,data/waldo_dataset/annotations/1278.xml,"5G, DSSS, LTE, Radar",1,1,39793dc416ecc0cac69c7b509ea963ef,images_v2,images_v2,690,535,train
+1279,data/waldo_dataset/images/1279.jpg,data/waldo_dataset/annotations/1279.xml,"5G, DSSS, LTE, Radar",1,1,8551cf20d2349bbb66cf6a88496f7672,images_v2,images_v2,690,535,val
+1280,data/waldo_dataset/images/1280.jpg,data/waldo_dataset/annotations/1280.xml,"5G, DSSS, LTE, Radar",1,1,d87ff50022a3d8025141af641929d895,images_v2,images_v2,690,535,train
+1281,data/waldo_dataset/images/1281.jpg,data/waldo_dataset/annotations/1281.xml,"5G, DSSS, LTE, Radar",1,1,b49445891bd20c5ba306dbb2f4cabac8,images_v2,images_v2,690,535,train
+1282,data/waldo_dataset/images/1282.jpg,data/waldo_dataset/annotations/1282.xml,"5G, DSSS, LTE, Radar",1,1,e7c9e6f331e5aca13640405b4c58bbb7,images_v2,images_v2,690,535,val
+1283,data/waldo_dataset/images/1283.jpg,data/waldo_dataset/annotations/1283.xml,"5G, DSSS, LTE, Radar",1,1,d81774e68fe05499f721cc1681219fb6,images_v2,images_v2,690,535,train
+1284,data/waldo_dataset/images/1284.jpg,data/waldo_dataset/annotations/1284.xml,"5G, DSSS, LTE, Radar",1,1,6269295fd0b3f090a07fb72b1bf58706,images_v2,images_v2,690,535,train
+1285,data/waldo_dataset/images/1285.jpg,data/waldo_dataset/annotations/1285.xml,"5G, DSSS, LTE, Radar",1,1,e8c2e574613b8bc5bfe733e55d9c805f,images_v2,images_v2,690,535,train
+1286,data/waldo_dataset/images/1286.jpg,data/waldo_dataset/annotations/1286.xml,"5G, DSSS, LTE, Radar",1,1,03fea74350b72625611a3bf28531a77c,images_v2,images_v2,690,535,val
+1287,data/waldo_dataset/images/1287.jpg,data/waldo_dataset/annotations/1287.xml,"5G, DSSS, LTE, Radar",1,1,00ae6c0fc61371b8da0cd6cbbb25e876,images_v2,images_v2,690,535,train
+1288,data/waldo_dataset/images/1288.jpg,data/waldo_dataset/annotations/1288.xml,"5G, DSSS, LTE, Radar",1,1,9c8152956660c54103cb40201d6b0a8f,images_v2,images_v2,690,535,train
+1289,data/waldo_dataset/images/1289.jpg,data/waldo_dataset/annotations/1289.xml,"5G, DSSS, LTE, Radar",1,1,0d7cb6bfbfef9e52a35aafc1768147a0,images_v2,images_v2,690,535,train
+129,data/waldo_dataset/images/129.jpg,data/waldo_dataset/annotations/129.xml,"DSSS, LTE, Radar",0,1,9ae377563233187e52d1bcd5f37dc43b,images,images,690,535,test
+1290,data/waldo_dataset/images/1290.jpg,data/waldo_dataset/annotations/1290.xml,"5G, DSSS, LTE, Radar",1,1,b5cdf194a8a986e01bcd79e1865a9daf,images_v2,images_v2,690,535,train
+1291,data/waldo_dataset/images/1291.jpg,data/waldo_dataset/annotations/1291.xml,"5G, DSSS, LTE, Radar",1,1,54df32da1cd7934daf918cec3e0be209,images_v2,images_v2,690,535,train
+1292,data/waldo_dataset/images/1292.jpg,data/waldo_dataset/annotations/1292.xml,"5G, DSSS, LTE, Radar",1,1,6c70b60e718991c818260ab7ad6a8440,images_v2,images_v2,690,535,train
+1293,data/waldo_dataset/images/1293.jpg,data/waldo_dataset/annotations/1293.xml,"5G, DSSS, LTE, Radar",1,1,d651901f32823985ecfe8844b6cc4759,images_v2,images_v2,690,535,train
+1294,data/waldo_dataset/images/1294.jpg,data/waldo_dataset/annotations/1294.xml,"5G, DSSS, LTE, Radar",1,1,ee6d990986b521c0fa9cbd9f279c3a29,images_v2,images_v2,690,535,train
+1295,data/waldo_dataset/images/1295.jpg,data/waldo_dataset/annotations/1295.xml,"5G, DSSS, LTE, Radar",1,1,fd5b7bbce9e21fef00efb0aea5b89c03,images_v2,images_v2,690,535,val
+1296,data/waldo_dataset/images/1296.jpg,data/waldo_dataset/annotations/1296.xml,"5G, DSSS, LTE, Radar",1,1,356620be6f305b79b13b78e537e4ad61,images_v2,images_v2,690,535,test
+1297,data/waldo_dataset/images/1297.jpg,data/waldo_dataset/annotations/1297.xml,"5G, DSSS, LTE, Radar",1,1,57787e0c168e43cd64a17229e64f155e,images_v2,images_v2,690,535,train
+1298,data/waldo_dataset/images/1298.jpg,data/waldo_dataset/annotations/1298.xml,"5G, DSSS, LTE, Radar",1,1,d67330d1db75684f312eb9a5c7b851f4,images_v2,images_v2,690,535,train
+1299,data/waldo_dataset/images/1299.jpg,data/waldo_dataset/annotations/1299.xml,"5G, DSSS, LTE, Radar",1,1,16dcdd5eeeebbc3bae819cd95ba65f1b,images_v2,images_v2,690,535,train
+13,data/waldo_dataset/images/13.jpg,data/waldo_dataset/annotations/13.xml,"LTE, Radar",0,1,f727ddaf9ecbc69cac2e0d14f55ec4fb,images,images,690,535,train
+130,data/waldo_dataset/images/130.jpg,data/waldo_dataset/annotations/130.xml,"DSSS, LTE, Radar",0,1,d27e93a022153fd567cca700ed2faf55,images,images,690,535,train
+1300,data/waldo_dataset/images/1300.jpg,data/waldo_dataset/annotations/1300.xml,"5G, DSSS, LTE, Radar",1,1,28a4a91f628a3720b24bc8e04574ccaa,images_v2,images_v2,690,535,train
+1301,data/waldo_dataset/images/1301.jpg,data/waldo_dataset/annotations/1301.xml,"5G, DSSS, LTE, Radar",1,1,58e7a5853f63504b42b82da964db331c,images_v2,images_v2,690,535,train
+1302,data/waldo_dataset/images/1302.jpg,data/waldo_dataset/annotations/1302.xml,"5G, DSSS, LTE, Radar",1,1,2900f4ce371ccba0d2f4f7eb1848ec9c,images_v2,images_v2,690,535,val
+1303,data/waldo_dataset/images/1303.jpg,data/waldo_dataset/annotations/1303.xml,"5G, DSSS, LTE, Radar",1,1,c61e13d7b353ed3a6a3bbb2f4347fb0d,images_v2,images_v2,690,535,test
+1304,data/waldo_dataset/images/1304.jpg,data/waldo_dataset/annotations/1304.xml,"5G, DSSS, LTE, Radar",1,1,91ade69464fbf9882b17e05f3e6bedfe,images_v2,images_v2,690,535,train
+1305,data/waldo_dataset/images/1305.jpg,data/waldo_dataset/annotations/1305.xml,"5G, DSSS, LTE, Radar",1,1,a3e02ada271c33ed40186c317cdf3200,images_v2,images_v2,690,535,val
+1306,data/waldo_dataset/images/1306.jpg,data/waldo_dataset/annotations/1306.xml,"5G, DSSS, LTE, Radar",1,1,ed9176609bd94e3b09e258e67fb6e710,images_v2,images_v2,690,535,train
+1307,data/waldo_dataset/images/1307.jpg,data/waldo_dataset/annotations/1307.xml,"5G, DSSS, LTE, Radar",1,1,459219e8f207ab50bcd86cb8fe501544,images_v2,images_v2,690,535,val
+1308,data/waldo_dataset/images/1308.jpg,data/waldo_dataset/annotations/1308.xml,"5G, DSSS, LTE, Radar",1,1,0d6fdf2b541bc04913dbaf3c1795a7de,images_v2,images_v2,690,535,train
+1309,data/waldo_dataset/images/1309.jpg,data/waldo_dataset/annotations/1309.xml,"5G, DSSS, LTE, Radar",1,1,b395e05fab86adeb432209ab397d5921,images_v2,images_v2,690,535,train
+131,data/waldo_dataset/images/131.jpg,data/waldo_dataset/annotations/131.xml,"5G, DSSS, Radar",1,1,12d5ce4aa080a1af20f6b42b9f3c4ebd,images,images,690,535,train
+1310,data/waldo_dataset/images/1310.jpg,data/waldo_dataset/annotations/1310.xml,"5G, DSSS, LTE, Radar",1,1,728b90c22fe904c4171c065d053041dc,images_v2,images_v2,690,535,train
+1311,data/waldo_dataset/images/1311.jpg,data/waldo_dataset/annotations/1311.xml,"5G, DSSS, LTE, Radar",1,1,822dd9b0742a5d9db8d5ea5ed1d36e27,images_v2,images_v2,690,535,train
+1312,data/waldo_dataset/images/1312.jpg,data/waldo_dataset/annotations/1312.xml,"5G, DSSS, LTE, Radar",1,1,5983026b6aef6746d6cbaeb18f36f638,images_v2,images_v2,690,535,test
+1313,data/waldo_dataset/images/1313.jpg,data/waldo_dataset/annotations/1313.xml,"5G, DSSS, LTE, Radar",1,1,724aa399de73553ff2ae5d2ffac0ae81,images_v2,images_v2,690,535,train
+1314,data/waldo_dataset/images/1314.jpg,data/waldo_dataset/annotations/1314.xml,"5G, DSSS, LTE, Radar",1,1,836d26cf874c1bf7d03c3ebaff47baa2,images_v2,images_v2,690,535,train
+1315,data/waldo_dataset/images/1315.jpg,data/waldo_dataset/annotations/1315.xml,"5G, DSSS, LTE, Radar",1,1,b920b575ded2a49755a32db0ada2150f,images_v2,images_v2,690,535,train
+1316,data/waldo_dataset/images/1316.jpg,data/waldo_dataset/annotations/1316.xml,"5G, DSSS, LTE, Radar",1,1,139310b120481413792b6ee464e4208e,images_v2,images_v2,690,535,test
+1317,data/waldo_dataset/images/1317.jpg,data/waldo_dataset/annotations/1317.xml,"5G, DSSS, LTE, Radar",1,1,3e29f4d9a4e9be219296e12a7a3307c3,images_v2,images_v2,690,535,test
+1318,data/waldo_dataset/images/1318.jpg,data/waldo_dataset/annotations/1318.xml,"5G, DSSS, LTE, Radar",1,1,36eb9cb77b948bc0fa202260f9032b0a,images_v2,images_v2,690,535,train
+1319,data/waldo_dataset/images/1319.jpg,data/waldo_dataset/annotations/1319.xml,"5G, DSSS, LTE, Radar",1,1,3775df44da1fcad5549d8ff5939e7c39,images_v2,images_v2,690,535,train
+132,data/waldo_dataset/images/132.jpg,data/waldo_dataset/annotations/132.xml,"5G, DSSS, Radar",1,1,db41247f4fa432010471dd174aebdc15,images,images,690,535,val
+1320,data/waldo_dataset/images/1320.jpg,data/waldo_dataset/annotations/1320.xml,"5G, DSSS, LTE, Radar",1,1,f73c80410020ade5b601a17b13155f47,images_v2,images_v2,690,535,val
+134,data/waldo_dataset/images/134.jpg,data/waldo_dataset/annotations/134.xml,"5G, DSSS, Radar",1,1,fb1b22861a83cd9bb856320e2435a0dd,images,images,690,535,train
+137,data/waldo_dataset/images/137.jpg,data/waldo_dataset/annotations/137.xml,"5G, DSSS, Radar",1,1,1331da1dfe07ad9a005a53de7d246cc6,images,images,690,535,train
+138,data/waldo_dataset/images/138.jpg,data/waldo_dataset/annotations/138.xml,"5G, DSSS, Radar",1,1,2654acafc903f85456fae1336bd2471f,images,images,690,535,train
+14,data/waldo_dataset/images/14.jpg,data/waldo_dataset/annotations/14.xml,"LTE, Radar",0,1,5db8a31c8bab6c17cc0c77b8a707e293,images,images,690,535,train
+144,data/waldo_dataset/images/144.jpg,data/waldo_dataset/annotations/144.xml,"5G, DSSS, Radar",1,1,64d327545ce4134974804f7624a528b6,images,images,690,535,test
+145,data/waldo_dataset/images/145.jpg,data/waldo_dataset/annotations/145.xml,"5G, DSSS, Radar",1,1,440ae9f20446159e4a2ca0c9c58c5728,images,images,690,535,train
+148,data/waldo_dataset/images/148.jpg,data/waldo_dataset/annotations/148.xml,"5G, DSSS, Radar",1,1,ede772af93c5c9b500bbec1c195c2482,images,images,690,535,val
+149,data/waldo_dataset/images/149.jpg,data/waldo_dataset/annotations/149.xml,"5G, DSSS, Radar",1,1,e96e142d5ed2338b327d2690ba7dcb77,images,images,690,535,val
+15,data/waldo_dataset/images/15.jpg,data/waldo_dataset/annotations/15.xml,"LTE, Radar",0,1,636abcc851ef8ab6ab04eda88fdf614e,images,images,690,535,train
+153,data/waldo_dataset/images/153.jpg,data/waldo_dataset/annotations/153.xml,"5G, DSSS, Radar",1,1,b70caa1a055d76127e9b8dafccaa78f5,images,images,690,535,train
+155,data/waldo_dataset/images/155.jpg,data/waldo_dataset/annotations/155.xml,"5G, DSSS, Radar",1,1,74ffd38c908a11a40c19ff7c50cd5215,images,images,690,535,train
+157,data/waldo_dataset/images/157.jpg,data/waldo_dataset/annotations/157.xml,"5G, DSSS, Radar",1,1,e255a272427f18823938972d11277005,images,images,690,535,val
+158,data/waldo_dataset/images/158.jpg,data/waldo_dataset/annotations/158.xml,"5G, DSSS, Radar",1,1,8a85b14bfe117f2a048daea98b7ff71d,images,images,690,535,val
+16,data/waldo_dataset/images/16.jpg,data/waldo_dataset/annotations/16.xml,"LTE, Radar",0,1,173da5e4f0d01562bfa4d7c287f29d03,images,images,690,535,train
+161,data/waldo_dataset/images/161.jpg,data/waldo_dataset/annotations/161.xml,"5G, DSSS, Radar",1,1,a76032884318a768c50e0208428aeac2,images,images,690,535,val
+162,data/waldo_dataset/images/162.jpg,data/waldo_dataset/annotations/162.xml,"5G, DSSS, Radar",1,1,f8147dc688562fc247c80ce64524187a,images,images,690,535,train
+166,data/waldo_dataset/images/166.jpg,data/waldo_dataset/annotations/166.xml,"5G, DSSS, Radar",1,1,4e8b8d281926039d747cf00d85dd62cb,images,images,690,535,train
+17,data/waldo_dataset/images/17.jpg,data/waldo_dataset/annotations/17.xml,"LTE, Radar",0,1,cddb9ebac07998c60f9658b76ca9df41,images,images,690,535,train
+172,data/waldo_dataset/images/172.jpg,data/waldo_dataset/annotations/172.xml,"5G, DSSS, Radar",1,1,3be3bc5a9986b26170c69eef8de5c8b1,images,images,690,535,test
+176,data/waldo_dataset/images/176.jpg,data/waldo_dataset/annotations/176.xml,"5G, DSSS, Radar",1,1,d398039661dfd8ba762d892b962f589a,images,images,690,535,val
+178,data/waldo_dataset/images/178.jpg,data/waldo_dataset/annotations/178.xml,"5G, DSSS, Radar",1,1,8141783ca8b4490af1034a46ed2ef58a,images,images,690,535,train
+179,data/waldo_dataset/images/179.jpg,data/waldo_dataset/annotations/179.xml,"5G, DSSS, Radar",1,1,11f9e6e33d80cdf134fcd5dd2a8db9f7,images,images,690,535,train
+18,data/waldo_dataset/images/18.jpg,data/waldo_dataset/annotations/18.xml,"LTE, Radar",0,1,40971b61ca52e89851c0daf7259d5986,images,images,690,535,train
+181,data/waldo_dataset/images/181.jpg,data/waldo_dataset/annotations/181.xml,"5G, LTE, Radar",1,1,f3b0109d01e888193d22c6d086887b97,images,images,690,535,train
+182,data/waldo_dataset/images/182.jpg,data/waldo_dataset/annotations/182.xml,"5G, LTE, Radar",1,1,d1689d3b161e8a4835f180d44d19a63a,images,images,690,535,train
+184,data/waldo_dataset/images/184.jpg,data/waldo_dataset/annotations/184.xml,"5G, LTE, Radar",1,1,d1f4a96916b5ee8fe67734f3055d7377,images,images,690,535,train
+19,data/waldo_dataset/images/19.jpg,data/waldo_dataset/annotations/19.xml,"LTE, Radar",0,1,b6cf74c86a701fbf738392114be34eb5,images,images,690,535,test
+190,data/waldo_dataset/images/190.jpg,data/waldo_dataset/annotations/190.xml,"5G, LTE, Radar",1,1,11ef180daf90a26ec1f65cfe224debd9,images,images,690,535,train
+191,data/waldo_dataset/images/191.jpg,data/waldo_dataset/annotations/191.xml,"5G, LTE, Radar",1,1,b9c8b4cd3a2617ed0aaeaa08f1fc007f,images,images,690,535,train
+194,data/waldo_dataset/images/194.jpg,data/waldo_dataset/annotations/194.xml,"5G, LTE, Radar",1,1,63463409f4c6412aae239bb6d43b294c,images,images,690,535,train
+199,data/waldo_dataset/images/199.jpg,data/waldo_dataset/annotations/199.xml,"5G, LTE, Radar",1,1,dd965379a415f061309a82072cf0651c,images,images,690,535,train
+2,data/waldo_dataset/images/2.jpg,data/waldo_dataset/annotations/2.xml,"LTE, Radar",0,1,98e5173f459e72d2ad19e61e74ee98b5,images,images,690,535,test
+20,data/waldo_dataset/images/20.jpg,data/waldo_dataset/annotations/20.xml,"LTE, Radar",0,1,eaf61aa48654c832c74fb521afff5e37,images,images,690,535,train
+200,data/waldo_dataset/images/200.jpg,data/waldo_dataset/annotations/200.xml,"5G, LTE, Radar",1,1,f0dc09ff8d400ccfbf9dc8cbe719ec8e,images,images,690,535,train
+202,data/waldo_dataset/images/202.jpg,data/waldo_dataset/annotations/202.xml,"5G, LTE, Radar",1,1,b354f4561b2b6eb29a003cb2703eeb6f,images,images,690,535,train
+205,data/waldo_dataset/images/205.jpg,data/waldo_dataset/annotations/205.xml,"5G, LTE, Radar",1,1,2ad210396443359014e6cdc62cf44bda,images,images,690,535,train
+208,data/waldo_dataset/images/208.jpg,data/waldo_dataset/annotations/208.xml,"5G, LTE, Radar",1,1,972e043b85fb71e4677fc358244c0f52,images,images,690,535,test
+21,data/waldo_dataset/images/21.jpg,data/waldo_dataset/annotations/21.xml,"LTE, Radar",0,1,3b9ac2541bddab1604e0eeb122468d50,images,images,690,535,train
+213,data/waldo_dataset/images/213.jpg,data/waldo_dataset/annotations/213.xml,"5G, LTE, Radar",1,1,084cf4b0fb163f4035237d20cddb0010,images,images,690,535,train
+216,data/waldo_dataset/images/216.jpg,data/waldo_dataset/annotations/216.xml,"5G, LTE, Radar",1,1,c8d9d134e2965713ab7afd93d7c3c44e,images,images,690,535,train
+217,data/waldo_dataset/images/217.jpg,data/waldo_dataset/annotations/217.xml,"5G, LTE, Radar",1,1,4bc4f6a572dd7b1613eacf5054571b54,images,images,690,535,val
+218,data/waldo_dataset/images/218.jpg,data/waldo_dataset/annotations/218.xml,"5G, LTE, Radar",1,1,9424799b5ac24ebf28b87e11e8b8042d,images,images,690,535,train
+22,data/waldo_dataset/images/22.jpg,data/waldo_dataset/annotations/22.xml,"LTE, Radar",0,1,8e19b04a1aee704be48c23a061aeeedc,images,images,690,535,train
+221,data/waldo_dataset/images/221.jpg,data/waldo_dataset/annotations/221.xml,"5G, DSSS, LTE, Radar",1,1,4fc0b1c82c9fe2020945b6674af6961d,images,images,690,535,train
+222,data/waldo_dataset/images/222.jpg,data/waldo_dataset/annotations/222.xml,"5G, DSSS, LTE, Radar",1,1,3897138286a581bd71ff71763f162f07,images,images,690,535,train
+223,data/waldo_dataset/images/223.jpg,data/waldo_dataset/annotations/223.xml,"5G, DSSS, LTE, Radar",1,1,cf1890a370ecbc612e63c634aac31467,images,images,690,535,train
+224,data/waldo_dataset/images/224.jpg,data/waldo_dataset/annotations/224.xml,"5G, DSSS, LTE, Radar",1,1,6d95f04d78166cbf5575fc02911cfd35,images,images,690,535,train
+225,data/waldo_dataset/images/225.jpg,data/waldo_dataset/annotations/225.xml,"5G, DSSS, LTE, Radar",1,1,653212ce85992109f3d36dc2013e488a,images,images,690,535,train
+226,data/waldo_dataset/images/226.jpg,data/waldo_dataset/annotations/226.xml,"5G, DSSS, LTE, Radar",1,1,7e7f12cdef1c3ec4596709e4c36e37f9,images,images,690,535,train
+227,data/waldo_dataset/images/227.jpg,data/waldo_dataset/annotations/227.xml,"5G, DSSS, LTE, Radar",1,1,ec74bfad5446fd78caf4e0a5c9f6809b,images,images,690,535,train
+229,data/waldo_dataset/images/229.jpg,data/waldo_dataset/annotations/229.xml,"5G, DSSS, LTE, Radar",1,1,f022d82fc800ae9b7dbd6944ce8bb3f4,images,images,690,535,test
+23,data/waldo_dataset/images/23.jpg,data/waldo_dataset/annotations/23.xml,"LTE, Radar",0,1,de2e4ab4abb03eb54ea48e725e264f61,images,images,690,535,train
+230,data/waldo_dataset/images/230.jpg,data/waldo_dataset/annotations/230.xml,"5G, DSSS, LTE, Radar",1,1,fc917ebc6fa6f3f15e378af52d017647,images,images,690,535,train
+231,data/waldo_dataset/images/231.jpg,data/waldo_dataset/annotations/231.xml,"5G, DSSS, LTE, Radar",1,1,8f3798188b0b9a3f40d77543aa169abe,images,images,690,535,train
+232,data/waldo_dataset/images/232.jpg,data/waldo_dataset/annotations/232.xml,"5G, DSSS, LTE, Radar",1,1,f4440239e31e22c4326edd80065f6994,images,images,690,535,train
+234,data/waldo_dataset/images/234.jpg,data/waldo_dataset/annotations/234.xml,"5G, DSSS, LTE, Radar",1,1,55040245fc8c92f53c4fd05cd4e67fd3,images,images,690,535,train
+235,data/waldo_dataset/images/235.jpg,data/waldo_dataset/annotations/235.xml,"5G, DSSS, LTE, Radar",1,1,8c119b0cf056116a7dad80eb0aa35dab,images,images,690,535,train
+236,data/waldo_dataset/images/236.jpg,data/waldo_dataset/annotations/236.xml,"5G, DSSS, LTE, Radar",1,1,eec6f96b219aadeaebafd32cedc5f707,images,images,690,535,train
+237,data/waldo_dataset/images/237.jpg,data/waldo_dataset/annotations/237.xml,"5G, DSSS, LTE, Radar",1,1,43ac856f2098fdf895aaacca34b9d2c8,images,images,690,535,val
+238,data/waldo_dataset/images/238.jpg,data/waldo_dataset/annotations/238.xml,"5G, DSSS, LTE, Radar",1,1,d8174a1a7733d4099f712c19dbc45c53,images,images,690,535,train
+239,data/waldo_dataset/images/239.jpg,data/waldo_dataset/annotations/239.xml,"5G, DSSS, LTE, Radar",1,1,8af36e37edcdd19bc0a2793fb492903e,images,images,690,535,val
+24,data/waldo_dataset/images/24.jpg,data/waldo_dataset/annotations/24.xml,"LTE, Radar",0,1,8ee98e9a7577e3b897db3587cdef85d5,images,images,690,535,train
+240,data/waldo_dataset/images/240.jpg,data/waldo_dataset/annotations/240.xml,"5G, DSSS, LTE, Radar",1,1,38050211cace51969021f363beb71108,images,images,690,535,train
+241,data/waldo_dataset/images/241.jpg,data/waldo_dataset/annotations/241.xml,"5G, DSSS, LTE, Radar",1,1,b68c4975035597f9d8f3029e473c93f9,images,images,690,535,val
+242,data/waldo_dataset/images/242.jpg,data/waldo_dataset/annotations/242.xml,"5G, DSSS, LTE, Radar",1,1,984fbd7c23a8594c609cb7cab72c4186,images,images,690,535,train
+243,data/waldo_dataset/images/243.jpg,data/waldo_dataset/annotations/243.xml,"5G, DSSS, LTE, Radar",1,1,c54cebba985f7e61ec39029ce66783c1,images,images,690,535,train
+244,data/waldo_dataset/images/244.jpg,data/waldo_dataset/annotations/244.xml,"5G, DSSS, LTE, Radar",1,1,cdd459ebfa0ca665e291114e4495b253,images,images,690,535,train
+245,data/waldo_dataset/images/245.jpg,data/waldo_dataset/annotations/245.xml,"5G, DSSS, LTE, Radar",1,1,1fe82479f77505ab1157d18ceb63f39e,images,images,690,535,train
+246,data/waldo_dataset/images/246.jpg,data/waldo_dataset/annotations/246.xml,"5G, DSSS, LTE, Radar",1,1,57099f0ffff496c9da439c2366203d12,images,images,690,535,train
+248,data/waldo_dataset/images/248.jpg,data/waldo_dataset/annotations/248.xml,"5G, DSSS, LTE, Radar",1,1,81ea448074174022c017beb1bd1047c4,images,images,690,535,train
+249,data/waldo_dataset/images/249.jpg,data/waldo_dataset/annotations/249.xml,"5G, DSSS, LTE, Radar",1,1,7d42ebc8988ead89982f57089193f379,images,images,690,535,train
+250,data/waldo_dataset/images/250.jpg,data/waldo_dataset/annotations/250.xml,"5G, DSSS, LTE, Radar",1,1,5d734cf97840e2013847952d3ebd5772,images,images,690,535,train
+251,data/waldo_dataset/images/251.jpg,data/waldo_dataset/annotations/251.xml,"5G, DSSS, LTE, Radar",1,1,bd84a2d142321145572578ded961a686,images,images,690,535,train
+252,data/waldo_dataset/images/252.jpg,data/waldo_dataset/annotations/252.xml,"5G, DSSS, LTE, Radar",1,1,91b3787573d488f2e7ff62999889a13e,images,images,690,535,train
+253,data/waldo_dataset/images/253.jpg,data/waldo_dataset/annotations/253.xml,"5G, DSSS, LTE, Radar",1,1,175bddead75cd3a0548796d4e5a88fc3,images,images,690,535,test
+254,data/waldo_dataset/images/254.jpg,data/waldo_dataset/annotations/254.xml,"5G, DSSS, LTE, Radar",1,1,d26f57ed05bb182b1c1d88cd61f47989,images,images,690,535,train
+255,data/waldo_dataset/images/255.jpg,data/waldo_dataset/annotations/255.xml,"5G, DSSS, LTE, Radar",1,1,5843540cf3698757290650a186817c99,images,images,690,535,train
+256,data/waldo_dataset/images/256.jpg,data/waldo_dataset/annotations/256.xml,"5G, DSSS, LTE, Radar",1,1,986bf23c4fbb3cd03433ea2023f78334,images,images,690,535,train
+257,data/waldo_dataset/images/257.jpg,data/waldo_dataset/annotations/257.xml,"5G, DSSS, LTE, Radar",1,1,253b370b56ef4b29a7fac8ac5aba8cd5,images,images,690,535,train
+258,data/waldo_dataset/images/258.jpg,data/waldo_dataset/annotations/258.xml,"5G, DSSS, LTE, Radar",1,1,3b09f023ba8e2da4aad410c6682cdf7a,images,images,690,535,val
+259,data/waldo_dataset/images/259.jpg,data/waldo_dataset/annotations/259.xml,"5G, DSSS, LTE, Radar",1,1,8648c27d109509c66c95cabbe7528069,images,images,690,535,test
+26,data/waldo_dataset/images/26.jpg,data/waldo_dataset/annotations/26.xml,"LTE, Radar",0,1,436bf9f1e60d5f2641cb23b005d96ff2,images,images,690,535,train
+260,data/waldo_dataset/images/260.jpg,data/waldo_dataset/annotations/260.xml,"5G, DSSS, LTE, Radar",1,1,d2171968f0d9c050f25c3a6722b34f13,images,images,690,535,train
+261,data/waldo_dataset/images/261.jpg,data/waldo_dataset/annotations/261.xml,"5G, DSSS, LTE, Radar",1,1,06220dbbec5b6bcb9b73ca1ffdb9a5f8,images,images,690,535,train
+262,data/waldo_dataset/images/262.jpg,data/waldo_dataset/annotations/262.xml,"5G, DSSS, LTE, Radar",1,1,306a9bf2cb205b7b8b719faf99c1d9b7,images,images,690,535,train
+263,data/waldo_dataset/images/263.jpg,data/waldo_dataset/annotations/263.xml,"5G, DSSS, LTE, Radar",1,1,5f9ab8a5d7155a4f1695d15db8916163,images,images,690,535,val
+264,data/waldo_dataset/images/264.jpg,data/waldo_dataset/annotations/264.xml,"5G, DSSS, LTE, Radar",1,1,b94e5a9d9ba845f12f7acf6ca2d85207,images,images,690,535,train
+265,data/waldo_dataset/images/265.jpg,data/waldo_dataset/annotations/265.xml,"5G, DSSS, LTE, Radar",1,1,e9cd724b5e3434e9e82ea267517cda62,images,images,690,535,train
+266,data/waldo_dataset/images/266.jpg,data/waldo_dataset/annotations/266.xml,"5G, DSSS, LTE, Radar",1,1,94bf5b2505f8d19afd89eacf1597a8d2,images,images,690,535,test
+267,data/waldo_dataset/images/267.jpg,data/waldo_dataset/annotations/267.xml,"5G, DSSS, LTE, Radar",1,1,d45da69e13de91e5fd3b7f16ae07ffb2,images,images,690,535,val
+268,data/waldo_dataset/images/268.jpg,data/waldo_dataset/annotations/268.xml,"5G, DSSS, LTE, Radar",1,1,5a1afff3d8bfcaaad2d6fcfa790c7ca8,images,images,690,535,train
+269,data/waldo_dataset/images/269.jpg,data/waldo_dataset/annotations/269.xml,"5G, DSSS, LTE, Radar",1,1,0da81bf5ab257c1f4eaa530f8ada1fb8,images,images,690,535,train
+27,data/waldo_dataset/images/27.jpg,data/waldo_dataset/annotations/27.xml,"LTE, Radar",0,1,14087f11e5fe154055d0b993a28332bb,images,images,690,535,train
+270,data/waldo_dataset/images/270.jpg,data/waldo_dataset/annotations/270.xml,"5G, DSSS, LTE, Radar",1,1,67e4dfd33e8815b429ce3911ae9c693c,images,images,690,535,train
+271,data/waldo_dataset/images/271.jpg,data/waldo_dataset/annotations/271.xml,"5G, DSSS, LTE, Radar",1,1,33b35a14eb0703c9f04187afffaac270,images,images,690,535,test
+272,data/waldo_dataset/images/272.jpg,data/waldo_dataset/annotations/272.xml,"5G, DSSS, LTE, Radar",1,1,65d9a524fb8c8f07ea7312c0f236d457,images,images,690,535,train
+274,data/waldo_dataset/images/274.jpg,data/waldo_dataset/annotations/274.xml,"5G, DSSS, LTE, Radar",1,1,2aa51ce2442389d0860d3e946720b15b,images,images,690,535,train
+275,data/waldo_dataset/images/275.jpg,data/waldo_dataset/annotations/275.xml,"5G, DSSS, LTE, Radar",1,1,a773e98bbbacdc1b296639f03485d904,images,images,690,535,test
+276,data/waldo_dataset/images/276.jpg,data/waldo_dataset/annotations/276.xml,"5G, DSSS, LTE, Radar",1,1,48891bda462632f342199c3604759e04,images,images,690,535,train
+278,data/waldo_dataset/images/278.jpg,data/waldo_dataset/annotations/278.xml,"5G, DSSS, LTE, Radar",1,1,4565ef3857850bc10de52a13f4746864,images,images,690,535,train
+279,data/waldo_dataset/images/279.jpg,data/waldo_dataset/annotations/279.xml,"5G, DSSS, LTE, Radar",1,1,c6d766d68adf794d934dd5093b558713,images,images,690,535,train
+28,data/waldo_dataset/images/28.jpg,data/waldo_dataset/annotations/28.xml,"LTE, Radar",0,1,b665369f930d58e04b5745732a33b26c,images,images,690,535,val
+280,data/waldo_dataset/images/280.jpg,data/waldo_dataset/annotations/280.xml,"5G, DSSS, LTE, Radar",1,1,05a8285dfc1e7d52ca94239358b29fd4,images,images,690,535,train
+281,data/waldo_dataset/images/281.jpg,data/waldo_dataset/annotations/281.xml,"5G, DSSS, LTE, Radar",1,1,9377a527d06405ab460fdb1c38e9a487,images,images,690,535,train
+282,data/waldo_dataset/images/282.jpg,data/waldo_dataset/annotations/282.xml,"5G, DSSS, LTE, Radar",1,1,f7817ca59fb7741465340f433499018b,images,images,690,535,train
+283,data/waldo_dataset/images/283.jpg,data/waldo_dataset/annotations/283.xml,"5G, DSSS, LTE, Radar",1,1,43078e039f6a735de22189e7c2a241db,images,images,690,535,train
+284,data/waldo_dataset/images/284.jpg,data/waldo_dataset/annotations/284.xml,"5G, DSSS, LTE, Radar",1,1,82ebb4ac4134edca0892fd8ffd1fffc6,images,images,690,535,test
+285,data/waldo_dataset/images/285.jpg,data/waldo_dataset/annotations/285.xml,"5G, DSSS, LTE, Radar",1,1,9344e0b4652a6c93e5e648f80932f47b,images,images,690,535,train
+286,data/waldo_dataset/images/286.jpg,data/waldo_dataset/annotations/286.xml,"5G, DSSS, LTE, Radar",1,1,8a43f79514cbee677c474f58cf44cb7c,images,images,690,535,train
+288,data/waldo_dataset/images/288.jpg,data/waldo_dataset/annotations/288.xml,"5G, DSSS, LTE, Radar",1,1,96436b210054a12ec8ae6860a745c688,images,images,690,535,train
+289,data/waldo_dataset/images/289.jpg,data/waldo_dataset/annotations/289.xml,"5G, DSSS, LTE, Radar",1,1,70d8f82e7412a1ac607db8e87b9bd6f1,images,images,690,535,val
+29,data/waldo_dataset/images/29.jpg,data/waldo_dataset/annotations/29.xml,"LTE, Radar",0,1,40e3039d2f93095db3f0d967da1104b7,images,images,690,535,val
+290,data/waldo_dataset/images/290.jpg,data/waldo_dataset/annotations/290.xml,"5G, DSSS, LTE, Radar",1,1,2f4abd573f382e830d30e42b5321b021,images,images,690,535,test
+291,data/waldo_dataset/images/291.jpg,data/waldo_dataset/annotations/291.xml,"5G, DSSS, LTE, Radar",1,1,ecb17c4e62652eef0e6088306d0fe871,images,images,690,535,train
+292,data/waldo_dataset/images/292.jpg,data/waldo_dataset/annotations/292.xml,"5G, DSSS, LTE, Radar",1,1,ac5a1d4a865d4f33dc244f191ccace7e,images,images,690,535,train
+293,data/waldo_dataset/images/293.jpg,data/waldo_dataset/annotations/293.xml,"5G, DSSS, LTE, Radar",1,1,1c06f95ae34818237f0e3ea8c909dd46,images,images,690,535,test
+295,data/waldo_dataset/images/295.jpg,data/waldo_dataset/annotations/295.xml,"5G, DSSS, LTE, Radar",1,1,f4daadb56cc53e271bc82c3838ff0d3a,images,images,690,535,train
+296,data/waldo_dataset/images/296.jpg,data/waldo_dataset/annotations/296.xml,"5G, DSSS, LTE, Radar",1,1,8ed5c2a012bbf17ecf5b5b80de672851,images,images,690,535,val
+297,data/waldo_dataset/images/297.jpg,data/waldo_dataset/annotations/297.xml,"5G, DSSS, LTE, Radar",1,1,f9e5c828a7dde5f2ae11561cbb41b4ea,images,images,690,535,test
+298,data/waldo_dataset/images/298.jpg,data/waldo_dataset/annotations/298.xml,"5G, DSSS, LTE, Radar",1,1,7221bf4134106f8bc88876ca559edfe2,images,images,690,535,train
+299,data/waldo_dataset/images/299.jpg,data/waldo_dataset/annotations/299.xml,"5G, DSSS, LTE, Radar",1,1,df2712cd26f661a096ab9e01ee80b1ce,images,images,690,535,train
+3,data/waldo_dataset/images/3.jpg,data/waldo_dataset/annotations/3.xml,"LTE, Radar",0,1,e849dfdde6f924be461c9522677462f2,images,images,690,535,train
+30,data/waldo_dataset/images/30.jpg,data/waldo_dataset/annotations/30.xml,"LTE, Radar",0,1,cb0118ae8df2f8bc785f78a7e3ee6438,images,images,690,535,val
+300,data/waldo_dataset/images/300.jpg,data/waldo_dataset/annotations/300.xml,"5G, DSSS, LTE, Radar",1,1,5a5e50b0ceff7dec924780b76e52aa6e,images,images,690,535,train
+301,data/waldo_dataset/images/301.jpg,data/waldo_dataset/annotations/301.xml,"5G, DSSS, LTE, Radar",1,1,386500c7a0bd86df4f454f14ddd20f7c,images,images,690,535,val
+302,data/waldo_dataset/images/302.jpg,data/waldo_dataset/annotations/302.xml,"5G, DSSS, LTE, Radar",1,1,661cf92b6b1b12a6ff74d3f9ef933be4,images,images,690,535,train
+303,data/waldo_dataset/images/303.jpg,data/waldo_dataset/annotations/303.xml,"5G, DSSS, LTE, Radar",1,1,c7cad3151ea1e4233611d91e757cfc86,images,images,690,535,train
+304,data/waldo_dataset/images/304.jpg,data/waldo_dataset/annotations/304.xml,"5G, DSSS, LTE, Radar",1,1,2778b189701bcbb1c1358d09fe2061ab,images,images,690,535,train
+305,data/waldo_dataset/images/305.jpg,data/waldo_dataset/annotations/305.xml,"5G, DSSS, LTE, Radar",1,1,fe0a5fef2c917954853431e4063a369a,images,images,690,535,train
+306,data/waldo_dataset/images/306.jpg,data/waldo_dataset/annotations/306.xml,"5G, DSSS, LTE, Radar",1,1,815a4d23c5c1c54b76bbff63f76f7e66,images,images,690,535,train
+307,data/waldo_dataset/images/307.jpg,data/waldo_dataset/annotations/307.xml,"5G, DSSS, LTE, Radar",1,1,c60e385fdf26e521fb9053d04d42e3c6,images,images,690,535,test
+308,data/waldo_dataset/images/308.jpg,data/waldo_dataset/annotations/308.xml,"5G, DSSS, LTE, Radar",1,1,e17f76cb1a3a06c0e22139a1ab90beca,images,images,690,535,train
+309,data/waldo_dataset/images/309.jpg,data/waldo_dataset/annotations/309.xml,"5G, DSSS, LTE, Radar",1,1,208b9d89f207e24e5578ab826069c781,images,images,690,535,train
+31,data/waldo_dataset/images/31.jpg,data/waldo_dataset/annotations/31.xml,"LTE, Radar",0,1,98a0a96d877fc5bac30b2c790bfcc1ac,images,images,690,535,train
+310,data/waldo_dataset/images/310.jpg,data/waldo_dataset/annotations/310.xml,"5G, DSSS, LTE, Radar",1,1,c965ad5ee12e02c6a910787debb7ef20,images,images,690,535,train
+311,data/waldo_dataset/images/311.jpg,data/waldo_dataset/annotations/311.xml,"5G, DSSS, LTE, Radar",1,1,c68511bfc1b6223605b3fd7e069ddb29,images,images,690,535,train
+312,data/waldo_dataset/images/312.jpg,data/waldo_dataset/annotations/312.xml,"5G, DSSS, LTE, Radar",1,1,1b34a2ac0b51dfaf781c5d757495c18b,images,images,690,535,train
+313,data/waldo_dataset/images/313.jpg,data/waldo_dataset/annotations/313.xml,"5G, DSSS, LTE, Radar",1,1,2de6c35322439c95f7b7f881d93b06b3,images,images,690,535,val
+314,data/waldo_dataset/images/314.jpg,data/waldo_dataset/annotations/314.xml,"5G, DSSS, LTE, Radar",1,1,fb46902530bddc042a8b8bb2427cb0e1,images,images,690,535,test
+315,data/waldo_dataset/images/315.jpg,data/waldo_dataset/annotations/315.xml,"5G, DSSS, LTE, Radar",1,1,d639f3e0e117ca1a34a95d24d830402a,images,images,690,535,val
+316,data/waldo_dataset/images/316.jpg,data/waldo_dataset/annotations/316.xml,"5G, DSSS, LTE, Radar",1,1,14ccff14be2633529e5de42eb92fb6d3,images,images,690,535,train
+317,data/waldo_dataset/images/317.jpg,data/waldo_dataset/annotations/317.xml,"5G, DSSS, LTE, Radar",1,1,507c7d44331db4caa93aa0cc233c0d41,images,images,690,535,test
+318,data/waldo_dataset/images/318.jpg,data/waldo_dataset/annotations/318.xml,"5G, DSSS, LTE, Radar",1,1,25cb8e123a5ca62a3cc8cb945a55b959,images,images,690,535,test
+319,data/waldo_dataset/images/319.jpg,data/waldo_dataset/annotations/319.xml,"5G, DSSS, LTE, Radar",1,1,6920ca4bc00797285421ebc70e813390,images,images,690,535,test
+32,data/waldo_dataset/images/32.jpg,data/waldo_dataset/annotations/32.xml,"LTE, Radar",0,1,bc166d2d5d6f47d9185b918e530a7243,images,images,690,535,train
+320,data/waldo_dataset/images/320.jpg,data/waldo_dataset/annotations/320.xml,"5G, DSSS, LTE, Radar",1,1,76d5cbae9a6d1b8491e70591d192a581,images,images,690,535,train
+321,data/waldo_dataset/images/321.jpg,data/waldo_dataset/annotations/321.xml,"5G, DSSS, LTE, Radar",1,1,7433b2ae548b038b995932bf91aaafe0,images,images,690,535,val
+322,data/waldo_dataset/images/322.jpg,data/waldo_dataset/annotations/322.xml,"5G, DSSS, LTE, Radar",1,1,ce82ffbc8df95285731acf45be166186,images,images,690,535,val
+323,data/waldo_dataset/images/323.jpg,data/waldo_dataset/annotations/323.xml,"5G, DSSS, LTE, Radar",1,1,6ef3c3d0a10758abe4a3081a77b306da,images,images,690,535,train
+324,data/waldo_dataset/images/324.jpg,data/waldo_dataset/annotations/324.xml,"5G, DSSS, LTE, Radar",1,1,04fc58e1903a848bfcd9f74bf56fe4eb,images,images,690,535,train
+325,data/waldo_dataset/images/325.jpg,data/waldo_dataset/annotations/325.xml,"5G, DSSS, LTE, Radar",1,1,5ed7480f414a8c3a4420d29c7a22243b,images,images,690,535,train
+326,data/waldo_dataset/images/326.jpg,data/waldo_dataset/annotations/326.xml,"5G, DSSS, LTE, Radar",1,1,e4d4e2448ef8fabdb843f391408f1c7b,images,images,690,535,train
+328,data/waldo_dataset/images/328.jpg,data/waldo_dataset/annotations/328.xml,"5G, DSSS, LTE, Radar",1,1,6974137bd57d847b8a999965b97a73a6,images,images,690,535,train
+329,data/waldo_dataset/images/329.jpg,data/waldo_dataset/annotations/329.xml,"5G, DSSS, LTE, Radar",1,1,675dbbcf237e51e59925eabc43df9102,images,images,690,535,train
+33,data/waldo_dataset/images/33.jpg,data/waldo_dataset/annotations/33.xml,"LTE, Radar",0,1,3fbdc164e6ee9f237d0cff9207739aea,images,images,690,535,train
+330,data/waldo_dataset/images/330.jpg,data/waldo_dataset/annotations/330.xml,"5G, DSSS, LTE, Radar",1,1,8d988d03de48dc12ef15eac136d3b23f,images,images,690,535,test
+331,data/waldo_dataset/images/331.jpg,data/waldo_dataset/annotations/331.xml,"5G, DSSS, LTE, Radar",1,1,2e01b527a349e0371351a9dec797a7a6,images,images,690,535,train
+333,data/waldo_dataset/images/333.jpg,data/waldo_dataset/annotations/333.xml,"5G, DSSS, LTE, Radar",1,1,5087d89ba8f5a22ed77b7cc924f540fb,images,images,690,535,train
+334,data/waldo_dataset/images/334.jpg,data/waldo_dataset/annotations/334.xml,"5G, DSSS, LTE, Radar",1,1,4c5534f931e15533d649bf5e0d37ec23,images,images,690,535,train
+335,data/waldo_dataset/images/335.jpg,data/waldo_dataset/annotations/335.xml,"5G, DSSS, LTE, Radar",1,1,40e7f1166ab058639fa38132cf6f8331,images,images,690,535,train
+338,data/waldo_dataset/images/338.jpg,data/waldo_dataset/annotations/338.xml,"5G, DSSS, LTE, Radar",1,1,cbac579d85b4d1be5bbc8ef440538e69,images,images,690,535,val
+339,data/waldo_dataset/images/339.jpg,data/waldo_dataset/annotations/339.xml,"5G, DSSS, LTE, Radar",1,1,9596f7082abecd8228dff9664ebc26eb,images,images,690,535,train
+34,data/waldo_dataset/images/34.jpg,data/waldo_dataset/annotations/34.xml,"LTE, Radar",0,1,9ae9b324779a787b9b3e6aa3e845168c,images,images,690,535,test
+340,data/waldo_dataset/images/340.jpg,data/waldo_dataset/annotations/340.xml,"5G, DSSS, LTE, Radar",1,1,9de379ce69d31e75c7fdca677f1cc3fb,images,images,690,535,train
+341,data/waldo_dataset/images/341.jpg,data/waldo_dataset/annotations/341.xml,"5G, DSSS, LTE, Radar",1,1,f1303a191d836ba2f6bf1a457c9db3df,images,images,690,535,train
+342,data/waldo_dataset/images/342.jpg,data/waldo_dataset/annotations/342.xml,"5G, DSSS, LTE, Radar",1,1,a7b340259625e07a4d249f3f3f4731a2,images,images,690,535,test
+343,data/waldo_dataset/images/343.jpg,data/waldo_dataset/annotations/343.xml,"5G, DSSS, LTE, Radar",1,1,0b86c4d058c6cc48dc47da2461fb4520,images,images,690,535,test
+344,data/waldo_dataset/images/344.jpg,data/waldo_dataset/annotations/344.xml,"5G, DSSS, LTE, Radar",1,1,139f027ebdf43bc30a17541a7b674370,images,images,690,535,train
+345,data/waldo_dataset/images/345.jpg,data/waldo_dataset/annotations/345.xml,"5G, DSSS, LTE, Radar",1,1,8dc1a4ef4d9f429d7f16a33f97325127,images,images,690,535,test
+346,data/waldo_dataset/images/346.jpg,data/waldo_dataset/annotations/346.xml,"5G, DSSS, LTE, Radar",1,1,acf0d928b805a8f69c886d88248d43b7,images,images,690,535,train
+347,data/waldo_dataset/images/347.jpg,data/waldo_dataset/annotations/347.xml,"5G, DSSS, LTE, Radar",1,1,6e65be77fd9466dd10acc3a542d5c096,images,images,690,535,train
+348,data/waldo_dataset/images/348.jpg,data/waldo_dataset/annotations/348.xml,"5G, DSSS, LTE, Radar",1,1,49351d0ce09e5eef5231c8de292fff91,images,images,690,535,train
+349,data/waldo_dataset/images/349.jpg,data/waldo_dataset/annotations/349.xml,"5G, DSSS, LTE, Radar",1,1,4e15064e2ee1fed02ddd24551db13826,images,images,690,535,train
+35,data/waldo_dataset/images/35.jpg,data/waldo_dataset/annotations/35.xml,"LTE, Radar",0,1,2954298f04ccadd46df726f710205cd6,images,images,690,535,val
+350,data/waldo_dataset/images/350.jpg,data/waldo_dataset/annotations/350.xml,"5G, DSSS, LTE, Radar",1,1,42fd8b718119b89ea3a2496276ed156e,images,images,690,535,train
+351,data/waldo_dataset/images/351.jpg,data/waldo_dataset/annotations/351.xml,"5G, DSSS, LTE, Radar",1,1,318a5115dcad4f1b0c355d5bf577bf9e,images,images,690,535,train
+352,data/waldo_dataset/images/352.jpg,data/waldo_dataset/annotations/352.xml,"5G, DSSS, LTE, Radar",1,1,2d7b5403f8e1929776a260b5af521813,images,images,690,535,test
+353,data/waldo_dataset/images/353.jpg,data/waldo_dataset/annotations/353.xml,"5G, DSSS, LTE, Radar",1,1,28711bf2f7eb713b541459166d6ee9f3,images,images,690,535,train
+354,data/waldo_dataset/images/354.jpg,data/waldo_dataset/annotations/354.xml,"5G, DSSS, LTE, Radar",1,1,0a396dae277f7fb563e44964a3d2349c,images,images,690,535,train
+355,data/waldo_dataset/images/355.jpg,data/waldo_dataset/annotations/355.xml,"5G, DSSS, LTE, Radar",1,1,a8c8af25708184b056f3cff7517b4ff1,images,images,690,535,train
+356,data/waldo_dataset/images/356.jpg,data/waldo_dataset/annotations/356.xml,"5G, DSSS, LTE, Radar",1,1,7ce904e61c2af28dd811da2f69852037,images,images,690,535,train
+358,data/waldo_dataset/images/358.jpg,data/waldo_dataset/annotations/358.xml,"5G, DSSS, LTE, Radar",1,1,602181b580faf82240343b632473c862,images,images,690,535,val
+359,data/waldo_dataset/images/359.jpg,data/waldo_dataset/annotations/359.xml,"5G, DSSS, LTE, Radar",1,1,63e2ad819114ce87a822fdeadd4ae4e7,images,images,690,535,train
+36,data/waldo_dataset/images/36.jpg,data/waldo_dataset/annotations/36.xml,"LTE, Radar",0,1,67fdff745024130bb24e6abadfc58a51,images,images,690,535,test
+360,data/waldo_dataset/images/360.jpg,data/waldo_dataset/annotations/360.xml,"5G, DSSS, LTE, Radar",1,1,0e3a76681e4cfc9298beabbe41803f59,images,images,690,535,train
+361,data/waldo_dataset/images/361.jpg,data/waldo_dataset/annotations/361.xml,"5G, DSSS, LTE, Radar",1,1,6e9c1d3114e7b922ee4a897719a22e1d,images,images,690,535,test
+362,data/waldo_dataset/images/362.jpg,data/waldo_dataset/annotations/362.xml,"5G, DSSS, LTE, Radar",1,1,b33d2bc498e36acf12c59ae1c26fb70b,images,images,690,535,train
+363,data/waldo_dataset/images/363.jpg,data/waldo_dataset/annotations/363.xml,"5G, DSSS, LTE, Radar",1,1,1aae01beb72a0cdd22fa4c090d14a3dc,images,images,690,535,train
+364,data/waldo_dataset/images/364.jpg,data/waldo_dataset/annotations/364.xml,"5G, DSSS, LTE, Radar",1,1,68dc40e2bde67b7111404a292ea3ee60,images,images,690,535,val
+365,data/waldo_dataset/images/365.jpg,data/waldo_dataset/annotations/365.xml,"5G, DSSS, LTE, Radar",1,1,0be731a0e2daa7fccef0b964fe5f3e4d,images,images,690,535,train
+366,data/waldo_dataset/images/366.jpg,data/waldo_dataset/annotations/366.xml,"5G, DSSS, LTE, Radar",1,1,65cdab07695ac1201f4cfd12e625595e,images,images,690,535,train
+367,data/waldo_dataset/images/367.jpg,data/waldo_dataset/annotations/367.xml,"5G, DSSS, LTE, Radar",1,1,23d3d98109bca01cc9663e46641b7b70,images,images,690,535,train
+369,data/waldo_dataset/images/369.jpg,data/waldo_dataset/annotations/369.xml,"5G, DSSS, LTE, Radar",1,1,e53d385dae082cc5c32d2e7760d509ec,images,images,690,535,test
+37,data/waldo_dataset/images/37.jpg,data/waldo_dataset/annotations/37.xml,"LTE, Radar",0,1,2ced5b9dd76dad552550ed6f51528738,images,images,690,535,train
+370,data/waldo_dataset/images/370.jpg,data/waldo_dataset/annotations/370.xml,"5G, DSSS, LTE, Radar",1,1,be9c1e7812ff2486cb157be840ee7f41,images,images,690,535,train
+371,data/waldo_dataset/images/371.jpg,data/waldo_dataset/annotations/371.xml,"LTE, Radar",0,1,d54310c52c07ea99a4444d0180dc6bec,images,images,690,535,val
+372,data/waldo_dataset/images/372.jpg,data/waldo_dataset/annotations/372.xml,"LTE, Radar",0,1,f33f5ec5d231d6074d7473ea12bd86ad,images,images,690,535,train
+373,data/waldo_dataset/images/373.jpg,data/waldo_dataset/annotations/373.xml,"LTE, Radar",0,1,1cbcdb60ab840aa99154c210185c3cc0,images,images,690,535,train
+375,data/waldo_dataset/images/375.jpg,data/waldo_dataset/annotations/375.xml,"LTE, Radar",0,1,1fb83c61e489f11028d61ffac689edda,images,images,690,535,test
+376,data/waldo_dataset/images/376.jpg,data/waldo_dataset/annotations/376.xml,"LTE, Radar",0,1,c59e4af0ee6ce4e11df853f23097a9ee,images,images,690,535,train
+377,data/waldo_dataset/images/377.jpg,data/waldo_dataset/annotations/377.xml,"LTE, Radar",0,1,7f303e8f66bdf44d7f6b533ed2b61576,images,images,690,535,train
+378,data/waldo_dataset/images/378.jpg,data/waldo_dataset/annotations/378.xml,"LTE, Radar",0,1,37aa42fecc6e7557fb509978bf63d77a,images,images,690,535,train
+379,data/waldo_dataset/images/379.jpg,data/waldo_dataset/annotations/379.xml,"LTE, Radar",0,1,a546314986f09c7c0bc9d22c9598bcd5,images,images,690,535,train
+38,data/waldo_dataset/images/38.jpg,data/waldo_dataset/annotations/38.xml,"LTE, Radar",0,1,bcb573d5b8d5d1bc565f4d79eff0ae82,images,images,690,535,test
+380,data/waldo_dataset/images/380.jpg,data/waldo_dataset/annotations/380.xml,"LTE, Radar",0,1,b15e10b485d2ecea5bb12eb0d23ac948,images,images,690,535,train
+381,data/waldo_dataset/images/381.jpg,data/waldo_dataset/annotations/381.xml,"LTE, Radar",0,1,0ce306d112e2b4867dc4d921a009998a,images,images,690,535,train
+382,data/waldo_dataset/images/382.jpg,data/waldo_dataset/annotations/382.xml,"LTE, Radar",0,1,5e4bb0dae3264a4498c8b8263c1011c9,images,images,690,535,test
+383,data/waldo_dataset/images/383.jpg,data/waldo_dataset/annotations/383.xml,"LTE, Radar",0,1,7d2cd178d2b1a6e9e18b87fad112ae2a,images,images,690,535,test
+384,data/waldo_dataset/images/384.jpg,data/waldo_dataset/annotations/384.xml,"LTE, Radar",0,1,5cb70d0891013306bd099db514ab4b7b,images,images,690,535,train
+385,data/waldo_dataset/images/385.jpg,data/waldo_dataset/annotations/385.xml,"LTE, Radar",0,1,85112feddd745805b99ff26fece3a8bd,images,images,690,535,test
+386,data/waldo_dataset/images/386.jpg,data/waldo_dataset/annotations/386.xml,"LTE, Radar",0,1,911aa4233170c651e6ab34961a0b9ca8,images,images,690,535,test
+387,data/waldo_dataset/images/387.jpg,data/waldo_dataset/annotations/387.xml,"LTE, Radar",0,1,87f97f105be09e4976d9e6c090acdfae,images,images,690,535,val
+388,data/waldo_dataset/images/388.jpg,data/waldo_dataset/annotations/388.xml,"LTE, Radar",0,1,beab6eb4e7276e3dfcc72790a4dc866e,images,images,690,535,train
+389,data/waldo_dataset/images/389.jpg,data/waldo_dataset/annotations/389.xml,"LTE, Radar",0,1,d2478f9a9572d9411c1c2d3eb6b3b750,images,images,690,535,train
+39,data/waldo_dataset/images/39.jpg,data/waldo_dataset/annotations/39.xml,"LTE, Radar",0,1,b192d73e92a1b7619ba9d0c7094e2eeb,images,images,690,535,test
+390,data/waldo_dataset/images/390.jpg,data/waldo_dataset/annotations/390.xml,"LTE, Radar",0,1,168ea1d47aa1a74c7f0292719ce6a812,images,images,690,535,train
+392,data/waldo_dataset/images/392.jpg,data/waldo_dataset/annotations/392.xml,"LTE, Radar",0,1,14aa9e8160f65a5b67e95ec459dfdb0f,images,images,690,535,train
+393,data/waldo_dataset/images/393.jpg,data/waldo_dataset/annotations/393.xml,"LTE, Radar",0,1,6da1a774a33a8118b72b8009f76a9597,images,images,690,535,train
+394,data/waldo_dataset/images/394.jpg,data/waldo_dataset/annotations/394.xml,"LTE, Radar",0,1,a60656270eaa960781d721a34ca2adc5,images,images,690,535,train
+395,data/waldo_dataset/images/395.jpg,data/waldo_dataset/annotations/395.xml,"LTE, Radar",0,1,6f404d39cc9eba4eeaead7cc3676cb65,images,images,690,535,train
+396,data/waldo_dataset/images/396.jpg,data/waldo_dataset/annotations/396.xml,"LTE, Radar",0,1,04749206e98bcfffa8070be2ed3a42a6,images,images,690,535,train
+397,data/waldo_dataset/images/397.jpg,data/waldo_dataset/annotations/397.xml,"LTE, Radar",0,1,675c6d60640f024f2ef5719d84e29a21,images,images,690,535,train
+398,data/waldo_dataset/images/398.jpg,data/waldo_dataset/annotations/398.xml,"LTE, Radar",0,1,9914e2f32deee5a2f2e17e60f9b6cfe0,images,images,690,535,train
+399,data/waldo_dataset/images/399.jpg,data/waldo_dataset/annotations/399.xml,"LTE, Radar",0,1,cfc93f6c6100b432ffb0370014b927bf,images,images,690,535,train
+4,data/waldo_dataset/images/4.jpg,data/waldo_dataset/annotations/4.xml,"LTE, Radar",0,1,599afab845af8b34303660d4640728b0,images,images,690,535,train
+40,data/waldo_dataset/images/40.jpg,data/waldo_dataset/annotations/40.xml,"LTE, Radar",0,1,0ab4121132f6add556116ae150e50490,images,images,690,535,test
+400,data/waldo_dataset/images/400.jpg,data/waldo_dataset/annotations/400.xml,"LTE, Radar",0,1,3da9dbbc68695a0bd6ebbf5cc1673c52,images,images,690,535,train
+401,data/waldo_dataset/images/401.jpg,data/waldo_dataset/annotations/401.xml,"5G, Radar",1,1,fe0f181f9a0374977cb3d1179bbd8eca,images,images,690,535,val
+402,data/waldo_dataset/images/402.jpg,data/waldo_dataset/annotations/402.xml,"5G, Radar",1,1,6166bd3ff1b3b658bf57ab7a603cb9c8,images,images,690,535,val
+404,data/waldo_dataset/images/404.jpg,data/waldo_dataset/annotations/404.xml,"5G, Radar",1,1,2ec0c7a74e9e91b32b202de34db7a80b,images,images,690,535,train
+405,data/waldo_dataset/images/405.jpg,data/waldo_dataset/annotations/405.xml,"5G, Radar",1,1,4c464bc1e793f1632fdf2ee752193340,images,images,690,535,val
+406,data/waldo_dataset/images/406.jpg,data/waldo_dataset/annotations/406.xml,"5G, Radar",1,1,554e49a7a3c90fc271f3d1f2b8bd0445,images,images,690,535,train
+407,data/waldo_dataset/images/407.jpg,data/waldo_dataset/annotations/407.xml,"5G, Radar",1,1,1ebf565d013d12b86f340c3ff877a071,images,images,690,535,train
+408,data/waldo_dataset/images/408.jpg,data/waldo_dataset/annotations/408.xml,"5G, Radar",1,1,dd899f37dc0399f98319116d13ee80a1,images,images,690,535,train
+409,data/waldo_dataset/images/409.jpg,data/waldo_dataset/annotations/409.xml,"5G, Radar",1,1,8fb64a927d493731e8b2e9804c27a193,images,images,690,535,train
+41,data/waldo_dataset/images/41.jpg,data/waldo_dataset/annotations/41.xml,"5G, Radar",1,1,533fe2f8ed3f61feaacee2f807fb8b0d,images,images,690,535,train
+410,data/waldo_dataset/images/410.jpg,data/waldo_dataset/annotations/410.xml,"5G, Radar",1,1,498979fb797fb461e00ef25a3d871f99,images,images,690,535,test
+411,data/waldo_dataset/images/411.jpg,data/waldo_dataset/annotations/411.xml,"5G, Radar",1,1,3f927335d8e6f46016f8d9bb061079ea,images,images,690,535,train
+412,data/waldo_dataset/images/412.jpg,data/waldo_dataset/annotations/412.xml,"5G, Radar",1,1,fbe17d4f1041c6d991153a8fd4236c11,images,images,690,535,train
+413,data/waldo_dataset/images/413.jpg,data/waldo_dataset/annotations/413.xml,"5G, Radar",1,1,0a637afdc4db4c62caada333ab6eafaf,images,images,690,535,train
+414,data/waldo_dataset/images/414.jpg,data/waldo_dataset/annotations/414.xml,"5G, Radar",1,1,f87b88ec9b9545d6c785a79ef26445c8,images,images,690,535,test
+415,data/waldo_dataset/images/415.jpg,data/waldo_dataset/annotations/415.xml,"5G, Radar",1,1,db62cc22cbb8c263759f9927c86544cc,images,images,690,535,train
+416,data/waldo_dataset/images/416.jpg,data/waldo_dataset/annotations/416.xml,"5G, Radar",1,1,fd17770f6dcf5a9aed8bb813b2bc3476,images,images,690,535,train
+417,data/waldo_dataset/images/417.jpg,data/waldo_dataset/annotations/417.xml,"5G, Radar",1,1,de00c700caaf45898e24d657e03702e3,images,images,690,535,test
+418,data/waldo_dataset/images/418.jpg,data/waldo_dataset/annotations/418.xml,"5G, Radar",1,1,471a608af59790bc026c7181a2811549,images,images,690,535,train
+419,data/waldo_dataset/images/419.jpg,data/waldo_dataset/annotations/419.xml,"5G, Radar",1,1,43c39a936ebb837dab33f1ed2d238168,images,images,690,535,train
+42,data/waldo_dataset/images/42.jpg,data/waldo_dataset/annotations/42.xml,"5G, Radar",1,1,7d9734dddc3f7007644486ba3d0be15f,images,images,690,535,train
+420,data/waldo_dataset/images/420.jpg,data/waldo_dataset/annotations/420.xml,"5G, Radar",1,1,46bcd177bdbcc8d3a62250b1df20a2ab,images,images,690,535,train
+421,data/waldo_dataset/images/421.jpg,data/waldo_dataset/annotations/421.xml,"5G, Radar",1,1,8583553b52f2907d1b383ddf5e773f80,images,images,690,535,train
+422,data/waldo_dataset/images/422.jpg,data/waldo_dataset/annotations/422.xml,"5G, Radar",1,1,8aa7e50210dbe8e89bfe7bef06659196,images,images,690,535,train
+423,data/waldo_dataset/images/423.jpg,data/waldo_dataset/annotations/423.xml,"5G, Radar",1,1,44e8a44bce279e060c314db5989a0e99,images,images,690,535,train
+424,data/waldo_dataset/images/424.jpg,data/waldo_dataset/annotations/424.xml,"5G, Radar",1,1,76dced1dc9b9c201de77cae58e110ccf,images,images,690,535,train
+425,data/waldo_dataset/images/425.jpg,data/waldo_dataset/annotations/425.xml,"5G, Radar",1,1,52c51aaf7c973a8c7ad4c4c4be079f29,images,images,690,535,train
+427,data/waldo_dataset/images/427.jpg,data/waldo_dataset/annotations/427.xml,"5G, Radar",1,1,55b6049700b9a24e7ec3ef72fe1ed42e,images,images,690,535,val
+428,data/waldo_dataset/images/428.jpg,data/waldo_dataset/annotations/428.xml,"5G, Radar",1,1,54aa6a859a814a48917d6125ec75ccd6,images,images,690,535,test
+429,data/waldo_dataset/images/429.jpg,data/waldo_dataset/annotations/429.xml,"5G, Radar",1,1,4900b9f8308ee753cb9dbf15f2e8d11f,images,images,690,535,train
+43,data/waldo_dataset/images/43.jpg,data/waldo_dataset/annotations/43.xml,"5G, Radar",1,1,375d8761c43f9cdd59af63ce5e288dae,images,images,690,535,train
+430,data/waldo_dataset/images/430.jpg,data/waldo_dataset/annotations/430.xml,"5G, Radar",1,1,8d6b0ae165cd8ec60ecb457fc2ffdc20,images,images,690,535,val
+431,data/waldo_dataset/images/431.jpg,data/waldo_dataset/annotations/431.xml,"DSSS, LTE, Radar",0,1,48ce868113b1b94f9cb2064d9ccd325d,images,images,690,535,train
+432,data/waldo_dataset/images/432.jpg,data/waldo_dataset/annotations/432.xml,"DSSS, LTE, Radar",0,1,0407bc1e587974fb486f5a6f8eed51ca,images,images,690,535,train
+433,data/waldo_dataset/images/433.jpg,data/waldo_dataset/annotations/433.xml,"DSSS, LTE, Radar",0,1,5a06890a2ee1dd39143afaf9e4895aa0,images,images,690,535,train
+434,data/waldo_dataset/images/434.jpg,data/waldo_dataset/annotations/434.xml,"DSSS, LTE, Radar",0,1,dccdf543a01832e1e73bbd4ba9ce260e,images,images,690,535,train
+435,data/waldo_dataset/images/435.jpg,data/waldo_dataset/annotations/435.xml,"DSSS, LTE, Radar",0,1,478f5aa0fb06e8c70d937a360de0a677,images,images,690,535,train
+436,data/waldo_dataset/images/436.jpg,data/waldo_dataset/annotations/436.xml,"DSSS, LTE, Radar",0,1,6d33e8b09b4a84fd8f7d29d8c276193e,images,images,690,535,train
+437,data/waldo_dataset/images/437.jpg,data/waldo_dataset/annotations/437.xml,"DSSS, LTE, Radar",0,1,0c7fab2c0107a64dfc50f6fdb09abe6d,images,images,690,535,val
+439,data/waldo_dataset/images/439.jpg,data/waldo_dataset/annotations/439.xml,"DSSS, LTE, Radar",0,1,bb5436b256f798e359e39b9f4252207e,images,images,690,535,test
+44,data/waldo_dataset/images/44.jpg,data/waldo_dataset/annotations/44.xml,"5G, Radar",1,1,13938896563857f3de66951277872472,images,images,690,535,val
+441,data/waldo_dataset/images/441.jpg,data/waldo_dataset/annotations/441.xml,"DSSS, LTE, Radar",0,1,638e0930afe7482e0251f07d017c9213,images,images,690,535,test
+442,data/waldo_dataset/images/442.jpg,data/waldo_dataset/annotations/442.xml,"DSSS, LTE, Radar",0,1,a55dd78d237ac5cf42438554dfd44c87,images,images,690,535,train
+443,data/waldo_dataset/images/443.jpg,data/waldo_dataset/annotations/443.xml,"DSSS, LTE, Radar",0,1,9f34388089366e0bebfb6bdfc6405d0e,images,images,690,535,test
+444,data/waldo_dataset/images/444.jpg,data/waldo_dataset/annotations/444.xml,"DSSS, LTE, Radar",0,1,49407a2489159dd224f3af0138b2d173,images,images,690,535,val
+445,data/waldo_dataset/images/445.jpg,data/waldo_dataset/annotations/445.xml,"DSSS, LTE, Radar",0,1,f76df5795daecdc2a908b73dc0839ca1,images,images,690,535,train
+446,data/waldo_dataset/images/446.jpg,data/waldo_dataset/annotations/446.xml,"DSSS, LTE, Radar",0,1,ff064873d1532467ae21efc864d9f606,images,images,690,535,train
+448,data/waldo_dataset/images/448.jpg,data/waldo_dataset/annotations/448.xml,"DSSS, LTE, Radar",0,1,9bc5a1dc3706035e9ad9b8388a0e3ffe,images,images,690,535,train
+449,data/waldo_dataset/images/449.jpg,data/waldo_dataset/annotations/449.xml,"DSSS, LTE, Radar",0,1,33bc9866ff7468ac7f225d92d45b2da7,images,images,690,535,train
+45,data/waldo_dataset/images/45.jpg,data/waldo_dataset/annotations/45.xml,"5G, Radar",1,1,eb37686d3315f98dcbc09f42afad9f99,images,images,690,535,train
+450,data/waldo_dataset/images/450.jpg,data/waldo_dataset/annotations/450.xml,"DSSS, LTE, Radar",0,1,3e94c8c34a24c87abc4abe216037055d,images,images,690,535,train
+451,data/waldo_dataset/images/451.jpg,data/waldo_dataset/annotations/451.xml,"DSSS, LTE, Radar",0,1,a4e7d119499de01d58ef1e1a5e219812,images,images,690,535,train
+452,data/waldo_dataset/images/452.jpg,data/waldo_dataset/annotations/452.xml,"DSSS, LTE, Radar",0,1,ac654e532c7b12a1284c5f88a9ab201f,images,images,690,535,train
+453,data/waldo_dataset/images/453.jpg,data/waldo_dataset/annotations/453.xml,"DSSS, LTE, Radar",0,1,5a62dcbce6b9b22a04e8f77a6dd9c8da,images,images,690,535,train
+454,data/waldo_dataset/images/454.jpg,data/waldo_dataset/annotations/454.xml,"DSSS, LTE, Radar",0,1,b2587569ac58ff919444a3f0e4798f24,images,images,690,535,train
+455,data/waldo_dataset/images/455.jpg,data/waldo_dataset/annotations/455.xml,"DSSS, LTE, Radar",0,1,854cd8f19414ed1cbc10a8c12e408124,images,images,690,535,train
+456,data/waldo_dataset/images/456.jpg,data/waldo_dataset/annotations/456.xml,"DSSS, LTE, Radar",0,1,ef937890cc1faa6c2b6433b377d36ace,images,images,690,535,test
+457,data/waldo_dataset/images/457.jpg,data/waldo_dataset/annotations/457.xml,"DSSS, LTE, Radar",0,1,9798e80e7d31c1caf93bcbb76dce63f2,images,images,690,535,train
+458,data/waldo_dataset/images/458.jpg,data/waldo_dataset/annotations/458.xml,"DSSS, LTE, Radar",0,1,e1dd78d9ab43070d4320bdb2dd0ecdc2,images,images,690,535,train
+459,data/waldo_dataset/images/459.jpg,data/waldo_dataset/annotations/459.xml,"DSSS, LTE, Radar",0,1,7bc4a6f115f78ba5e16d40785ecee756,images,images,690,535,train
+46,data/waldo_dataset/images/46.jpg,data/waldo_dataset/annotations/46.xml,"5G, Radar",1,1,882c24e78305ca4e61465a6608f6bd79,images,images,690,535,val
+460,data/waldo_dataset/images/460.jpg,data/waldo_dataset/annotations/460.xml,"DSSS, LTE, Radar",0,1,bf136889cccd4b2b1742ea0b02c3e546,images,images,690,535,val
+461,data/waldo_dataset/images/461.jpg,data/waldo_dataset/annotations/461.xml,"DSSS, LTE, Radar",0,1,964d77e77001cc368a5df77773d1b41f,images,images,690,535,train
+462,data/waldo_dataset/images/462.jpg,data/waldo_dataset/annotations/462.xml,"DSSS, LTE, Radar",0,1,bb7225f2e23f182211a5dc38d39def44,images,images,690,535,val
+463,data/waldo_dataset/images/463.jpg,data/waldo_dataset/annotations/463.xml,"DSSS, LTE, Radar",0,1,3a305d849df35ead04b381614704a3d2,images,images,690,535,train
+464,data/waldo_dataset/images/464.jpg,data/waldo_dataset/annotations/464.xml,"DSSS, LTE, Radar",0,1,a4015ab620e450c3095d87d2c344a60a,images,images,690,535,train
+465,data/waldo_dataset/images/465.jpg,data/waldo_dataset/annotations/465.xml,"DSSS, LTE, Radar",0,1,c52b521291f107b2e3b5d899ffab3e07,images,images,690,535,train
+466,data/waldo_dataset/images/466.jpg,data/waldo_dataset/annotations/466.xml,"DSSS, LTE, Radar",0,1,a9be075b0727698fab0ea7d367dcb7a5,images,images,690,535,train
+467,data/waldo_dataset/images/467.jpg,data/waldo_dataset/annotations/467.xml,"DSSS, LTE, Radar",0,1,242c67f67b21c48be6ac9f865ebbf7d6,images,images,690,535,train
+468,data/waldo_dataset/images/468.jpg,data/waldo_dataset/annotations/468.xml,"DSSS, LTE, Radar",0,1,7246982c29f64a6ec54369f7d7f95005,images,images,690,535,train
+469,data/waldo_dataset/images/469.jpg,data/waldo_dataset/annotations/469.xml,"DSSS, LTE, Radar",0,1,875fadef8eb61fd5c5986daf10435cda,images,images,690,535,train
+47,data/waldo_dataset/images/47.jpg,data/waldo_dataset/annotations/47.xml,"5G, Radar",1,1,851401e8c84743233cb9f0da3fe24ab9,images,images,690,535,train
+470,data/waldo_dataset/images/470.jpg,data/waldo_dataset/annotations/470.xml,"DSSS, LTE, Radar",0,1,bfbe7011eb45b8df0a17298583f3662d,images,images,690,535,train
+471,data/waldo_dataset/images/471.jpg,data/waldo_dataset/annotations/471.xml,"5G, DSSS, Radar",1,1,62bc6d1cbe2c32d29eedfa89040e9f9d,images,images,690,535,train
+472,data/waldo_dataset/images/472.jpg,data/waldo_dataset/annotations/472.xml,"5G, DSSS, Radar",1,1,7c20990cd1f3ef1de700182a7bb09edd,images,images,690,535,train
+474,data/waldo_dataset/images/474.jpg,data/waldo_dataset/annotations/474.xml,"5G, DSSS, Radar",1,1,1fff5fcbc6efbcc0ace5c4bacd19e92b,images,images,690,535,val
+475,data/waldo_dataset/images/475.jpg,data/waldo_dataset/annotations/475.xml,"5G, DSSS, Radar",1,1,dbdc75a84255a21ae879d8132561a0ee,images,images,690,535,train
+476,data/waldo_dataset/images/476.jpg,data/waldo_dataset/annotations/476.xml,"5G, DSSS, Radar",1,1,28cca0bab6017a8b05e0f37de92ee39c,images,images,690,535,train
+478,data/waldo_dataset/images/478.jpg,data/waldo_dataset/annotations/478.xml,"5G, DSSS, Radar",1,1,11370117ba9491fd350c161804c45792,images,images,690,535,train
+479,data/waldo_dataset/images/479.jpg,data/waldo_dataset/annotations/479.xml,"5G, DSSS, Radar",1,1,e2e20d9c15c19efd26cfef1512a2adc6,images,images,690,535,train
+48,data/waldo_dataset/images/48.jpg,data/waldo_dataset/annotations/48.xml,"5G, Radar",1,1,c056b72d4c05e0372b5b7f764695de5b,images,images,690,535,train
+480,data/waldo_dataset/images/480.jpg,data/waldo_dataset/annotations/480.xml,"5G, DSSS, Radar",1,1,cb6ca187c750aa690c2a9008c20c85e3,images,images,690,535,train
+482,data/waldo_dataset/images/482.jpg,data/waldo_dataset/annotations/482.xml,"5G, DSSS, Radar",1,1,844b74f2aa8e16bcc372ff12b9b9ac07,images,images,690,535,test
+483,data/waldo_dataset/images/483.jpg,data/waldo_dataset/annotations/483.xml,"5G, DSSS, Radar",1,1,16033b438a6da6ad6c677aa054114e90,images,images,690,535,train
+484,data/waldo_dataset/images/484.jpg,data/waldo_dataset/annotations/484.xml,"5G, DSSS, Radar",1,1,e29bddea23d2738d03caf24609ef9f9d,images,images,690,535,val
+485,data/waldo_dataset/images/485.jpg,data/waldo_dataset/annotations/485.xml,"5G, DSSS, Radar",1,1,bffdf5feb17a094a2a4e8e5628bf80bc,images,images,690,535,train
+486,data/waldo_dataset/images/486.jpg,data/waldo_dataset/annotations/486.xml,"5G, DSSS, Radar",1,1,e28fa267e9735d727b589f570ee3378f,images,images,690,535,train
+489,data/waldo_dataset/images/489.jpg,data/waldo_dataset/annotations/489.xml,"5G, DSSS, Radar",1,1,72dafce050f2238b3cd78c4ed9a93c38,images,images,690,535,val
+49,data/waldo_dataset/images/49.jpg,data/waldo_dataset/annotations/49.xml,"5G, Radar",1,1,e96592602b64801546b72bd16786f896,images,images,690,535,train
+490,data/waldo_dataset/images/490.jpg,data/waldo_dataset/annotations/490.xml,"5G, DSSS, Radar",1,1,8fe0cd351a1db0525f1bceee6f580adc,images,images,690,535,train
+491,data/waldo_dataset/images/491.jpg,data/waldo_dataset/annotations/491.xml,"5G, DSSS, Radar",1,1,004aae4e356c2d2add979141e4743945,images,images,690,535,train
+492,data/waldo_dataset/images/492.jpg,data/waldo_dataset/annotations/492.xml,"5G, DSSS, Radar",1,1,a8ef558bdedb4bcd0406cd8d861d6537,images,images,690,535,test
+493,data/waldo_dataset/images/493.jpg,data/waldo_dataset/annotations/493.xml,"5G, DSSS, Radar",1,1,dd2cd797daf72c30f471cf1561de3708,images,images,690,535,train
+496,data/waldo_dataset/images/496.jpg,data/waldo_dataset/annotations/496.xml,"5G, DSSS, Radar",1,1,1d065356fe76844dd8c9917681d13b8d,images,images,690,535,test
+497,data/waldo_dataset/images/497.jpg,data/waldo_dataset/annotations/497.xml,"5G, DSSS, Radar",1,1,44ac897fd33e98498f65719c4d078b32,images,images,690,535,train
+498,data/waldo_dataset/images/498.jpg,data/waldo_dataset/annotations/498.xml,"5G, DSSS, Radar",1,1,3abdedacbeec165264c060aaa7385a27,images,images,690,535,val
+499,data/waldo_dataset/images/499.jpg,data/waldo_dataset/annotations/499.xml,"5G, DSSS, Radar",1,1,8337beaf1ff243b4f4cd5317c3711dfc,images,images,690,535,train
+5,data/waldo_dataset/images/5.jpg,data/waldo_dataset/annotations/5.xml,"LTE, Radar",0,1,7c97fa44065bb57d3dbac37514df410d,images,images,690,535,val
+50,data/waldo_dataset/images/50.jpg,data/waldo_dataset/annotations/50.xml,"5G, Radar",1,1,870d708d93918f908bfbdb3ad06503a1,images,images,690,535,train
+500,data/waldo_dataset/images/500.jpg,data/waldo_dataset/annotations/500.xml,"5G, DSSS, Radar",1,1,e889d595999f4341f06e50865d041ff5,images,images,690,535,test
+501,data/waldo_dataset/images/501.jpg,data/waldo_dataset/annotations/501.xml,"5G, DSSS, Radar",1,1,848cd0945350d2e22145fedbe0d24981,images,images,690,535,train
+502,data/waldo_dataset/images/502.jpg,data/waldo_dataset/annotations/502.xml,"5G, DSSS, Radar",1,1,39dba753ab8d9004e5e9754a4d731f9e,images,images,690,535,test
+503,data/waldo_dataset/images/503.jpg,data/waldo_dataset/annotations/503.xml,"5G, DSSS, Radar",1,1,b328abcc9e27b8236700e180fd322e09,images,images,690,535,train
+504,data/waldo_dataset/images/504.jpg,data/waldo_dataset/annotations/504.xml,"5G, DSSS, Radar",1,1,0ee754e08682359374bac03c42563b27,images,images,690,535,train
+505,data/waldo_dataset/images/505.jpg,data/waldo_dataset/annotations/505.xml,"5G, DSSS, Radar",1,1,a5469b2d93b95ba95afbfa778310d2a9,images,images,690,535,train
+506,data/waldo_dataset/images/506.jpg,data/waldo_dataset/annotations/506.xml,"5G, DSSS, Radar",1,1,b7946f0d69098814f3d37011230adf9f,images,images,690,535,train
+507,data/waldo_dataset/images/507.jpg,data/waldo_dataset/annotations/507.xml,"5G, DSSS, Radar",1,1,fae82c1524050a8948473269ec95ed58,images,images,690,535,train
+508,data/waldo_dataset/images/508.jpg,data/waldo_dataset/annotations/508.xml,"5G, DSSS, Radar",1,1,566d574b41ea60e6d94f800a5defed31,images,images,690,535,val
+509,data/waldo_dataset/images/509.jpg,data/waldo_dataset/annotations/509.xml,"5G, DSSS, Radar",1,1,993313d99b9055dd125593f7e45da928,images,images,690,535,test
+51,data/waldo_dataset/images/51.jpg,data/waldo_dataset/annotations/51.xml,"5G, Radar",1,1,50ea709de271bad21dfb24b7d4798221,images,images,690,535,train
+510,data/waldo_dataset/images/510.jpg,data/waldo_dataset/annotations/510.xml,"5G, DSSS, Radar",1,1,ec62876d2fc48893ccd76b9f7593eaf6,images,images,690,535,train
+511,data/waldo_dataset/images/511.jpg,data/waldo_dataset/annotations/511.xml,"5G, LTE, Radar",1,1,2de7d6a85cf17921a22fa669bc95646c,images,images,690,535,val
+512,data/waldo_dataset/images/512.jpg,data/waldo_dataset/annotations/512.xml,"5G, LTE, Radar",1,1,71c1c381569be2729401fc044ec5861b,images,images,690,535,train
+515,data/waldo_dataset/images/515.jpg,data/waldo_dataset/annotations/515.xml,"5G, LTE, Radar",1,1,3f97a0da5b0824b0c4508414e62a7a09,images,images,690,535,test
+516,data/waldo_dataset/images/516.jpg,data/waldo_dataset/annotations/516.xml,"5G, LTE, Radar",1,1,c4cedef693e5cc9abcd02523f8508e1e,images,images,690,535,train
+517,data/waldo_dataset/images/517.jpg,data/waldo_dataset/annotations/517.xml,"5G, LTE, Radar",1,1,2f4c8a4aabdbf15c12d17feb4d65bc86,images,images,690,535,train
+518,data/waldo_dataset/images/518.jpg,data/waldo_dataset/annotations/518.xml,"5G, LTE, Radar",1,1,9815f7343cc2cf279ee058433d692d28,images,images,690,535,train
+519,data/waldo_dataset/images/519.jpg,data/waldo_dataset/annotations/519.xml,"5G, LTE, Radar",1,1,092109647d7353eedabb4020bee87bde,images,images,690,535,val
+52,data/waldo_dataset/images/52.jpg,data/waldo_dataset/annotations/52.xml,"5G, Radar",1,1,7f168a8738f78a893b37bf1bbbbda32f,images,images,690,535,train
+520,data/waldo_dataset/images/520.jpg,data/waldo_dataset/annotations/520.xml,"5G, LTE, Radar",1,1,b32855126af19996b13484676c804e48,images,images,690,535,train
+521,data/waldo_dataset/images/521.jpg,data/waldo_dataset/annotations/521.xml,"5G, LTE, Radar",1,1,d6af42032d0534ee4b55c09c58af65fe,images,images,690,535,test
+523,data/waldo_dataset/images/523.jpg,data/waldo_dataset/annotations/523.xml,"5G, LTE, Radar",1,1,650d0c7c781b667fe0693c49a2863e30,images,images,690,535,train
+526,data/waldo_dataset/images/526.jpg,data/waldo_dataset/annotations/526.xml,"5G, LTE, Radar",1,1,6b59cb24018558a67a7a6ac3c1308961,images,images,690,535,train
+527,data/waldo_dataset/images/527.jpg,data/waldo_dataset/annotations/527.xml,"5G, LTE, Radar",1,1,b44561308c4e084d55851c7e1a22ca05,images,images,690,535,train
+529,data/waldo_dataset/images/529.jpg,data/waldo_dataset/annotations/529.xml,"5G, LTE, Radar",1,1,f868ccf5c1b16e5d102d20b36660e50d,images,images,690,535,train
+53,data/waldo_dataset/images/53.jpg,data/waldo_dataset/annotations/53.xml,"5G, Radar",1,1,f984d9782e847be25e460915462b8bf7,images,images,690,535,train
+530,data/waldo_dataset/images/530.jpg,data/waldo_dataset/annotations/530.xml,"5G, LTE, Radar",1,1,2ab12be1ff6fe6896558bea9d3bb3ba6,images,images,690,535,train
+531,data/waldo_dataset/images/531.jpg,data/waldo_dataset/annotations/531.xml,"5G, LTE, Radar",1,1,182bac5bdbd3f1c6d5d5b622770a841d,images,images,690,535,train
+532,data/waldo_dataset/images/532.jpg,data/waldo_dataset/annotations/532.xml,"5G, LTE, Radar",1,1,63861d8286ae51492ff62aa94eb380e3,images,images,690,535,train
+533,data/waldo_dataset/images/533.jpg,data/waldo_dataset/annotations/533.xml,"5G, LTE, Radar",1,1,7923dc038c554c4203b24306fd75dbdb,images,images,690,535,train
+535,data/waldo_dataset/images/535.jpg,data/waldo_dataset/annotations/535.xml,"5G, LTE, Radar",1,1,f0d5a83047c41ca04c557d20aabcbd23,images,images,690,535,train
+536,data/waldo_dataset/images/536.jpg,data/waldo_dataset/annotations/536.xml,"5G, LTE, Radar",1,1,f975a54bf73810f293de6130627bd1c1,images,images,690,535,train
+539,data/waldo_dataset/images/539.jpg,data/waldo_dataset/annotations/539.xml,"5G, LTE, Radar",1,1,d582eda344b207d51bc7f9825807bcbd,images,images,690,535,train
+54,data/waldo_dataset/images/54.jpg,data/waldo_dataset/annotations/54.xml,"5G, Radar",1,1,c82051687ec95ebb4660236e5d7d8c0c,images,images,690,535,test
+541,data/waldo_dataset/images/541.jpg,data/waldo_dataset/annotations/541.xml,"5G, DSSS, LTE, Radar",1,1,f18546f418051cf0a321fad39daf647a,images,images,690,535,train
+542,data/waldo_dataset/images/542.jpg,data/waldo_dataset/annotations/542.xml,"5G, DSSS, LTE, Radar",1,1,55fa9ef5289c7f4f9fd0b625bc2e4b48,images,images,690,535,train
+543,data/waldo_dataset/images/543.jpg,data/waldo_dataset/annotations/543.xml,"5G, DSSS, LTE, Radar",1,1,6f4f895fe30676a1938ea377fb32b569,images,images,690,535,train
+544,data/waldo_dataset/images/544.jpg,data/waldo_dataset/annotations/544.xml,"5G, DSSS, LTE, Radar",1,1,1768907371bcf1ea236d00735f0525d0,images,images,690,535,train
+547,data/waldo_dataset/images/547.jpg,data/waldo_dataset/annotations/547.xml,"5G, DSSS, LTE, Radar",1,1,5d2f9f9f59cdfd6c2f959e57e2dfe838,images,images,690,535,train
+548,data/waldo_dataset/images/548.jpg,data/waldo_dataset/annotations/548.xml,"5G, DSSS, LTE, Radar",1,1,eed6ee5104687972b4731a4a997498ea,images,images,690,535,train
+55,data/waldo_dataset/images/55.jpg,data/waldo_dataset/annotations/55.xml,"5G, Radar",1,1,9dfe17ffc36fa7471c9466af668df433,images,images,690,535,test
+551,data/waldo_dataset/images/551.jpg,data/waldo_dataset/annotations/551.xml,"5G, DSSS, LTE, Radar",1,1,7029f55b767d9596e6ab54ab408e4c27,images,images,690,535,train
+553,data/waldo_dataset/images/553.jpg,data/waldo_dataset/annotations/553.xml,"5G, DSSS, LTE, Radar",1,1,511e1724772e600d32a38ac99aee7421,images,images,690,535,test
+554,data/waldo_dataset/images/554.jpg,data/waldo_dataset/annotations/554.xml,"5G, DSSS, LTE, Radar",1,1,754bcb9dc4142f59a9273f231622fdaf,images,images,690,535,test
+555,data/waldo_dataset/images/555.jpg,data/waldo_dataset/annotations/555.xml,"5G, DSSS, LTE, Radar",1,1,5549c7f45866af2916842ab96738a200,images,images,690,535,train
+556,data/waldo_dataset/images/556.jpg,data/waldo_dataset/annotations/556.xml,"5G, DSSS, LTE, Radar",1,1,81abf4c4396c76ed7f50c9d1c2f8ae64,images,images,690,535,train
+558,data/waldo_dataset/images/558.jpg,data/waldo_dataset/annotations/558.xml,"5G, DSSS, LTE, Radar",1,1,9ab25e7767ead3b1d529e948c520b1d4,images,images,690,535,val
+56,data/waldo_dataset/images/56.jpg,data/waldo_dataset/annotations/56.xml,"5G, Radar",1,1,2b220bb4dae7318d62ec24c67a3def75,images,images,690,535,train
+561,data/waldo_dataset/images/561.jpg,data/waldo_dataset/annotations/561.xml,"5G, DSSS, LTE, Radar",1,1,ca3801506a4bb00fbace3fee5e17f385,images,images,690,535,train
+564,data/waldo_dataset/images/564.jpg,data/waldo_dataset/annotations/564.xml,"5G, DSSS, LTE, Radar",1,1,645f663d06a8cc601171a6e31669352d,images,images,690,535,train
+565,data/waldo_dataset/images/565.jpg,data/waldo_dataset/annotations/565.xml,"5G, DSSS, LTE, Radar",1,1,523fde30063feef49a5a6ecb82f5cc72,images,images,690,535,train
+566,data/waldo_dataset/images/566.jpg,data/waldo_dataset/annotations/566.xml,"5G, DSSS, LTE, Radar",1,1,2107f11f9bdbb0d8381108c0f3d7f310,images,images,690,535,test
+567,data/waldo_dataset/images/567.jpg,data/waldo_dataset/annotations/567.xml,"5G, DSSS, LTE, Radar",1,1,f7e061c3af82b25b8702b0fd6ab97656,images,images,690,535,train
+568,data/waldo_dataset/images/568.jpg,data/waldo_dataset/annotations/568.xml,"5G, DSSS, LTE, Radar",1,1,8946c56f8cf0422a49c180fa8fd9546b,images,images,690,535,train
+569,data/waldo_dataset/images/569.jpg,data/waldo_dataset/annotations/569.xml,"5G, DSSS, LTE, Radar",1,1,3b92bd23a2a62d37933213e5525a600b,images,images,690,535,train
+57,data/waldo_dataset/images/57.jpg,data/waldo_dataset/annotations/57.xml,"5G, Radar",1,1,8b9c53cb0cf43bafff43aadd0d529eaf,images,images,690,535,test
+570,data/waldo_dataset/images/570.jpg,data/waldo_dataset/annotations/570.xml,"5G, DSSS, LTE, Radar",1,1,681fb98f488860cc9acb9e841e9ca842,images,images,690,535,train
+571,data/waldo_dataset/images/571.jpg,data/waldo_dataset/annotations/571.xml,"5G, DSSS, LTE, Radar",1,1,caf60f6eb1dea96cfb2830e5e11e34a0,images,images,690,535,train
+572,data/waldo_dataset/images/572.jpg,data/waldo_dataset/annotations/572.xml,"5G, DSSS, LTE, Radar",1,1,9c2fc1888ea88660c35da7130d6a0cf8,images,images,690,535,val
+573,data/waldo_dataset/images/573.jpg,data/waldo_dataset/annotations/573.xml,"5G, DSSS, LTE, Radar",1,1,91c9455517d843274e7306a893ceaa91,images,images,690,535,train
+574,data/waldo_dataset/images/574.jpg,data/waldo_dataset/annotations/574.xml,"5G, DSSS, LTE, Radar",1,1,5b0f0763c14d4e47647c4395a501b3a6,images,images,690,535,train
+575,data/waldo_dataset/images/575.jpg,data/waldo_dataset/annotations/575.xml,"5G, DSSS, LTE, Radar",1,1,a40362130a0559c9186f8f2a47de73a1,images,images,690,535,test
+576,data/waldo_dataset/images/576.jpg,data/waldo_dataset/annotations/576.xml,"5G, DSSS, LTE, Radar",1,1,023653967074562ba512dd7ec8821809,images,images,690,535,train
+577,data/waldo_dataset/images/577.jpg,data/waldo_dataset/annotations/577.xml,"5G, DSSS, LTE, Radar",1,1,0d26e0ee6e1252924990f552c64a3b05,images,images,690,535,train
+58,data/waldo_dataset/images/58.jpg,data/waldo_dataset/annotations/58.xml,"5G, Radar",1,1,1ce5dbb09f111643fafe2f1cb75572c6,images,images,690,535,train
+582,data/waldo_dataset/images/582.jpg,data/waldo_dataset/annotations/582.xml,"5G, DSSS, LTE, Radar",1,1,63d44bc792f33e99333c86c393c37272,images,images,690,535,val
+583,data/waldo_dataset/images/583.jpg,data/waldo_dataset/annotations/583.xml,"5G, DSSS, LTE, Radar",1,1,1f583b8c0de808b698fa3b7d825dc3cb,images,images,690,535,train
+584,data/waldo_dataset/images/584.jpg,data/waldo_dataset/annotations/584.xml,"5G, DSSS, LTE, Radar",1,1,1bf81b3cdd48c7108f119eb509f2fdc5,images,images,690,535,val
+585,data/waldo_dataset/images/585.jpg,data/waldo_dataset/annotations/585.xml,"5G, DSSS, LTE, Radar",1,1,983b955295a65192bf5b651f55ceb368,images,images,690,535,train
+586,data/waldo_dataset/images/586.jpg,data/waldo_dataset/annotations/586.xml,"5G, DSSS, LTE, Radar",1,1,584f8b3beafbc20f35c3a1f6d572653e,images,images,690,535,train
+588,data/waldo_dataset/images/588.jpg,data/waldo_dataset/annotations/588.xml,"5G, DSSS, LTE, Radar",1,1,1b7136786d366cc8cc86fd40a1e08a44,images,images,690,535,test
+59,data/waldo_dataset/images/59.jpg,data/waldo_dataset/annotations/59.xml,"5G, Radar",1,1,1e9190e685c23cef1b641f728d65176f,images,images,690,535,train
+590,data/waldo_dataset/images/590.jpg,data/waldo_dataset/annotations/590.xml,"5G, DSSS, LTE, Radar",1,1,cc60041b2502add8a2f891b54eef465a,images,images,690,535,val
+591,data/waldo_dataset/images/591.jpg,data/waldo_dataset/annotations/591.xml,"5G, DSSS, LTE, Radar",1,1,5e576ba1d40490b1776b7b921311b82d,images,images,690,535,train
+592,data/waldo_dataset/images/592.jpg,data/waldo_dataset/annotations/592.xml,"5G, DSSS, LTE, Radar",1,1,587634f2d0ca46d3ed66cbfa555e941f,images,images,690,535,train
+596,data/waldo_dataset/images/596.jpg,data/waldo_dataset/annotations/596.xml,"5G, DSSS, LTE, Radar",1,1,76745cbfeb01e29add73d95d78595c1e,images,images,690,535,test
+597,data/waldo_dataset/images/597.jpg,data/waldo_dataset/annotations/597.xml,"5G, DSSS, LTE, Radar",1,1,68feb6b789dc8eb66797f03e332cf673,images,images,690,535,test
+599,data/waldo_dataset/images/599.jpg,data/waldo_dataset/annotations/599.xml,"5G, DSSS, LTE, Radar",1,1,7e2cf7bc31e6f54011cb4ea31444fe46,images,images,690,535,train
+6,data/waldo_dataset/images/6.jpg,data/waldo_dataset/annotations/6.xml,"LTE, Radar",0,1,3f3b0679824e8b1602595643d3cea79e,images,images,690,535,test
+60,data/waldo_dataset/images/60.jpg,data/waldo_dataset/annotations/60.xml,"5G, Radar",1,1,5b8e2b53ee694498291188ae9055aa93,images,images,690,535,train
+600,data/waldo_dataset/images/600.jpg,data/waldo_dataset/annotations/600.xml,"5G, DSSS, LTE, Radar",1,1,171e13cb29f9c82bdfb1c24ad8d243ae,images,images,690,535,train
+603,data/waldo_dataset/images/603.jpg,data/waldo_dataset/annotations/603.xml,"5G, DSSS, LTE, Radar",1,1,9c21141a849e01f3fd249f29de22b2c5,images,images,690,535,train
+604,data/waldo_dataset/images/604.jpg,data/waldo_dataset/annotations/604.xml,"5G, DSSS, LTE, Radar",1,1,aaac9c5b441d487f3611210d5e0f5892,images,images,690,535,train
+605,data/waldo_dataset/images/605.jpg,data/waldo_dataset/annotations/605.xml,"5G, DSSS, LTE, Radar",1,1,3c637179e9c3f2b3a9636a67a3d23971,images,images,690,535,train
+606,data/waldo_dataset/images/606.jpg,data/waldo_dataset/annotations/606.xml,"5G, DSSS, LTE, Radar",1,1,497ff31e0a9317dedd2dedc2bfa4b4a2,images,images,690,535,train
+608,data/waldo_dataset/images/608.jpg,data/waldo_dataset/annotations/608.xml,"5G, DSSS, LTE, Radar",1,1,091a3e139648b6f7e01164960870985b,images,images,690,535,train
+61,data/waldo_dataset/images/61.jpg,data/waldo_dataset/annotations/61.xml,"5G, Radar",1,1,42d9365f61fd2d9d6f688c7fd151bcbe,images,images,690,535,train
+611,data/waldo_dataset/images/611.jpg,data/waldo_dataset/annotations/611.xml,"5G, DSSS, LTE, Radar",1,1,541c30808fa3a79bab2ba65ba0bd16e8,images,images,690,535,train
+612,data/waldo_dataset/images/612.jpg,data/waldo_dataset/annotations/612.xml,"5G, DSSS, LTE, Radar",1,1,93651900ccfd2d84489464cf79174842,images,images,690,535,train
+615,data/waldo_dataset/images/615.jpg,data/waldo_dataset/annotations/615.xml,"5G, DSSS, LTE, Radar",1,1,d3d7a4b45419a40761f63f5eb91c1020,images,images,690,535,train
+616,data/waldo_dataset/images/616.jpg,data/waldo_dataset/annotations/616.xml,"5G, DSSS, LTE, Radar",1,1,b7022634bc8f042d3d9f8a03bd8e626a,images,images,690,535,train
+617,data/waldo_dataset/images/617.jpg,data/waldo_dataset/annotations/617.xml,"5G, DSSS, LTE, Radar",1,1,a7338b85541d7c383bfefe472b8fdef1,images,images,690,535,train
+618,data/waldo_dataset/images/618.jpg,data/waldo_dataset/annotations/618.xml,"5G, DSSS, LTE, Radar",1,1,d8de1a2082dde43ae5e578df3e294f69,images,images,690,535,test
+619,data/waldo_dataset/images/619.jpg,data/waldo_dataset/annotations/619.xml,"5G, DSSS, LTE, Radar",1,1,556c0b5571d3a20b0ac09734a8f32d39,images,images,690,535,train
+62,data/waldo_dataset/images/62.jpg,data/waldo_dataset/annotations/62.xml,"5G, Radar",1,1,f1f53036ea0132ac3c33f1e042ed6a12,images,images,690,535,train
+620,data/waldo_dataset/images/620.jpg,data/waldo_dataset/annotations/620.xml,"5G, DSSS, LTE, Radar",1,1,8ece54aa63fa718c9dbc6515561a7747,images,images,690,535,train
+621,data/waldo_dataset/images/621.jpg,data/waldo_dataset/annotations/621.xml,"5G, DSSS, LTE, Radar",1,1,97d57fe5919bbfc56352e30112957309,images,images,690,535,train
+622,data/waldo_dataset/images/622.jpg,data/waldo_dataset/annotations/622.xml,"5G, DSSS, LTE, Radar",1,1,15ab132983a48d9f81d997979beb2c81,images,images,690,535,test
+624,data/waldo_dataset/images/624.jpg,data/waldo_dataset/annotations/624.xml,"5G, DSSS, LTE, Radar",1,1,e844d54499f47d3af9d91adfb9a46d87,images,images,690,535,test
+625,data/waldo_dataset/images/625.jpg,data/waldo_dataset/annotations/625.xml,"5G, DSSS, LTE, Radar",1,1,7c708dfcd13cda8449791ff483b18629,images,images,690,535,train
+626,data/waldo_dataset/images/626.jpg,data/waldo_dataset/annotations/626.xml,"5G, DSSS, LTE, Radar",1,1,324b989d1cb1312258e604c17fb893f6,images,images,690,535,val
+627,data/waldo_dataset/images/627.jpg,data/waldo_dataset/annotations/627.xml,"5G, DSSS, LTE, Radar",1,1,471ac9c197785b2521b12ec96c64b7eb,images,images,690,535,test
+63,data/waldo_dataset/images/63.jpg,data/waldo_dataset/annotations/63.xml,"5G, Radar",1,1,5679e08e9cd6d6fd8ceda32976376b8b,images,images,690,535,train
+630,data/waldo_dataset/images/630.jpg,data/waldo_dataset/annotations/630.xml,"5G, DSSS, LTE, Radar",1,1,98242f9241ccdac954ec0059db620108,images,images,690,535,val
+631,data/waldo_dataset/images/631.jpg,data/waldo_dataset/annotations/631.xml,"5G, DSSS, LTE, Radar",1,1,f521b7c46fdd58e81d09ba42adbb3d11,images,images,690,535,test
+633,data/waldo_dataset/images/633.jpg,data/waldo_dataset/annotations/633.xml,"5G, DSSS, LTE, Radar",1,1,d739210a78950b45b1b53e520514cd85,images,images,690,535,test
+635,data/waldo_dataset/images/635.jpg,data/waldo_dataset/annotations/635.xml,"5G, DSSS, LTE, Radar",1,1,403070fa3dc494ef5595c663aeb7d1eb,images,images,690,535,train
+636,data/waldo_dataset/images/636.jpg,data/waldo_dataset/annotations/636.xml,"5G, DSSS, LTE, Radar",1,1,a6a3a0e83d0b95afafcc70288439825b,images,images,690,535,train
+637,data/waldo_dataset/images/637.jpg,data/waldo_dataset/annotations/637.xml,"5G, DSSS, LTE, Radar",1,1,e155f03c55c853924b922c80ed440ead,images,images,690,535,val
+639,data/waldo_dataset/images/639.jpg,data/waldo_dataset/annotations/639.xml,"5G, DSSS, LTE, Radar",1,1,16ea6086ab1ccf5f9c5f3d824b7f1ecf,images,images,690,535,test
+64,data/waldo_dataset/images/64.jpg,data/waldo_dataset/annotations/64.xml,"5G, Radar",1,1,eddc6ec54438f9c3fec26d16a927dc43,images,images,690,535,train
+641,data/waldo_dataset/images/641.jpg,data/waldo_dataset/annotations/641.xml,"5G, DSSS, LTE, Radar",1,1,bc0e7a375d13241803677062fa285af3,images,images,690,535,train
+644,data/waldo_dataset/images/644.jpg,data/waldo_dataset/annotations/644.xml,"5G, DSSS, LTE, Radar",1,1,512b299a881e7a8dd90ff3d261c7d6a2,images,images,690,535,train
+646,data/waldo_dataset/images/646.jpg,data/waldo_dataset/annotations/646.xml,"5G, DSSS, LTE, Radar",1,1,2a97181ea36e9d2827ba81108a1788e8,images,images,690,535,test
+65,data/waldo_dataset/images/65.jpg,data/waldo_dataset/annotations/65.xml,"5G, Radar",1,1,db8d6e26c829c4f26bd0c7c2d4e053ab,images,images,690,535,train
+650,data/waldo_dataset/images/650.jpg,data/waldo_dataset/annotations/650.xml,"5G, DSSS, LTE, Radar",1,1,068883dbdb3bf3cdae304f46d3c4e7d6,images,images,690,535,train
+652,data/waldo_dataset/images/652.jpg,data/waldo_dataset/annotations/652.xml,"5G, DSSS, LTE, Radar",1,1,d4be71415d0491d6328c76fc8f7ba241,images,images,690,535,test
+653,data/waldo_dataset/images/653.jpg,data/waldo_dataset/annotations/653.xml,"5G, DSSS, LTE, Radar",1,1,4bfd0ca9ac46bb0d24bf9d0c13676ae3,images,images,690,535,train
+654,data/waldo_dataset/images/654.jpg,data/waldo_dataset/annotations/654.xml,"5G, DSSS, LTE, Radar",1,1,3391951629986ff1071cd86dcce0cfc8,images,images,690,535,train
+655,data/waldo_dataset/images/655.jpg,data/waldo_dataset/annotations/655.xml,"5G, DSSS, LTE, Radar",1,1,06c3d1e4433420c13f27b695568b507b,images,images,690,535,train
+657,data/waldo_dataset/images/657.jpg,data/waldo_dataset/annotations/657.xml,"5G, DSSS, LTE, Radar",1,1,b69895cd5a5cd949aeaa1e16cce33ca3,images,images,690,535,train
+658,data/waldo_dataset/images/658.jpg,data/waldo_dataset/annotations/658.xml,"5G, DSSS, LTE, Radar",1,1,3175abb5e66c1c4ca1228c8d5ecb442f,images,images,690,535,train
+659,data/waldo_dataset/images/659.jpg,data/waldo_dataset/annotations/659.xml,"5G, DSSS, LTE, Radar",1,1,6d2b820e47763b30822c5e04af9b6f14,images,images,690,535,test
+66,data/waldo_dataset/images/66.jpg,data/waldo_dataset/annotations/66.xml,"5G, Radar",1,1,aa3168cddc481fc33101d912afd97fff,images,images,690,535,train
+661,data/waldo_dataset/images/661.jpg,data/waldo_dataset/annotations/661.xml,"LTE, Radar",0,1,c4b68f7ef5a6e97837a2a170e60e0efe,images_v2,images_v2,690,535,train
+662,data/waldo_dataset/images/662.jpg,data/waldo_dataset/annotations/662.xml,"LTE, Radar",0,1,024f81c0ee1ce2d5b9d2a5e372bebc1c,images_v2,images_v2,690,535,val
+663,data/waldo_dataset/images/663.jpg,data/waldo_dataset/annotations/663.xml,"LTE, Radar",0,1,f4ff98aa9b313e661c9c856dd203a7d7,images_v2,images_v2,690,535,train
+664,data/waldo_dataset/images/664.jpg,data/waldo_dataset/annotations/664.xml,"LTE, Radar",0,1,136f31fd860d2f635f511432dd3962c3,images_v2,images_v2,690,535,train
+665,data/waldo_dataset/images/665.jpg,data/waldo_dataset/annotations/665.xml,"LTE, Radar",0,1,0fe077995b3eef5d01852d7798c03034,images_v2,images_v2,690,535,test
+666,data/waldo_dataset/images/666.jpg,data/waldo_dataset/annotations/666.xml,"LTE, Radar",0,1,c2cff78058fb50ed679abab5edceb086,images_v2,images_v2,690,535,train
+667,data/waldo_dataset/images/667.jpg,data/waldo_dataset/annotations/667.xml,"LTE, Radar",0,1,6bc432cb91c64b214c616520b477203a,images_v2,images_v2,690,535,train
+668,data/waldo_dataset/images/668.jpg,data/waldo_dataset/annotations/668.xml,"LTE, Radar",0,1,701fc2c72d35f003aed408144461fe5e,images_v2,images_v2,690,535,val
+669,data/waldo_dataset/images/669.jpg,data/waldo_dataset/annotations/669.xml,"LTE, Radar",0,1,2b3d6004954ad8372b5556681ebabd84,images_v2,images_v2,690,535,train
+670,data/waldo_dataset/images/670.jpg,data/waldo_dataset/annotations/670.xml,"LTE, Radar",0,1,d84bd814bfca31b75731293b69d19880,images_v2,images_v2,690,535,test
+671,data/waldo_dataset/images/671.jpg,data/waldo_dataset/annotations/671.xml,"LTE, Radar",0,1,4c7a8d3574af935942ec20cd7a6bd020,images_v2,images_v2,690,535,train
+672,data/waldo_dataset/images/672.jpg,data/waldo_dataset/annotations/672.xml,"LTE, Radar",0,1,3190ce8e52ab63be10939f2b699abf60,images_v2,images_v2,690,535,train
+673,data/waldo_dataset/images/673.jpg,data/waldo_dataset/annotations/673.xml,"LTE, Radar",0,1,50801aa34b3dbb895576ee096c25b7f8,images_v2,images_v2,690,535,val
+674,data/waldo_dataset/images/674.jpg,data/waldo_dataset/annotations/674.xml,"LTE, Radar",0,1,9e6e8eb62d1e18ab79de120ba782e4ad,images_v2,images_v2,690,535,train
+675,data/waldo_dataset/images/675.jpg,data/waldo_dataset/annotations/675.xml,"LTE, Radar",0,1,666fe146e487ca84f5184fe66e7275bd,images_v2,images_v2,690,535,train
+676,data/waldo_dataset/images/676.jpg,data/waldo_dataset/annotations/676.xml,"LTE, Radar",0,1,2d6a50ef4ea8ce3380de4d1844025b33,images_v2,images_v2,690,535,train
+677,data/waldo_dataset/images/677.jpg,data/waldo_dataset/annotations/677.xml,"LTE, Radar",0,1,7833fb46482dc243a1fc70d409a174a8,images_v2,images_v2,690,535,train
+678,data/waldo_dataset/images/678.jpg,data/waldo_dataset/annotations/678.xml,"LTE, Radar",0,1,a7790d5b7ed6ef4ca812ea20520ffd84,images_v2,images_v2,690,535,train
+679,data/waldo_dataset/images/679.jpg,data/waldo_dataset/annotations/679.xml,"LTE, Radar",0,1,fb21d329bba26090b792322be478ddd6,images_v2,images_v2,690,535,train
+68,data/waldo_dataset/images/68.jpg,data/waldo_dataset/annotations/68.xml,"5G, Radar",1,1,d9f79b432f21aeb247df6996bd1433f6,images,images,690,535,train
+680,data/waldo_dataset/images/680.jpg,data/waldo_dataset/annotations/680.xml,"LTE, Radar",0,1,2a1cd478d2627738cb44a7e579df0725,images_v2,images_v2,690,535,train
+681,data/waldo_dataset/images/681.jpg,data/waldo_dataset/annotations/681.xml,"LTE, Radar",0,1,f71d9cdb89d49a7c78367e64bd540f66,images_v2,images_v2,690,535,train
+682,data/waldo_dataset/images/682.jpg,data/waldo_dataset/annotations/682.xml,"LTE, Radar",0,1,a49e65318898133d6dd0c5297913689e,images_v2,images_v2,690,535,train
+683,data/waldo_dataset/images/683.jpg,data/waldo_dataset/annotations/683.xml,"LTE, Radar",0,1,6a9007edf234336f33388a5871335a76,images_v2,images_v2,690,535,train
+684,data/waldo_dataset/images/684.jpg,data/waldo_dataset/annotations/684.xml,"LTE, Radar",0,1,795226f93b5cee6725bc2ad4acb2fced,images_v2,images_v2,690,535,train
+685,data/waldo_dataset/images/685.jpg,data/waldo_dataset/annotations/685.xml,"LTE, Radar",0,1,3d1e015e19b9f78f3619c8f5d353575b,images_v2,images_v2,690,535,train
+686,data/waldo_dataset/images/686.jpg,data/waldo_dataset/annotations/686.xml,"LTE, Radar",0,1,2608e4a91a0783e52a24aa243e773abd,images_v2,images_v2,690,535,val
+687,data/waldo_dataset/images/687.jpg,data/waldo_dataset/annotations/687.xml,"LTE, Radar",0,1,7238cf5d677a6f62ea1cb8a06c6692ca,images_v2,images_v2,690,535,test
+688,data/waldo_dataset/images/688.jpg,data/waldo_dataset/annotations/688.xml,"LTE, Radar",0,1,82c6e6701fae734a2da6c632e6957016,images_v2,images_v2,690,535,val
+689,data/waldo_dataset/images/689.jpg,data/waldo_dataset/annotations/689.xml,"LTE, Radar",0,1,e6bc264d9a04eb637c29cdcde1f18daf,images_v2,images_v2,690,535,test
+69,data/waldo_dataset/images/69.jpg,data/waldo_dataset/annotations/69.xml,"5G, Radar",1,1,b7103946a26255fce7e4c324aaf81afd,images,images,690,535,train
+690,data/waldo_dataset/images/690.jpg,data/waldo_dataset/annotations/690.xml,"LTE, Radar",0,1,5954518439db110d3835b9b7f3beb7b9,images_v2,images_v2,690,535,val
+691,data/waldo_dataset/images/691.jpg,data/waldo_dataset/annotations/691.xml,"5G, Radar",1,1,520802b20f3fb3d1aeacb76d3ec51310,images_v2,images_v2,690,535,train
+692,data/waldo_dataset/images/692.jpg,data/waldo_dataset/annotations/692.xml,"5G, Radar",1,1,3284e1819ac662d47af10af52767f7bf,images_v2,images_v2,690,535,train
+693,data/waldo_dataset/images/693.jpg,data/waldo_dataset/annotations/693.xml,"5G, Radar",1,1,da9188847d077f37c9a420e074b6e00c,images_v2,images_v2,690,535,train
+694,data/waldo_dataset/images/694.jpg,data/waldo_dataset/annotations/694.xml,"5G, Radar",1,1,9e15b90c0d25ded21d3f51478d2d8b08,images_v2,images_v2,690,535,train
+695,data/waldo_dataset/images/695.jpg,data/waldo_dataset/annotations/695.xml,"5G, Radar",1,1,f151f8c82e6ee8e5885533dbd8bafaf1,images_v2,images_v2,690,535,val
+696,data/waldo_dataset/images/696.jpg,data/waldo_dataset/annotations/696.xml,"5G, Radar",1,1,93e45ae72d9b79d9f3a08a887f4493ea,images_v2,images_v2,690,535,train
+697,data/waldo_dataset/images/697.jpg,data/waldo_dataset/annotations/697.xml,"5G, Radar",1,1,c3965ffdb7fe1dec13e71ba7ef0b85ba,images_v2,images_v2,690,535,test
+698,data/waldo_dataset/images/698.jpg,data/waldo_dataset/annotations/698.xml,"5G, Radar",1,1,3a293a6820a44eaf7805fb1236990e6d,images_v2,images_v2,690,535,train
+699,data/waldo_dataset/images/699.jpg,data/waldo_dataset/annotations/699.xml,"5G, Radar",1,1,97c0e3d4ab6d3b5049cdb8dd6485197b,images_v2,images_v2,690,535,val
+7,data/waldo_dataset/images/7.jpg,data/waldo_dataset/annotations/7.xml,"LTE, Radar",0,1,473a55c796d17129430f12fc20290492,images,images,690,535,train
+70,data/waldo_dataset/images/70.jpg,data/waldo_dataset/annotations/70.xml,"5G, Radar",1,1,226d70b08b84989916f83509c8f98a19,images,images,690,535,val
+700,data/waldo_dataset/images/700.jpg,data/waldo_dataset/annotations/700.xml,"5G, Radar",1,1,cac25f52c03bffb1108e85f5a563a539,images_v2,images_v2,690,535,val
+701,data/waldo_dataset/images/701.jpg,data/waldo_dataset/annotations/701.xml,"5G, Radar",1,1,cdfe14227698bb0e5c279cbc6564b420,images_v2,images_v2,690,535,val
+702,data/waldo_dataset/images/702.jpg,data/waldo_dataset/annotations/702.xml,"5G, Radar",1,1,c62c110d20da0572ff0116ae20d907fb,images_v2,images_v2,690,535,train
+703,data/waldo_dataset/images/703.jpg,data/waldo_dataset/annotations/703.xml,"5G, Radar",1,1,be39b6e947bce8f548d06ca88e6f3263,images_v2,images_v2,690,535,train
+704,data/waldo_dataset/images/704.jpg,data/waldo_dataset/annotations/704.xml,"5G, Radar",1,1,da88b6a96c6765ebb83961b7ac7bae34,images_v2,images_v2,690,535,train
+705,data/waldo_dataset/images/705.jpg,data/waldo_dataset/annotations/705.xml,"5G, Radar",1,1,859e10b73253c7627dbfa704db96fceb,images_v2,images_v2,690,535,train
+706,data/waldo_dataset/images/706.jpg,data/waldo_dataset/annotations/706.xml,"5G, Radar",1,1,307bd47e9beda3eeed1e8e66057ec44f,images_v2,images_v2,690,535,train
+707,data/waldo_dataset/images/707.jpg,data/waldo_dataset/annotations/707.xml,"5G, Radar",1,1,b73bc2bdf09d3e9a31ad2f1409af9ff0,images_v2,images_v2,690,535,train
+708,data/waldo_dataset/images/708.jpg,data/waldo_dataset/annotations/708.xml,"5G, Radar",1,1,d0e61d1b0ac21ec1b8bbd3c415602574,images_v2,images_v2,690,535,train
+709,data/waldo_dataset/images/709.jpg,data/waldo_dataset/annotations/709.xml,"5G, Radar",1,1,703e5495e3f55199ca160e0b18563b9d,images_v2,images_v2,690,535,train
+71,data/waldo_dataset/images/71.jpg,data/waldo_dataset/annotations/71.xml,"5G, Radar",1,1,9a99cca0eb88440db82087df6148e81c,images,images,690,535,train
+710,data/waldo_dataset/images/710.jpg,data/waldo_dataset/annotations/710.xml,"5G, Radar",1,1,d826e569d89d7437dd2b0d4a2bc2f68c,images_v2,images_v2,690,535,train
+711,data/waldo_dataset/images/711.jpg,data/waldo_dataset/annotations/711.xml,"5G, Radar",1,1,f076b333a7ed264b7e5ee943452cd262,images_v2,images_v2,690,535,test
+712,data/waldo_dataset/images/712.jpg,data/waldo_dataset/annotations/712.xml,"5G, Radar",1,1,8140365b41bf8f60835d7f9d25fd8548,images_v2,images_v2,690,535,train
+713,data/waldo_dataset/images/713.jpg,data/waldo_dataset/annotations/713.xml,"5G, Radar",1,1,2a5bf872135c6950a45f71b70386ffb2,images_v2,images_v2,690,535,test
+714,data/waldo_dataset/images/714.jpg,data/waldo_dataset/annotations/714.xml,"5G, Radar",1,1,a063b3cddce71125131e699afcf06c85,images_v2,images_v2,690,535,train
+715,data/waldo_dataset/images/715.jpg,data/waldo_dataset/annotations/715.xml,"5G, Radar",1,1,82074eb4d7143c1357d16f67578b8e9c,images_v2,images_v2,690,535,val
+716,data/waldo_dataset/images/716.jpg,data/waldo_dataset/annotations/716.xml,"5G, Radar",1,1,cdc5a881ec01362bb559d51c90711638,images_v2,images_v2,690,535,test
+717,data/waldo_dataset/images/717.jpg,data/waldo_dataset/annotations/717.xml,"5G, Radar",1,1,9ff10f162585e987d05f0fb39cdb44fa,images_v2,images_v2,690,535,train
+718,data/waldo_dataset/images/718.jpg,data/waldo_dataset/annotations/718.xml,"5G, Radar",1,1,df919f0862a9d88f9d12f2a2ea17220b,images_v2,images_v2,690,535,test
+719,data/waldo_dataset/images/719.jpg,data/waldo_dataset/annotations/719.xml,"5G, Radar",1,1,be8c4bae86818945d09c6405ad94f0f9,images_v2,images_v2,690,535,train
+72,data/waldo_dataset/images/72.jpg,data/waldo_dataset/annotations/72.xml,"5G, Radar",1,1,43614ad45180d1c402b89f73a1925eac,images,images,690,535,train
+720,data/waldo_dataset/images/720.jpg,data/waldo_dataset/annotations/720.xml,"5G, Radar",1,1,216a8832b14ccfc3871426d30ccee9b3,images_v2,images_v2,690,535,train
+721,data/waldo_dataset/images/721.jpg,data/waldo_dataset/annotations/721.xml,"DSSS, LTE, Radar",0,1,5db722cb6bccfaa76d426fcc3a0ffc33,images_v2,images_v2,690,535,train
+722,data/waldo_dataset/images/722.jpg,data/waldo_dataset/annotations/722.xml,"DSSS, LTE, Radar",0,1,3eb086cbe753e6b127b2b50a095f4f16,images_v2,images_v2,690,535,train
+723,data/waldo_dataset/images/723.jpg,data/waldo_dataset/annotations/723.xml,"DSSS, LTE, Radar",0,1,881c02a4bdad971f75155bfb04ec68f6,images_v2,images_v2,690,535,train
+724,data/waldo_dataset/images/724.jpg,data/waldo_dataset/annotations/724.xml,"DSSS, LTE, Radar",0,1,398f92de8a197814a70cff87cc1082c0,images_v2,images_v2,690,535,train
+725,data/waldo_dataset/images/725.jpg,data/waldo_dataset/annotations/725.xml,"DSSS, LTE, Radar",0,1,0723d5205d4089154880f682b45e5fc1,images_v2,images_v2,690,535,train
+726,data/waldo_dataset/images/726.jpg,data/waldo_dataset/annotations/726.xml,"DSSS, LTE, Radar",0,1,26c4526f80da4ea9ca7b2835024302be,images_v2,images_v2,690,535,test
+727,data/waldo_dataset/images/727.jpg,data/waldo_dataset/annotations/727.xml,"DSSS, LTE, Radar",0,1,79fcf1b874b85582cf0c799d01cb1795,images_v2,images_v2,690,535,test
+728,data/waldo_dataset/images/728.jpg,data/waldo_dataset/annotations/728.xml,"DSSS, LTE, Radar",0,1,cd4395c96eb204b88f1c515e3e9d3a34,images_v2,images_v2,690,535,train
+729,data/waldo_dataset/images/729.jpg,data/waldo_dataset/annotations/729.xml,"DSSS, LTE, Radar",0,1,0927d3ab2694cfaa9bf75e2d3893d7fe,images_v2,images_v2,690,535,val
+73,data/waldo_dataset/images/73.jpg,data/waldo_dataset/annotations/73.xml,"5G, Radar",1,1,eaa4cd539d1ac22b65dcd04922a190f7,images,images,690,535,test
+730,data/waldo_dataset/images/730.jpg,data/waldo_dataset/annotations/730.xml,"DSSS, LTE, Radar",0,1,37bd563ffc242e63d57ecde611a94d07,images_v2,images_v2,690,535,train
+731,data/waldo_dataset/images/731.jpg,data/waldo_dataset/annotations/731.xml,"DSSS, LTE, Radar",0,1,8e9c511a155bfec375d5e85cde63f46c,images_v2,images_v2,690,535,train
+732,data/waldo_dataset/images/732.jpg,data/waldo_dataset/annotations/732.xml,"DSSS, LTE, Radar",0,1,993446aa1bb8470b2f5a5c0e2e096cd9,images_v2,images_v2,690,535,train
+733,data/waldo_dataset/images/733.jpg,data/waldo_dataset/annotations/733.xml,"DSSS, LTE, Radar",0,1,501e1fb5bdfe9aebece4ab5d1de91e2c,images_v2,images_v2,690,535,val
+734,data/waldo_dataset/images/734.jpg,data/waldo_dataset/annotations/734.xml,"DSSS, LTE, Radar",0,1,d015aef4317a8e85ee2c6556aa92a926,images_v2,images_v2,690,535,test
+735,data/waldo_dataset/images/735.jpg,data/waldo_dataset/annotations/735.xml,"DSSS, LTE, Radar",0,1,06a805deef4092cea9d625a9ea0dab33,images_v2,images_v2,690,535,train
+736,data/waldo_dataset/images/736.jpg,data/waldo_dataset/annotations/736.xml,"DSSS, LTE, Radar",0,1,b91f0980dd11b876b7da0670386a1ad7,images_v2,images_v2,690,535,train
+737,data/waldo_dataset/images/737.jpg,data/waldo_dataset/annotations/737.xml,"DSSS, LTE, Radar",0,1,c48a175dc3083836e4ea975441973404,images_v2,images_v2,690,535,train
+738,data/waldo_dataset/images/738.jpg,data/waldo_dataset/annotations/738.xml,"DSSS, LTE, Radar",0,1,de71e8c8766383a64ffdc23367501403,images_v2,images_v2,690,535,train
+739,data/waldo_dataset/images/739.jpg,data/waldo_dataset/annotations/739.xml,"DSSS, LTE, Radar",0,1,c629a682f35a55770bd8d28a60eab26f,images_v2,images_v2,690,535,train
+74,data/waldo_dataset/images/74.jpg,data/waldo_dataset/annotations/74.xml,"5G, Radar",1,1,195a0c52f2014e0ac87073d0fd86fad9,images,images,690,535,train
+740,data/waldo_dataset/images/740.jpg,data/waldo_dataset/annotations/740.xml,"DSSS, LTE, Radar",0,1,b44d8853b9a2549b47c0fe6cda1d4363,images_v2,images_v2,690,535,train
+741,data/waldo_dataset/images/741.jpg,data/waldo_dataset/annotations/741.xml,"DSSS, LTE, Radar",0,1,392e281db82451300604e6ec9327c8bc,images_v2,images_v2,690,535,train
+742,data/waldo_dataset/images/742.jpg,data/waldo_dataset/annotations/742.xml,"DSSS, LTE, Radar",0,1,fddf25dbaf04fbf6fab9ecace3959ee6,images_v2,images_v2,690,535,val
+743,data/waldo_dataset/images/743.jpg,data/waldo_dataset/annotations/743.xml,"DSSS, LTE, Radar",0,1,3385d0b2312b26a4316f67430de7a3c6,images_v2,images_v2,690,535,val
+744,data/waldo_dataset/images/744.jpg,data/waldo_dataset/annotations/744.xml,"DSSS, LTE, Radar",0,1,106ad3d1f49312a06387b3a9ff441ad3,images_v2,images_v2,690,535,train
+745,data/waldo_dataset/images/745.jpg,data/waldo_dataset/annotations/745.xml,"DSSS, LTE, Radar",0,1,109b43cda8e3a2c07934e874a31a6133,images_v2,images_v2,690,535,train
+746,data/waldo_dataset/images/746.jpg,data/waldo_dataset/annotations/746.xml,"DSSS, LTE, Radar",0,1,9a65d4445dd29e8c8fc3210182e676a1,images_v2,images_v2,690,535,train
+747,data/waldo_dataset/images/747.jpg,data/waldo_dataset/annotations/747.xml,"DSSS, LTE, Radar",0,1,8eacfe92855cfad3eb2e2f246cc888c4,images_v2,images_v2,690,535,train
+748,data/waldo_dataset/images/748.jpg,data/waldo_dataset/annotations/748.xml,"DSSS, LTE, Radar",0,1,1f22e05bbbaaf251cbe8b7c658f2f8d5,images_v2,images_v2,690,535,train
+749,data/waldo_dataset/images/749.jpg,data/waldo_dataset/annotations/749.xml,"DSSS, LTE, Radar",0,1,36d63f47ab6f215eee0e8b9e5a728b31,images_v2,images_v2,690,535,train
+75,data/waldo_dataset/images/75.jpg,data/waldo_dataset/annotations/75.xml,"5G, Radar",1,1,b1242b33469f54a0823a6e06e164c391,images,images,690,535,test
+750,data/waldo_dataset/images/750.jpg,data/waldo_dataset/annotations/750.xml,"DSSS, LTE, Radar",0,1,60e9e9165cea435addf8ae0847f8df18,images_v2,images_v2,690,535,train
+751,data/waldo_dataset/images/751.jpg,data/waldo_dataset/annotations/751.xml,"DSSS, LTE, Radar",0,1,07416a38cda4de0107232363ac01ce1a,images_v2,images_v2,690,535,train
+752,data/waldo_dataset/images/752.jpg,data/waldo_dataset/annotations/752.xml,"DSSS, LTE, Radar",0,1,36c5867986f268cd398941ad6801b9eb,images_v2,images_v2,690,535,train
+753,data/waldo_dataset/images/753.jpg,data/waldo_dataset/annotations/753.xml,"DSSS, LTE, Radar",0,1,fd518d0031572c2126b38d5c0d8da929,images_v2,images_v2,690,535,train
+754,data/waldo_dataset/images/754.jpg,data/waldo_dataset/annotations/754.xml,"DSSS, LTE, Radar",0,1,5fcf3e85f730f10e30885b1a648b423b,images_v2,images_v2,690,535,train
+755,data/waldo_dataset/images/755.jpg,data/waldo_dataset/annotations/755.xml,"DSSS, LTE, Radar",0,1,1bac8436210742566ffe918f13bb9686,images_v2,images_v2,690,535,train
+756,data/waldo_dataset/images/756.jpg,data/waldo_dataset/annotations/756.xml,"DSSS, LTE, Radar",0,1,a513d3a1b5c66adff2977296d7507df7,images_v2,images_v2,690,535,test
+757,data/waldo_dataset/images/757.jpg,data/waldo_dataset/annotations/757.xml,"DSSS, LTE, Radar",0,1,0b58a1348c126357cd5bcb787659041f,images_v2,images_v2,690,535,train
+758,data/waldo_dataset/images/758.jpg,data/waldo_dataset/annotations/758.xml,"DSSS, LTE, Radar",0,1,cf7dc50c061d459d3ffa427ab774d3d7,images_v2,images_v2,690,535,val
+759,data/waldo_dataset/images/759.jpg,data/waldo_dataset/annotations/759.xml,"DSSS, LTE, Radar",0,1,43e3a59a614a6037ade306c05a226f9a,images_v2,images_v2,690,535,train
+76,data/waldo_dataset/images/76.jpg,data/waldo_dataset/annotations/76.xml,"5G, Radar",1,1,258110eaf80d5e7dd4fe803594780cb5,images,images,690,535,train
+760,data/waldo_dataset/images/760.jpg,data/waldo_dataset/annotations/760.xml,"DSSS, LTE, Radar",0,1,39057927d5d2787189148642bb1cb495,images_v2,images_v2,690,535,train
+761,data/waldo_dataset/images/761.jpg,data/waldo_dataset/annotations/761.xml,"5G, DSSS, Radar",1,1,48c494371e3f9cc574ead5aea64e0712,images_v2,images_v2,690,535,train
+762,data/waldo_dataset/images/762.jpg,data/waldo_dataset/annotations/762.xml,"5G, DSSS, Radar",1,1,09c7d228534dd6b1a31f2aae141dc545,images_v2,images_v2,690,535,train
+763,data/waldo_dataset/images/763.jpg,data/waldo_dataset/annotations/763.xml,"5G, DSSS, Radar",1,1,0a2141ee3a80a2ce7e29a73b325c3b52,images_v2,images_v2,690,535,train
+764,data/waldo_dataset/images/764.jpg,data/waldo_dataset/annotations/764.xml,"5G, DSSS, Radar",1,1,ca5bca3076aa913e4c955a48a40be021,images_v2,images_v2,690,535,test
+765,data/waldo_dataset/images/765.jpg,data/waldo_dataset/annotations/765.xml,"5G, DSSS, Radar",1,1,dad2e6d5a7e809aa16667fd8c5b3b44e,images_v2,images_v2,690,535,train
+766,data/waldo_dataset/images/766.jpg,data/waldo_dataset/annotations/766.xml,"5G, DSSS, Radar",1,1,a3c9642fa78af2d46b0f4333b3fe6e86,images_v2,images_v2,690,535,train
+767,data/waldo_dataset/images/767.jpg,data/waldo_dataset/annotations/767.xml,"5G, DSSS, Radar",1,1,d356a01f7e1f76dc4d22cbeffca967fe,images_v2,images_v2,690,535,train
+768,data/waldo_dataset/images/768.jpg,data/waldo_dataset/annotations/768.xml,"5G, DSSS, Radar",1,1,658b728ff0bd511132960500559c6111,images_v2,images_v2,690,535,train
+769,data/waldo_dataset/images/769.jpg,data/waldo_dataset/annotations/769.xml,"5G, DSSS, Radar",1,1,0795259e7e18e1eb8593d160c15b01e6,images_v2,images_v2,690,535,train
+77,data/waldo_dataset/images/77.jpg,data/waldo_dataset/annotations/77.xml,"5G, Radar",1,1,a19b8d53028d981e477e5d8a46f9463b,images,images,690,535,train
+770,data/waldo_dataset/images/770.jpg,data/waldo_dataset/annotations/770.xml,"5G, DSSS, Radar",1,1,8edb868bb64be56a1081a25e4df4e524,images_v2,images_v2,690,535,train
+771,data/waldo_dataset/images/771.jpg,data/waldo_dataset/annotations/771.xml,"5G, DSSS, Radar",1,1,0a1d106c32d3382812f3d00a114a3dea,images_v2,images_v2,690,535,train
+772,data/waldo_dataset/images/772.jpg,data/waldo_dataset/annotations/772.xml,"5G, DSSS, Radar",1,1,d037c6b6c41c9e01fe48a7cb404f0676,images_v2,images_v2,690,535,train
+773,data/waldo_dataset/images/773.jpg,data/waldo_dataset/annotations/773.xml,"5G, DSSS, Radar",1,1,beb6ce53fd7cbce68e74240e6e47a423,images_v2,images_v2,690,535,train
+774,data/waldo_dataset/images/774.jpg,data/waldo_dataset/annotations/774.xml,"5G, DSSS, Radar",1,1,6c536ba9bbf83657359bd02932ae22d7,images_v2,images_v2,690,535,val
+775,data/waldo_dataset/images/775.jpg,data/waldo_dataset/annotations/775.xml,"5G, DSSS, Radar",1,1,be5e19fc72d8da35af809011bf7dad74,images_v2,images_v2,690,535,val
+776,data/waldo_dataset/images/776.jpg,data/waldo_dataset/annotations/776.xml,"5G, DSSS, Radar",1,1,cdd46d9ef977a8b5a00252175ee6e38a,images_v2,images_v2,690,535,train
+777,data/waldo_dataset/images/777.jpg,data/waldo_dataset/annotations/777.xml,"5G, DSSS, Radar",1,1,d1c3f79da0474eeb6e7951d2276d9777,images_v2,images_v2,690,535,train
+778,data/waldo_dataset/images/778.jpg,data/waldo_dataset/annotations/778.xml,"5G, DSSS, Radar",1,1,3a10958e1f1974d24971bcc5e53a2041,images_v2,images_v2,690,535,val
+779,data/waldo_dataset/images/779.jpg,data/waldo_dataset/annotations/779.xml,"5G, DSSS, Radar",1,1,add34e5d277abe7024ab542c12a11891,images_v2,images_v2,690,535,val
+78,data/waldo_dataset/images/78.jpg,data/waldo_dataset/annotations/78.xml,"5G, Radar",1,1,aff5d8451bccab2a2357ea2543394381,images,images,690,535,train
+780,data/waldo_dataset/images/780.jpg,data/waldo_dataset/annotations/780.xml,"5G, DSSS, Radar",1,1,deb3295c4626c9b027118e4304ce4f81,images_v2,images_v2,690,535,val
+781,data/waldo_dataset/images/781.jpg,data/waldo_dataset/annotations/781.xml,"5G, DSSS, Radar",1,1,4c3d758244418f9a35c7856d1f902a15,images_v2,images_v2,690,535,train
+782,data/waldo_dataset/images/782.jpg,data/waldo_dataset/annotations/782.xml,"5G, DSSS, Radar",1,1,7b8a9e9edfa4d413cf878f157107439c,images_v2,images_v2,690,535,train
+783,data/waldo_dataset/images/783.jpg,data/waldo_dataset/annotations/783.xml,"5G, DSSS, Radar",1,1,8e85a1ec0032329e41decc30fb5ae816,images_v2,images_v2,690,535,train
+784,data/waldo_dataset/images/784.jpg,data/waldo_dataset/annotations/784.xml,"5G, DSSS, Radar",1,1,d719f0901aae02d5b8727a14e794287b,images_v2,images_v2,690,535,test
+785,data/waldo_dataset/images/785.jpg,data/waldo_dataset/annotations/785.xml,"5G, DSSS, Radar",1,1,f086e0f197f8def3fb364233a04064d8,images_v2,images_v2,690,535,train
+786,data/waldo_dataset/images/786.jpg,data/waldo_dataset/annotations/786.xml,"5G, DSSS, Radar",1,1,ea9707aa659f0ce984c7ffec2e7e425f,images_v2,images_v2,690,535,train
+787,data/waldo_dataset/images/787.jpg,data/waldo_dataset/annotations/787.xml,"5G, DSSS, Radar",1,1,84c6b6a1fd639ee18e073a5cb3252afc,images_v2,images_v2,690,535,test
+788,data/waldo_dataset/images/788.jpg,data/waldo_dataset/annotations/788.xml,"5G, DSSS, Radar",1,1,7ff44e6775964e40673b43bf05222a38,images_v2,images_v2,690,535,train
+789,data/waldo_dataset/images/789.jpg,data/waldo_dataset/annotations/789.xml,"5G, DSSS, Radar",1,1,a3dea019baf2d9c0209c9306fad1795f,images_v2,images_v2,690,535,train
+79,data/waldo_dataset/images/79.jpg,data/waldo_dataset/annotations/79.xml,"5G, Radar",1,1,a4450b9765a662c19a7d7af4117481ef,images,images,690,535,test
+790,data/waldo_dataset/images/790.jpg,data/waldo_dataset/annotations/790.xml,"5G, DSSS, Radar",1,1,8a352647ea4ed6e70c844dd786669390,images_v2,images_v2,690,535,train
+791,data/waldo_dataset/images/791.jpg,data/waldo_dataset/annotations/791.xml,"5G, DSSS, Radar",1,1,1ef02ca8cfd2b725fc1769148f136fa2,images_v2,images_v2,690,535,test
+792,data/waldo_dataset/images/792.jpg,data/waldo_dataset/annotations/792.xml,"5G, DSSS, Radar",1,1,50275104671a937c87324bbcc0a2ed2c,images_v2,images_v2,690,535,train
+793,data/waldo_dataset/images/793.jpg,data/waldo_dataset/annotations/793.xml,"5G, DSSS, Radar",1,1,00b103545850912b94d63a6ea797e51f,images_v2,images_v2,690,535,train
+794,data/waldo_dataset/images/794.jpg,data/waldo_dataset/annotations/794.xml,"5G, DSSS, Radar",1,1,f56c615d2c93a7fe4692f42038aa47e7,images_v2,images_v2,690,535,train
+795,data/waldo_dataset/images/795.jpg,data/waldo_dataset/annotations/795.xml,"5G, DSSS, Radar",1,1,83500b6af4ff7fc67ed4e4d8d51ab279,images_v2,images_v2,690,535,train
+796,data/waldo_dataset/images/796.jpg,data/waldo_dataset/annotations/796.xml,"5G, DSSS, Radar",1,1,5958cf67f15a767adb4ce0cdc4bce234,images_v2,images_v2,690,535,train
+797,data/waldo_dataset/images/797.jpg,data/waldo_dataset/annotations/797.xml,"5G, DSSS, Radar",1,1,f16edb7b2d7a8445d57bdc7e38de9a7b,images_v2,images_v2,690,535,val
+798,data/waldo_dataset/images/798.jpg,data/waldo_dataset/annotations/798.xml,"5G, DSSS, Radar",1,1,b8ba28249d3e59b6f96091c4b255e67c,images_v2,images_v2,690,535,train
+799,data/waldo_dataset/images/799.jpg,data/waldo_dataset/annotations/799.xml,"5G, DSSS, Radar",1,1,1bdc0a474fc16b4d474195a89c2fac04,images_v2,images_v2,690,535,train
+8,data/waldo_dataset/images/8.jpg,data/waldo_dataset/annotations/8.xml,"LTE, Radar",0,1,45f46b979bd6d23cb5d353329764c50a,images,images,690,535,train
+80,data/waldo_dataset/images/80.jpg,data/waldo_dataset/annotations/80.xml,"5G, Radar",1,1,18ea69e5df459c22b26c3f7235d07f9b,images,images,690,535,train
+800,data/waldo_dataset/images/800.jpg,data/waldo_dataset/annotations/800.xml,"5G, DSSS, Radar",1,1,caf873b5c860f3e783747018b1994d3c,images_v2,images_v2,690,535,train
+801,data/waldo_dataset/images/801.jpg,data/waldo_dataset/annotations/801.xml,"5G, LTE, Radar",1,1,6ad16d39bb28bcce676ce854751ca8c7,images_v2,images_v2,690,535,train
+802,data/waldo_dataset/images/802.jpg,data/waldo_dataset/annotations/802.xml,"5G, LTE, Radar",1,1,a88b79fecfe8cf6708a93b1d2d20d886,images_v2,images_v2,690,535,test
+803,data/waldo_dataset/images/803.jpg,data/waldo_dataset/annotations/803.xml,"5G, LTE, Radar",1,1,b3d1c65aa68fce0ab8ab12b0f1259eaf,images_v2,images_v2,690,535,train
+804,data/waldo_dataset/images/804.jpg,data/waldo_dataset/annotations/804.xml,"5G, LTE, Radar",1,1,80ed0dd2ad2337221a32fc3e63169cbe,images_v2,images_v2,690,535,train
+805,data/waldo_dataset/images/805.jpg,data/waldo_dataset/annotations/805.xml,"5G, LTE, Radar",1,1,86936e4670746c1f7193be3944e89749,images_v2,images_v2,690,535,train
+806,data/waldo_dataset/images/806.jpg,data/waldo_dataset/annotations/806.xml,"5G, LTE, Radar",1,1,cc581c0686a4ce491776029ce87b8a2d,images_v2,images_v2,690,535,train
+807,data/waldo_dataset/images/807.jpg,data/waldo_dataset/annotations/807.xml,"5G, LTE, Radar",1,1,501823ff900dca85cf3d6a40d4deec0f,images_v2,images_v2,690,535,train
+808,data/waldo_dataset/images/808.jpg,data/waldo_dataset/annotations/808.xml,"5G, LTE, Radar",1,1,d19f44cf2955e688ddf4bbc7c8478691,images_v2,images_v2,690,535,train
+809,data/waldo_dataset/images/809.jpg,data/waldo_dataset/annotations/809.xml,"5G, LTE, Radar",1,1,143ddb35e743c37e398584dd2d28fddc,images_v2,images_v2,690,535,train
+81,data/waldo_dataset/images/81.jpg,data/waldo_dataset/annotations/81.xml,"DSSS, LTE, Radar",0,1,a9ecb65ae6a8824e9d1ab002a144d7b2,images,images,690,535,train
+810,data/waldo_dataset/images/810.jpg,data/waldo_dataset/annotations/810.xml,"5G, LTE, Radar",1,1,af8bd3008085ce8e554bcbe001d0f211,images_v2,images_v2,690,535,val
+811,data/waldo_dataset/images/811.jpg,data/waldo_dataset/annotations/811.xml,"5G, LTE, Radar",1,1,d526dee09e17dd6179d049bdb2ea7b5a,images_v2,images_v2,690,535,train
+812,data/waldo_dataset/images/812.jpg,data/waldo_dataset/annotations/812.xml,"5G, LTE, Radar",1,1,19848fd5031c3c3d661e27ae89f7123e,images_v2,images_v2,690,535,val
+813,data/waldo_dataset/images/813.jpg,data/waldo_dataset/annotations/813.xml,"5G, LTE, Radar",1,1,2c674df8328b1e7de4fd68e9e746c1ce,images_v2,images_v2,690,535,train
+814,data/waldo_dataset/images/814.jpg,data/waldo_dataset/annotations/814.xml,"5G, LTE, Radar",1,1,e114217a20a6906a5a91ebbc5be8c060,images_v2,images_v2,690,535,train
+815,data/waldo_dataset/images/815.jpg,data/waldo_dataset/annotations/815.xml,"5G, LTE, Radar",1,1,77c339254c706293144b919045454807,images_v2,images_v2,690,535,train
+816,data/waldo_dataset/images/816.jpg,data/waldo_dataset/annotations/816.xml,"5G, LTE, Radar",1,1,a23a87454fc19fff5738e8c28986ecde,images_v2,images_v2,690,535,val
+817,data/waldo_dataset/images/817.jpg,data/waldo_dataset/annotations/817.xml,"5G, LTE, Radar",1,1,57ad392e25d22ac4a7910898d20d2b08,images_v2,images_v2,690,535,val
+818,data/waldo_dataset/images/818.jpg,data/waldo_dataset/annotations/818.xml,"5G, LTE, Radar",1,1,a28361425b7dd4f3f19b344ce08555bf,images_v2,images_v2,690,535,train
+819,data/waldo_dataset/images/819.jpg,data/waldo_dataset/annotations/819.xml,"5G, LTE, Radar",1,1,ba4fdc100d2e0f1455292dc363427ea3,images_v2,images_v2,690,535,train
+82,data/waldo_dataset/images/82.jpg,data/waldo_dataset/annotations/82.xml,"DSSS, LTE, Radar",0,1,d1f4a642e9239f12a48684359c172f27,images,images,690,535,val
+820,data/waldo_dataset/images/820.jpg,data/waldo_dataset/annotations/820.xml,"5G, LTE, Radar",1,1,a8c643a34622eb2b168a01afaf80bf6b,images_v2,images_v2,690,535,train
+821,data/waldo_dataset/images/821.jpg,data/waldo_dataset/annotations/821.xml,"5G, LTE, Radar",1,1,3424e8b54ab4f60f95754d734f23539f,images_v2,images_v2,690,535,train
+822,data/waldo_dataset/images/822.jpg,data/waldo_dataset/annotations/822.xml,"5G, LTE, Radar",1,1,032b16dddb65f813bdb7ede66d2975a9,images_v2,images_v2,690,535,test
+823,data/waldo_dataset/images/823.jpg,data/waldo_dataset/annotations/823.xml,"5G, LTE, Radar",1,1,d6cff4293334ad128baaf8f09cbb1b2a,images_v2,images_v2,690,535,val
+824,data/waldo_dataset/images/824.jpg,data/waldo_dataset/annotations/824.xml,"5G, LTE, Radar",1,1,b324b0089111102ba43da3c2db11df23,images_v2,images_v2,690,535,train
+825,data/waldo_dataset/images/825.jpg,data/waldo_dataset/annotations/825.xml,"5G, LTE, Radar",1,1,a3b172f35ccea87a434da5e1dbb070d3,images_v2,images_v2,690,535,test
+826,data/waldo_dataset/images/826.jpg,data/waldo_dataset/annotations/826.xml,"5G, LTE, Radar",1,1,3f4b421c7ae32fe979ac7ceb438fd637,images_v2,images_v2,690,535,train
+827,data/waldo_dataset/images/827.jpg,data/waldo_dataset/annotations/827.xml,"5G, LTE, Radar",1,1,b30c67c839495a9e1aa327f57a682a52,images_v2,images_v2,690,535,train
+828,data/waldo_dataset/images/828.jpg,data/waldo_dataset/annotations/828.xml,"5G, LTE, Radar",1,1,9e7b53c20291cff862fe37d9bb3b330b,images_v2,images_v2,690,535,train
+829,data/waldo_dataset/images/829.jpg,data/waldo_dataset/annotations/829.xml,"5G, LTE, Radar",1,1,e9c7020c871688b2c3c9331f5147dcde,images_v2,images_v2,690,535,train
+830,data/waldo_dataset/images/830.jpg,data/waldo_dataset/annotations/830.xml,"5G, LTE, Radar",1,1,85be0ce8331b52abcd7a4be562579677,images_v2,images_v2,690,535,train
+831,data/waldo_dataset/images/831.jpg,data/waldo_dataset/annotations/831.xml,"5G, DSSS, LTE, Radar",1,1,3631e0357391e5128c158267832fdc4b,images_v2,images_v2,690,535,train
+832,data/waldo_dataset/images/832.jpg,data/waldo_dataset/annotations/832.xml,"5G, DSSS, LTE, Radar",1,1,5eec9970648b3e936d024484b8ccb763,images_v2,images_v2,690,535,test
+833,data/waldo_dataset/images/833.jpg,data/waldo_dataset/annotations/833.xml,"5G, DSSS, LTE, Radar",1,1,ba03b2bf7e618e23869396436f79b13f,images_v2,images_v2,690,535,train
+834,data/waldo_dataset/images/834.jpg,data/waldo_dataset/annotations/834.xml,"5G, DSSS, LTE, Radar",1,1,d181db91fd451415009f10a20d9a92cb,images_v2,images_v2,690,535,train
+835,data/waldo_dataset/images/835.jpg,data/waldo_dataset/annotations/835.xml,"5G, DSSS, LTE, Radar",1,1,9b758a8e3cf4285c217a3c7bf97b807c,images_v2,images_v2,690,535,test
+836,data/waldo_dataset/images/836.jpg,data/waldo_dataset/annotations/836.xml,"5G, DSSS, LTE, Radar",1,1,39c6d9bacbdb49959324349acf313908,images_v2,images_v2,690,535,train
+837,data/waldo_dataset/images/837.jpg,data/waldo_dataset/annotations/837.xml,"5G, DSSS, LTE, Radar",1,1,8ac63ca1dfbcba82e8d2c7e3d8ba7cf8,images_v2,images_v2,690,535,train
+838,data/waldo_dataset/images/838.jpg,data/waldo_dataset/annotations/838.xml,"5G, DSSS, LTE, Radar",1,1,2eb5a007b6a36b44976cc96e60329826,images_v2,images_v2,690,535,val
+839,data/waldo_dataset/images/839.jpg,data/waldo_dataset/annotations/839.xml,"5G, DSSS, LTE, Radar",1,1,02efa224ee57ba020774eae1b20e8131,images_v2,images_v2,690,535,train
+840,data/waldo_dataset/images/840.jpg,data/waldo_dataset/annotations/840.xml,"5G, DSSS, LTE, Radar",1,1,08d0e675aa9f807f63bcab1ce72bbf9c,images_v2,images_v2,690,535,val
+841,data/waldo_dataset/images/841.jpg,data/waldo_dataset/annotations/841.xml,"5G, DSSS, LTE, Radar",1,1,6b87408a2151136139665cd8710193cc,images_v2,images_v2,690,535,train
+842,data/waldo_dataset/images/842.jpg,data/waldo_dataset/annotations/842.xml,"5G, DSSS, LTE, Radar",1,1,d529d3999c748a5dad80b4d09b9af552,images_v2,images_v2,690,535,train
+843,data/waldo_dataset/images/843.jpg,data/waldo_dataset/annotations/843.xml,"5G, DSSS, LTE, Radar",1,1,72e7c5c88a03666e52a1f754edecf1c0,images_v2,images_v2,690,535,test
+844,data/waldo_dataset/images/844.jpg,data/waldo_dataset/annotations/844.xml,"5G, DSSS, LTE, Radar",1,1,640c8bb83d004aa91ebd986473206355,images_v2,images_v2,690,535,train
+845,data/waldo_dataset/images/845.jpg,data/waldo_dataset/annotations/845.xml,"5G, DSSS, LTE, Radar",1,1,1cf356d26fe164670ac50f90aa9fa80a,images_v2,images_v2,690,535,train
+846,data/waldo_dataset/images/846.jpg,data/waldo_dataset/annotations/846.xml,"5G, DSSS, LTE, Radar",1,1,f5c30996ddebfefbcefe3da320d9109e,images_v2,images_v2,690,535,train
+847,data/waldo_dataset/images/847.jpg,data/waldo_dataset/annotations/847.xml,"5G, DSSS, LTE, Radar",1,1,f6d88bb8513c5c1aabd8e84b893e83a6,images_v2,images_v2,690,535,train
+848,data/waldo_dataset/images/848.jpg,data/waldo_dataset/annotations/848.xml,"5G, DSSS, LTE, Radar",1,1,4f52e77a7a1122c7b84232cc9d532976,images_v2,images_v2,690,535,train
+849,data/waldo_dataset/images/849.jpg,data/waldo_dataset/annotations/849.xml,"5G, DSSS, LTE, Radar",1,1,e10995913743eea118dd13e88dc1c330,images_v2,images_v2,690,535,test
+85,data/waldo_dataset/images/85.jpg,data/waldo_dataset/annotations/85.xml,"DSSS, LTE, Radar",0,1,497678940f60a81c67ad307cb64efa16,images,images,690,535,train
+850,data/waldo_dataset/images/850.jpg,data/waldo_dataset/annotations/850.xml,"5G, DSSS, LTE, Radar",1,1,eda97c34a3f4a1b7fed6165a1000fb55,images_v2,images_v2,690,535,train
+851,data/waldo_dataset/images/851.jpg,data/waldo_dataset/annotations/851.xml,"5G, DSSS, LTE, Radar",1,1,67bd364609204003115e86b28a0174af,images_v2,images_v2,690,535,train
+852,data/waldo_dataset/images/852.jpg,data/waldo_dataset/annotations/852.xml,"5G, DSSS, LTE, Radar",1,1,9bdbf2f77284abda7419d3c4f10eda5a,images_v2,images_v2,690,535,train
+853,data/waldo_dataset/images/853.jpg,data/waldo_dataset/annotations/853.xml,"5G, DSSS, LTE, Radar",1,1,d865695dc541f12c0d087b0b51f32e02,images_v2,images_v2,690,535,train
+854,data/waldo_dataset/images/854.jpg,data/waldo_dataset/annotations/854.xml,"5G, DSSS, LTE, Radar",1,1,eb80e70933b87fa3b0d9732f5a2381aa,images_v2,images_v2,690,535,train
+855,data/waldo_dataset/images/855.jpg,data/waldo_dataset/annotations/855.xml,"5G, DSSS, LTE, Radar",1,1,76147548ff854f4595714ebd35ab51ca,images_v2,images_v2,690,535,train
+856,data/waldo_dataset/images/856.jpg,data/waldo_dataset/annotations/856.xml,"5G, DSSS, LTE, Radar",1,1,dedd0d9f4a4183240dc4127260e4dfd3,images_v2,images_v2,690,535,train
+857,data/waldo_dataset/images/857.jpg,data/waldo_dataset/annotations/857.xml,"5G, DSSS, LTE, Radar",1,1,e61c613e5aa1d5905588ea1a7df724ff,images_v2,images_v2,690,535,train
+858,data/waldo_dataset/images/858.jpg,data/waldo_dataset/annotations/858.xml,"5G, DSSS, LTE, Radar",1,1,6897e87f1a02560cf63271032137f820,images_v2,images_v2,690,535,train
+859,data/waldo_dataset/images/859.jpg,data/waldo_dataset/annotations/859.xml,"5G, DSSS, LTE, Radar",1,1,7ea21eae3475c48d59094bc102c15b48,images_v2,images_v2,690,535,train
+860,data/waldo_dataset/images/860.jpg,data/waldo_dataset/annotations/860.xml,"5G, DSSS, LTE, Radar",1,1,5fa4697f7d5560f3570a0dcbee529959,images_v2,images_v2,690,535,train
+861,data/waldo_dataset/images/861.jpg,data/waldo_dataset/annotations/861.xml,"5G, DSSS, LTE, Radar",1,1,9a1f4ead862031252bec675a26b10ee5,images_v2,images_v2,690,535,test
+862,data/waldo_dataset/images/862.jpg,data/waldo_dataset/annotations/862.xml,"5G, DSSS, LTE, Radar",1,1,94e0a1d8ac0af644f37f2e4578516ba8,images_v2,images_v2,690,535,train
+863,data/waldo_dataset/images/863.jpg,data/waldo_dataset/annotations/863.xml,"5G, DSSS, LTE, Radar",1,1,d97d7429a70dac16bc134cb4464bf421,images_v2,images_v2,690,535,train
+864,data/waldo_dataset/images/864.jpg,data/waldo_dataset/annotations/864.xml,"5G, DSSS, LTE, Radar",1,1,848ac427b5960b1b47223a70c61ed8d6,images_v2,images_v2,690,535,train
+865,data/waldo_dataset/images/865.jpg,data/waldo_dataset/annotations/865.xml,"5G, DSSS, LTE, Radar",1,1,b55e5bc2266584be10fdd72811d4edf4,images_v2,images_v2,690,535,test
+866,data/waldo_dataset/images/866.jpg,data/waldo_dataset/annotations/866.xml,"5G, DSSS, LTE, Radar",1,1,c30824ffb435076c764073f9f9a3ddca,images_v2,images_v2,690,535,test
+867,data/waldo_dataset/images/867.jpg,data/waldo_dataset/annotations/867.xml,"5G, DSSS, LTE, Radar",1,1,e38b1786830eb816015557ba8dd2b552,images_v2,images_v2,690,535,train
+868,data/waldo_dataset/images/868.jpg,data/waldo_dataset/annotations/868.xml,"5G, DSSS, LTE, Radar",1,1,0430865427281319352b7e90934bf794,images_v2,images_v2,690,535,train
+869,data/waldo_dataset/images/869.jpg,data/waldo_dataset/annotations/869.xml,"5G, DSSS, LTE, Radar",1,1,cb2d4f2092396f331c4e7296e2b60954,images_v2,images_v2,690,535,train
+870,data/waldo_dataset/images/870.jpg,data/waldo_dataset/annotations/870.xml,"5G, DSSS, LTE, Radar",1,1,bcc8780e3b15ec14a8534096a7eb7d96,images_v2,images_v2,690,535,test
+871,data/waldo_dataset/images/871.jpg,data/waldo_dataset/annotations/871.xml,"5G, DSSS, LTE, Radar",1,1,9378c77599c456bf4db25c33d88247a6,images_v2,images_v2,690,535,train
+872,data/waldo_dataset/images/872.jpg,data/waldo_dataset/annotations/872.xml,"5G, DSSS, LTE, Radar",1,1,eed8e4a35f948d204ba03038d8e75b8b,images_v2,images_v2,690,535,train
+873,data/waldo_dataset/images/873.jpg,data/waldo_dataset/annotations/873.xml,"5G, DSSS, LTE, Radar",1,1,879fa7eb495f9717de72692cda3274c4,images_v2,images_v2,690,535,train
+874,data/waldo_dataset/images/874.jpg,data/waldo_dataset/annotations/874.xml,"5G, DSSS, LTE, Radar",1,1,8e08cc8239c88c562b37938a2948b4ce,images_v2,images_v2,690,535,train
+875,data/waldo_dataset/images/875.jpg,data/waldo_dataset/annotations/875.xml,"5G, DSSS, LTE, Radar",1,1,267a2c3317fec87f9ce524837024973e,images_v2,images_v2,690,535,train
+876,data/waldo_dataset/images/876.jpg,data/waldo_dataset/annotations/876.xml,"5G, DSSS, LTE, Radar",1,1,071ecaf6d6ca362e2fd2206f6aab522d,images_v2,images_v2,690,535,train
+877,data/waldo_dataset/images/877.jpg,data/waldo_dataset/annotations/877.xml,"5G, DSSS, LTE, Radar",1,1,6a87476ff9bb566ac83ee8f48b1ce6e2,images_v2,images_v2,690,535,train
+878,data/waldo_dataset/images/878.jpg,data/waldo_dataset/annotations/878.xml,"5G, DSSS, LTE, Radar",1,1,ce7c99b22e06a26a79cb7460b2eca93e,images_v2,images_v2,690,535,val
+879,data/waldo_dataset/images/879.jpg,data/waldo_dataset/annotations/879.xml,"5G, DSSS, LTE, Radar",1,1,38763d78a5ce69b253871c8b0a02a190,images_v2,images_v2,690,535,train
+880,data/waldo_dataset/images/880.jpg,data/waldo_dataset/annotations/880.xml,"5G, DSSS, LTE, Radar",1,1,209c06a55041eb14677400a449584f80,images_v2,images_v2,690,535,train
+881,data/waldo_dataset/images/881.jpg,data/waldo_dataset/annotations/881.xml,"5G, DSSS, LTE, Radar",1,1,97792aff76c3f68d917933f8ee72d730,images_v2,images_v2,690,535,val
+882,data/waldo_dataset/images/882.jpg,data/waldo_dataset/annotations/882.xml,"5G, DSSS, LTE, Radar",1,1,3fbef87117936c5ace59424d43447685,images_v2,images_v2,690,535,train
+883,data/waldo_dataset/images/883.jpg,data/waldo_dataset/annotations/883.xml,"5G, DSSS, LTE, Radar",1,1,c996d0ae53c96a26943bebceb623d1c8,images_v2,images_v2,690,535,val
+884,data/waldo_dataset/images/884.jpg,data/waldo_dataset/annotations/884.xml,"5G, DSSS, LTE, Radar",1,1,3d787186d37bdc4709d929b66d3a53df,images_v2,images_v2,690,535,val
+885,data/waldo_dataset/images/885.jpg,data/waldo_dataset/annotations/885.xml,"5G, DSSS, LTE, Radar",1,1,dff90ca45df0252ac257e6976ebd3023,images_v2,images_v2,690,535,train
+886,data/waldo_dataset/images/886.jpg,data/waldo_dataset/annotations/886.xml,"5G, DSSS, LTE, Radar",1,1,588ccbdaa9a6f835c950bb69f5f583f8,images_v2,images_v2,690,535,train
+887,data/waldo_dataset/images/887.jpg,data/waldo_dataset/annotations/887.xml,"5G, DSSS, LTE, Radar",1,1,8b23208d5d01abd894e2ba2365822efe,images_v2,images_v2,690,535,val
+888,data/waldo_dataset/images/888.jpg,data/waldo_dataset/annotations/888.xml,"5G, DSSS, LTE, Radar",1,1,5539110d05c8b06de1fc94f885c7c09c,images_v2,images_v2,690,535,test
+889,data/waldo_dataset/images/889.jpg,data/waldo_dataset/annotations/889.xml,"5G, DSSS, LTE, Radar",1,1,77f5e7969529e7c60a88c469e498bbdc,images_v2,images_v2,690,535,train
+890,data/waldo_dataset/images/890.jpg,data/waldo_dataset/annotations/890.xml,"5G, DSSS, LTE, Radar",1,1,942124edee8259e6b080e107cac403e8,images_v2,images_v2,690,535,val
+891,data/waldo_dataset/images/891.jpg,data/waldo_dataset/annotations/891.xml,"5G, DSSS, LTE, Radar",1,1,088dbbcad30abe89dfbc2258745004f4,images_v2,images_v2,690,535,val
+892,data/waldo_dataset/images/892.jpg,data/waldo_dataset/annotations/892.xml,"5G, DSSS, LTE, Radar",1,1,5a8d1bdd5cfe9afff6f988bff4ec6954,images_v2,images_v2,690,535,train
+893,data/waldo_dataset/images/893.jpg,data/waldo_dataset/annotations/893.xml,"5G, DSSS, LTE, Radar",1,1,2f030ca06400f2f8d26f851bafa1c866,images_v2,images_v2,690,535,train
+894,data/waldo_dataset/images/894.jpg,data/waldo_dataset/annotations/894.xml,"5G, DSSS, LTE, Radar",1,1,0892277771976b48326c6ae521ab8deb,images_v2,images_v2,690,535,val
+895,data/waldo_dataset/images/895.jpg,data/waldo_dataset/annotations/895.xml,"5G, DSSS, LTE, Radar",1,1,d50eb430328b941a1b8934116391bba0,images_v2,images_v2,690,535,val
+896,data/waldo_dataset/images/896.jpg,data/waldo_dataset/annotations/896.xml,"5G, DSSS, LTE, Radar",1,1,a30037f658871dc43b12aa85887aaa14,images_v2,images_v2,690,535,train
+897,data/waldo_dataset/images/897.jpg,data/waldo_dataset/annotations/897.xml,"5G, DSSS, LTE, Radar",1,1,6a7d2e260dd4679a176b71334cb68c05,images_v2,images_v2,690,535,val
+898,data/waldo_dataset/images/898.jpg,data/waldo_dataset/annotations/898.xml,"5G, DSSS, LTE, Radar",1,1,fce636a21f55d1a00f6e906de16c45ca,images_v2,images_v2,690,535,val
+899,data/waldo_dataset/images/899.jpg,data/waldo_dataset/annotations/899.xml,"5G, DSSS, LTE, Radar",1,1,f2262d126d9cabd819a5115350d73480,images_v2,images_v2,690,535,train
+9,data/waldo_dataset/images/9.jpg,data/waldo_dataset/annotations/9.xml,"LTE, Radar",0,1,a2c89dad8c93ccf4e0fc1800382c850a,images,images,690,535,test
+90,data/waldo_dataset/images/90.jpg,data/waldo_dataset/annotations/90.xml,"DSSS, LTE, Radar",0,1,0cd893e6d81c737d26942fa92dc80a45,images,images,690,535,train
+900,data/waldo_dataset/images/900.jpg,data/waldo_dataset/annotations/900.xml,"5G, DSSS, LTE, Radar",1,1,7966ce05ad2b007e5fa9bc4244450d41,images_v2,images_v2,690,535,train
+901,data/waldo_dataset/images/901.jpg,data/waldo_dataset/annotations/901.xml,"5G, DSSS, LTE, Radar",1,1,aad416e631215ee0e4f24d377168f962,images_v2,images_v2,690,535,val
+902,data/waldo_dataset/images/902.jpg,data/waldo_dataset/annotations/902.xml,"5G, DSSS, LTE, Radar",1,1,65096d21991d2472a72f1c77e6122776,images_v2,images_v2,690,535,train
+903,data/waldo_dataset/images/903.jpg,data/waldo_dataset/annotations/903.xml,"5G, DSSS, LTE, Radar",1,1,d5de7bcde6ad0d61d763180a7532b7b1,images_v2,images_v2,690,535,test
+904,data/waldo_dataset/images/904.jpg,data/waldo_dataset/annotations/904.xml,"5G, DSSS, LTE, Radar",1,1,92d45652022176242c926da19b5caaaf,images_v2,images_v2,690,535,train
+905,data/waldo_dataset/images/905.jpg,data/waldo_dataset/annotations/905.xml,"5G, DSSS, LTE, Radar",1,1,8b3f3f90d168416c05e3d84939a05f3e,images_v2,images_v2,690,535,train
+906,data/waldo_dataset/images/906.jpg,data/waldo_dataset/annotations/906.xml,"5G, DSSS, LTE, Radar",1,1,4d4edfe5089a1799141bf5bf2c37eeff,images_v2,images_v2,690,535,val
+907,data/waldo_dataset/images/907.jpg,data/waldo_dataset/annotations/907.xml,"5G, DSSS, LTE, Radar",1,1,e09d482cebdbb2684ffc03abcc893cea,images_v2,images_v2,690,535,val
+908,data/waldo_dataset/images/908.jpg,data/waldo_dataset/annotations/908.xml,"5G, DSSS, LTE, Radar",1,1,145f2f58ee0291ba42564cd7d660434c,images_v2,images_v2,690,535,train
+909,data/waldo_dataset/images/909.jpg,data/waldo_dataset/annotations/909.xml,"5G, DSSS, LTE, Radar",1,1,97751b88eaeae62f3b82739b4b593dca,images_v2,images_v2,690,535,val
+91,data/waldo_dataset/images/91.jpg,data/waldo_dataset/annotations/91.xml,"DSSS, LTE, Radar",0,1,e1da15b753c8074d78b25ca4dd042f45,images,images,690,535,train
+910,data/waldo_dataset/images/910.jpg,data/waldo_dataset/annotations/910.xml,"5G, DSSS, LTE, Radar",1,1,f8138b6be8545ed4af45cf1eeb2a76f3,images_v2,images_v2,690,535,train
+911,data/waldo_dataset/images/911.jpg,data/waldo_dataset/annotations/911.xml,"5G, DSSS, LTE, Radar",1,1,e6bc90789ceff27f0faf55133bdf611e,images_v2,images_v2,690,535,train
+912,data/waldo_dataset/images/912.jpg,data/waldo_dataset/annotations/912.xml,"5G, DSSS, LTE, Radar",1,1,7b995c8ff19e03a090289d64e927ef9b,images_v2,images_v2,690,535,val
+913,data/waldo_dataset/images/913.jpg,data/waldo_dataset/annotations/913.xml,"5G, DSSS, LTE, Radar",1,1,5f4ccb5de6c796dc7ff35d2dea2e382b,images_v2,images_v2,690,535,train
+914,data/waldo_dataset/images/914.jpg,data/waldo_dataset/annotations/914.xml,"5G, DSSS, LTE, Radar",1,1,5d794564d0f72fddd02c51de1409fb9e,images_v2,images_v2,690,535,val
+915,data/waldo_dataset/images/915.jpg,data/waldo_dataset/annotations/915.xml,"5G, DSSS, LTE, Radar",1,1,c91d3d60c9af63565997431e3bc73150,images_v2,images_v2,690,535,train
+916,data/waldo_dataset/images/916.jpg,data/waldo_dataset/annotations/916.xml,"5G, DSSS, LTE, Radar",1,1,95e367c941b05290570f1bf52dede939,images_v2,images_v2,690,535,val
+917,data/waldo_dataset/images/917.jpg,data/waldo_dataset/annotations/917.xml,"5G, DSSS, LTE, Radar",1,1,c656f5d80783749293d050fe700d2833,images_v2,images_v2,690,535,val
+918,data/waldo_dataset/images/918.jpg,data/waldo_dataset/annotations/918.xml,"5G, DSSS, LTE, Radar",1,1,8c871ef86e7e6d04c380331ffb87bffc,images_v2,images_v2,690,535,train
+919,data/waldo_dataset/images/919.jpg,data/waldo_dataset/annotations/919.xml,"5G, DSSS, LTE, Radar",1,1,79fa5c452e258caec420327657f608b8,images_v2,images_v2,690,535,test
+92,data/waldo_dataset/images/92.jpg,data/waldo_dataset/annotations/92.xml,"DSSS, LTE, Radar",0,1,cace63bb9d1936b4312a6e94500f22f3,images,images,690,535,test
+920,data/waldo_dataset/images/920.jpg,data/waldo_dataset/annotations/920.xml,"5G, DSSS, LTE, Radar",1,1,878607a54c8cb33526417a803603ee08,images_v2,images_v2,690,535,val
+921,data/waldo_dataset/images/921.jpg,data/waldo_dataset/annotations/921.xml,"5G, DSSS, LTE, Radar",1,1,fb995b67069ecbb5980656e0e54a2be6,images_v2,images_v2,690,535,train
+922,data/waldo_dataset/images/922.jpg,data/waldo_dataset/annotations/922.xml,"5G, DSSS, LTE, Radar",1,1,97f4a76d56f9a17820d15893d38a3f0d,images_v2,images_v2,690,535,train
+923,data/waldo_dataset/images/923.jpg,data/waldo_dataset/annotations/923.xml,"5G, DSSS, LTE, Radar",1,1,956b461d96cc73c051b1187736bfbeb8,images_v2,images_v2,690,535,train
+924,data/waldo_dataset/images/924.jpg,data/waldo_dataset/annotations/924.xml,"5G, DSSS, LTE, Radar",1,1,762921e9af29c03bbb42174ed8959735,images_v2,images_v2,690,535,train
+925,data/waldo_dataset/images/925.jpg,data/waldo_dataset/annotations/925.xml,"5G, DSSS, LTE, Radar",1,1,35abf29cfb7d08d8a630580e798fb1da,images_v2,images_v2,690,535,test
+926,data/waldo_dataset/images/926.jpg,data/waldo_dataset/annotations/926.xml,"5G, DSSS, LTE, Radar",1,1,5b006c27e54b7ca90bba6efbd7258515,images_v2,images_v2,690,535,train
+927,data/waldo_dataset/images/927.jpg,data/waldo_dataset/annotations/927.xml,"5G, DSSS, LTE, Radar",1,1,6f383b46d3fb94331fe7d3dd8ea77326,images_v2,images_v2,690,535,train
+928,data/waldo_dataset/images/928.jpg,data/waldo_dataset/annotations/928.xml,"5G, DSSS, LTE, Radar",1,1,5434d38b4d014527511a6ff39dd49f96,images_v2,images_v2,690,535,train
+929,data/waldo_dataset/images/929.jpg,data/waldo_dataset/annotations/929.xml,"5G, DSSS, LTE, Radar",1,1,5de3b553263c8400c251d7a4692707ee,images_v2,images_v2,690,535,train
+930,data/waldo_dataset/images/930.jpg,data/waldo_dataset/annotations/930.xml,"5G, DSSS, LTE, Radar",1,1,6acd1f3a60c494dc6314cc5b064422c8,images_v2,images_v2,690,535,train
+931,data/waldo_dataset/images/931.jpg,data/waldo_dataset/annotations/931.xml,"5G, DSSS, LTE, Radar",1,1,f01a3dfe61036a992b06e37c1b555493,images_v2,images_v2,690,535,train
+932,data/waldo_dataset/images/932.jpg,data/waldo_dataset/annotations/932.xml,"5G, DSSS, LTE, Radar",1,1,52e47a8997a3a06cd7f9741360fee225,images_v2,images_v2,690,535,train
+933,data/waldo_dataset/images/933.jpg,data/waldo_dataset/annotations/933.xml,"5G, DSSS, LTE, Radar",1,1,30f720c9293e5f88e84c2f0219f8c8dc,images_v2,images_v2,690,535,train
+934,data/waldo_dataset/images/934.jpg,data/waldo_dataset/annotations/934.xml,"5G, DSSS, LTE, Radar",1,1,b75de78c46edf06ee7ce2b4feeeccb05,images_v2,images_v2,690,535,train
+935,data/waldo_dataset/images/935.jpg,data/waldo_dataset/annotations/935.xml,"5G, DSSS, LTE, Radar",1,1,551d18886cd20fe8e02e49537fcc7d32,images_v2,images_v2,690,535,test
+936,data/waldo_dataset/images/936.jpg,data/waldo_dataset/annotations/936.xml,"5G, DSSS, LTE, Radar",1,1,269e171b2d2226e4df6300a90c94704f,images_v2,images_v2,690,535,train
+937,data/waldo_dataset/images/937.jpg,data/waldo_dataset/annotations/937.xml,"5G, DSSS, LTE, Radar",1,1,7b2d207cc857c291374a1102197a4532,images_v2,images_v2,690,535,train
+938,data/waldo_dataset/images/938.jpg,data/waldo_dataset/annotations/938.xml,"5G, DSSS, LTE, Radar",1,1,2d03eba15e5bd3391886bb093a7fd43f,images_v2,images_v2,690,535,train
+939,data/waldo_dataset/images/939.jpg,data/waldo_dataset/annotations/939.xml,"5G, DSSS, LTE, Radar",1,1,4ffb3181b3981ce1767ebc5bbe920817,images_v2,images_v2,690,535,train
+940,data/waldo_dataset/images/940.jpg,data/waldo_dataset/annotations/940.xml,"5G, DSSS, LTE, Radar",1,1,1534bbb9a7d432c1881402be99b0b42c,images_v2,images_v2,690,535,train
+941,data/waldo_dataset/images/941.jpg,data/waldo_dataset/annotations/941.xml,"5G, DSSS, LTE, Radar",1,1,f3464591c37762306ba15e07cb5342e1,images_v2,images_v2,690,535,train
+942,data/waldo_dataset/images/942.jpg,data/waldo_dataset/annotations/942.xml,"5G, DSSS, LTE, Radar",1,1,f95944c1b113333033ff029ecc55d3d0,images_v2,images_v2,690,535,train
+943,data/waldo_dataset/images/943.jpg,data/waldo_dataset/annotations/943.xml,"5G, DSSS, LTE, Radar",1,1,cdec6818a660665a628dfa91858d0af0,images_v2,images_v2,690,535,train
+944,data/waldo_dataset/images/944.jpg,data/waldo_dataset/annotations/944.xml,"5G, DSSS, LTE, Radar",1,1,6d08e48bafe35301933201d5b6059bc2,images_v2,images_v2,690,535,train
+945,data/waldo_dataset/images/945.jpg,data/waldo_dataset/annotations/945.xml,"5G, DSSS, LTE, Radar",1,1,70fd9738513e1befc1c8c1b3cc5a4062,images_v2,images_v2,690,535,train
+946,data/waldo_dataset/images/946.jpg,data/waldo_dataset/annotations/946.xml,"5G, DSSS, LTE, Radar",1,1,ee248c5919f4284dda2013ffc002daba,images_v2,images_v2,690,535,train
+947,data/waldo_dataset/images/947.jpg,data/waldo_dataset/annotations/947.xml,"5G, DSSS, LTE, Radar",1,1,94f004d44cb30c3d79c0919dd5da004b,images_v2,images_v2,690,535,train
+948,data/waldo_dataset/images/948.jpg,data/waldo_dataset/annotations/948.xml,"5G, DSSS, LTE, Radar",1,1,090a4ee57015b5a06684d600d2941b1b,images_v2,images_v2,690,535,train
+949,data/waldo_dataset/images/949.jpg,data/waldo_dataset/annotations/949.xml,"5G, DSSS, LTE, Radar",1,1,bdc47a2045228eff208c27f0bc4f99fd,images_v2,images_v2,690,535,test
+950,data/waldo_dataset/images/950.jpg,data/waldo_dataset/annotations/950.xml,"5G, DSSS, LTE, Radar",1,1,d9512812e576d4d62c92473c5bc9f303,images_v2,images_v2,690,535,test
+951,data/waldo_dataset/images/951.jpg,data/waldo_dataset/annotations/951.xml,"LTE, Radar",0,1,cf7384b9b7e599bf185f239f26aec3cf,images_v2,images_v2,690,535,train
+952,data/waldo_dataset/images/952.jpg,data/waldo_dataset/annotations/952.xml,"LTE, Radar",0,1,808708be95a3ba78d7564e6dbba89129,images_v2,images_v2,690,535,train
+953,data/waldo_dataset/images/953.jpg,data/waldo_dataset/annotations/953.xml,"LTE, Radar",0,1,94d996a4f57db16ebcebd80d62b8cdec,images_v2,images_v2,690,535,test
+954,data/waldo_dataset/images/954.jpg,data/waldo_dataset/annotations/954.xml,"LTE, Radar",0,1,e4e894a0dc8caf340367bb78994ebbe7,images_v2,images_v2,690,535,train
+955,data/waldo_dataset/images/955.jpg,data/waldo_dataset/annotations/955.xml,"LTE, Radar",0,1,aece45bc9ee0fdc38784e75e6041cd9a,images_v2,images_v2,690,535,train
+956,data/waldo_dataset/images/956.jpg,data/waldo_dataset/annotations/956.xml,"LTE, Radar",0,1,8ab2ccfc725363c95333eebbb761c208,images_v2,images_v2,690,535,train
+957,data/waldo_dataset/images/957.jpg,data/waldo_dataset/annotations/957.xml,"LTE, Radar",0,1,9d3b6918836f46de0f2800d438c3f3b7,images_v2,images_v2,690,535,train
+958,data/waldo_dataset/images/958.jpg,data/waldo_dataset/annotations/958.xml,"LTE, Radar",0,1,df184794c474262ddaa8e345a52bb825,images_v2,images_v2,690,535,val
+959,data/waldo_dataset/images/959.jpg,data/waldo_dataset/annotations/959.xml,"LTE, Radar",0,1,6b51b4950d80f1da4e4c08dbb406c0cf,images_v2,images_v2,690,535,train
+960,data/waldo_dataset/images/960.jpg,data/waldo_dataset/annotations/960.xml,"LTE, Radar",0,1,d4f4667c87f547bb7b5d0921a633f9de,images_v2,images_v2,690,535,train
+961,data/waldo_dataset/images/961.jpg,data/waldo_dataset/annotations/961.xml,"LTE, Radar",0,1,c88ebab5c4e1dfae62c3f45a8864f120,images_v2,images_v2,690,535,train
+962,data/waldo_dataset/images/962.jpg,data/waldo_dataset/annotations/962.xml,"LTE, Radar",0,1,ae731e51247dc924e4fae1fff6eb7966,images_v2,images_v2,690,535,val
+963,data/waldo_dataset/images/963.jpg,data/waldo_dataset/annotations/963.xml,"LTE, Radar",0,1,ac86e70cb00bc332f6bf81564d964cdd,images_v2,images_v2,690,535,train
+964,data/waldo_dataset/images/964.jpg,data/waldo_dataset/annotations/964.xml,"LTE, Radar",0,1,5fbf5b3fff6c4a49790c030b96f72f8c,images_v2,images_v2,690,535,val
+965,data/waldo_dataset/images/965.jpg,data/waldo_dataset/annotations/965.xml,"LTE, Radar",0,1,9cad1e02e63e03aa077a5defbb8c72d7,images_v2,images_v2,690,535,val
+966,data/waldo_dataset/images/966.jpg,data/waldo_dataset/annotations/966.xml,"LTE, Radar",0,1,05a619bdb23a419663277a546fd1d6d4,images_v2,images_v2,690,535,test
+967,data/waldo_dataset/images/967.jpg,data/waldo_dataset/annotations/967.xml,"LTE, Radar",0,1,53122b4d76ccc10240cf9654c19d41c4,images_v2,images_v2,690,535,val
+968,data/waldo_dataset/images/968.jpg,data/waldo_dataset/annotations/968.xml,"LTE, Radar",0,1,53b36317f50f532fa5f8a6a485669ace,images_v2,images_v2,690,535,val
+969,data/waldo_dataset/images/969.jpg,data/waldo_dataset/annotations/969.xml,"LTE, Radar",0,1,1e93531c5c5a806d17c91fadef560a2e,images_v2,images_v2,690,535,train
+970,data/waldo_dataset/images/970.jpg,data/waldo_dataset/annotations/970.xml,"LTE, Radar",0,1,6e32f64ba420c7e179961b78c1231178,images_v2,images_v2,690,535,train
+971,data/waldo_dataset/images/971.jpg,data/waldo_dataset/annotations/971.xml,"LTE, Radar",0,1,6f9295d0fa65405f29a9ce2a68bbb7d4,images_v2,images_v2,690,535,train
+972,data/waldo_dataset/images/972.jpg,data/waldo_dataset/annotations/972.xml,"LTE, Radar",0,1,c2a4e11697e2837fa980a94566911c8f,images_v2,images_v2,690,535,train
+973,data/waldo_dataset/images/973.jpg,data/waldo_dataset/annotations/973.xml,"LTE, Radar",0,1,ac8b1b0fe301a10d252e43a91c7980ac,images_v2,images_v2,690,535,train
+974,data/waldo_dataset/images/974.jpg,data/waldo_dataset/annotations/974.xml,"LTE, Radar",0,1,4de166199f38529894b749dbef82c117,images_v2,images_v2,690,535,train
+975,data/waldo_dataset/images/975.jpg,data/waldo_dataset/annotations/975.xml,"LTE, Radar",0,1,08e0059088fd976d5565294741cec7f8,images_v2,images_v2,690,535,train
+976,data/waldo_dataset/images/976.jpg,data/waldo_dataset/annotations/976.xml,"LTE, Radar",0,1,254ffc37ad27de9e7acea22ee42bf78e,images_v2,images_v2,690,535,train
+977,data/waldo_dataset/images/977.jpg,data/waldo_dataset/annotations/977.xml,"LTE, Radar",0,1,ce1bb35958fc2f98ef064067460567cf,images_v2,images_v2,690,535,val
+978,data/waldo_dataset/images/978.jpg,data/waldo_dataset/annotations/978.xml,"LTE, Radar",0,1,d3584845ff034be00eecaee47b7338f4,images_v2,images_v2,690,535,train
+979,data/waldo_dataset/images/979.jpg,data/waldo_dataset/annotations/979.xml,"LTE, Radar",0,1,ab31222e54dca11ad561b405df0705aa,images_v2,images_v2,690,535,val
+98,data/waldo_dataset/images/98.jpg,data/waldo_dataset/annotations/98.xml,"DSSS, LTE, Radar",0,1,6b0971d84c483b3cb1749aa1bcb6bc59,images,images,690,535,val
+980,data/waldo_dataset/images/980.jpg,data/waldo_dataset/annotations/980.xml,"LTE, Radar",0,1,d90ecafe024836413ebe72a3f5e25ca5,images_v2,images_v2,690,535,train
+981,data/waldo_dataset/images/981.jpg,data/waldo_dataset/annotations/981.xml,"LTE, Radar",0,1,eade3b83a5babae3a6019f89f4caafec,images_v2,images_v2,690,535,train
+982,data/waldo_dataset/images/982.jpg,data/waldo_dataset/annotations/982.xml,"LTE, Radar",0,1,c4b0d9c5a88fb7dbd605858034e0a17d,images_v2,images_v2,690,535,train
+983,data/waldo_dataset/images/983.jpg,data/waldo_dataset/annotations/983.xml,"LTE, Radar",0,1,5e53c5adad86650b40f09c13b40fd82f,images_v2,images_v2,690,535,train
+984,data/waldo_dataset/images/984.jpg,data/waldo_dataset/annotations/984.xml,"LTE, Radar",0,1,cf8930af0cf17f96546f1ec1472ba1d5,images_v2,images_v2,690,535,train
+985,data/waldo_dataset/images/985.jpg,data/waldo_dataset/annotations/985.xml,"LTE, Radar",0,1,f8e762cf676365cefdb740ad832df5a0,images_v2,images_v2,690,535,test
+986,data/waldo_dataset/images/986.jpg,data/waldo_dataset/annotations/986.xml,"LTE, Radar",0,1,b47d6c86c0679cc1804bf4de1f54044f,images_v2,images_v2,690,535,train
+987,data/waldo_dataset/images/987.jpg,data/waldo_dataset/annotations/987.xml,"LTE, Radar",0,1,5eb9ea4eb1b954340e80eeab1192b042,images_v2,images_v2,690,535,train
+988,data/waldo_dataset/images/988.jpg,data/waldo_dataset/annotations/988.xml,"LTE, Radar",0,1,b654b1176e84aa9ecf462e32d8d81ef6,images_v2,images_v2,690,535,train
+989,data/waldo_dataset/images/989.jpg,data/waldo_dataset/annotations/989.xml,"LTE, Radar",0,1,f6068874e1e8e2a60198fb2022afc71d,images_v2,images_v2,690,535,train
+990,data/waldo_dataset/images/990.jpg,data/waldo_dataset/annotations/990.xml,"LTE, Radar",0,1,faacb3bc04e726606da4987a0ecb2675,images_v2,images_v2,690,535,val
+991,data/waldo_dataset/images/991.jpg,data/waldo_dataset/annotations/991.xml,"5G, Radar",1,1,f2daa2d6031936a252acca920a6f6330,images_v2,images_v2,690,535,train
+992,data/waldo_dataset/images/992.jpg,data/waldo_dataset/annotations/992.xml,"5G, Radar",1,1,7217fdfae6f577ae8e6df53f66bc7be2,images_v2,images_v2,690,535,train
+993,data/waldo_dataset/images/993.jpg,data/waldo_dataset/annotations/993.xml,"5G, Radar",1,1,d6a041784d70a292ab0b0cedeff66cf6,images_v2,images_v2,690,535,train
+994,data/waldo_dataset/images/994.jpg,data/waldo_dataset/annotations/994.xml,"5G, Radar",1,1,2c90d652ba40492e21a86046aed0538e,images_v2,images_v2,690,535,val
+995,data/waldo_dataset/images/995.jpg,data/waldo_dataset/annotations/995.xml,"5G, Radar",1,1,a0aa87e4302b8cac1b257abdfdc2bcc8,images_v2,images_v2,690,535,train
+996,data/waldo_dataset/images/996.jpg,data/waldo_dataset/annotations/996.xml,"5G, Radar",1,1,67e3954622efbb4816d051f3140eaf58,images_v2,images_v2,690,535,val
+997,data/waldo_dataset/images/997.jpg,data/waldo_dataset/annotations/997.xml,"5G, Radar",1,1,ffb0b253d919104c073c65592d8068fe,images_v2,images_v2,690,535,train
+998,data/waldo_dataset/images/998.jpg,data/waldo_dataset/annotations/998.xml,"5G, Radar",1,1,8eeca6eb95193229a706773cd8cedfda,images_v2,images_v2,690,535,val
+999,data/waldo_dataset/images/999.jpg,data/waldo_dataset/annotations/999.xml,"5G, Radar",1,1,e725d0656c158affeb71a869b099cebd,images_v2,images_v2,690,535,train

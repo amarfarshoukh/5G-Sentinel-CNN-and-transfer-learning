@@ -1,0 +1,7 @@
+id,has_5g,mean_gray,std_gray,entropy,mean_gray_flag,std_gray_flag,entropy_flag,needs_review,review_status,review_notes,exclusion_reason
+283,1,188.9569316007653,6.449303018977275,4.720654544950355,True,False,False,True,pending_visual_review,,Experimental exclusion: unusually high mean grayscale brightness (>=188.5) and washed-out appearance; no proven corruption
+372,0,189.10648517219389,5.0481539016744135,4.377218885721113,True,False,False,True,pending_visual_review,,Experimental exclusion: unusually high mean grayscale brightness (>=188.5) and washed-out appearance; no proven corruption
+654,1,189.08029735331633,5.744728273897535,4.563869776722027,True,False,False,True,pending_visual_review,,Experimental exclusion: unusually high mean grayscale brightness (>=188.5) and washed-out appearance; no proven corruption
+815,1,188.5992506377551,6.058125742540826,4.640195514200613,True,False,False,True,pending_visual_review,,Experimental exclusion: unusually high mean grayscale brightness (>=188.5) and washed-out appearance; no proven corruption
+845,1,188.51709980867346,5.800880778004747,4.581709323237887,True,False,False,True,pending_visual_review,,Experimental exclusion: unusually high mean grayscale brightness (>=188.5) and washed-out appearance; no proven corruption
+923,1,190.08364556760205,6.015826576189331,4.631878627849607,True,False,False,True,pending_visual_review,,Experimental exclusion: unusually high mean grayscale brightness (>=188.5) and washed-out appearance; no proven corruption

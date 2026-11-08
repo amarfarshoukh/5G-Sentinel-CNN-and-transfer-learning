@@ -1,0 +1,39 @@
+id,has_5g,mean_gray,std_gray,entropy,mean_gray_flag,std_gray_flag,entropy_flag,needs_review,review_status,review_notes
+1040,0,164.72805723852042,5.2298689693695755,4.419645741407321,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+1046,0,163.68445073341837,5.1811010379268545,4.409744938916075,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+1081,1,166.81877790178572,6.841344377695883,4.811195704542394,False,False,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+1090,1,164.49940210459184,5.504466063577111,4.5036221462890955,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+1099,1,182.25649713010205,7.025561590618643,4.760666339082664,False,True,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+1126,1,177.1780931122449,7.073063821496507,4.7861817815118455,False,True,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+1256,1,181.87806919642858,7.009326688169653,4.8253226489050425,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+1297,1,187.89261798469389,6.193770377402837,4.662854400245648,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+134,1,164.55970982142858,5.657190891298641,4.542497564257412,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+15,0,164.5016940369898,5.758284598558305,4.557523618244432,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+249,1,175.04737324617346,3.6129130656839568,3.8780214499481245,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+283,1,188.9569316007653,6.449303018977275,4.720654544950355,True,False,False,True,excluded_from_experimental_training_only,"Severely bright/washed-out; excluded for model comparison, NOT judged invalid"
+324,1,184.45689174107142,7.118043894543276,4.8564642424658935,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+360,1,183.6141581632653,7.0048841009935146,4.831878580228259,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+372,0,189.10648517219389,5.0481539016744135,4.377218885721113,True,False,False,True,excluded_from_experimental_training_only,"Severely bright/washed-out; excluded for model comparison, NOT judged invalid"
+377,0,176.7819276147959,3.6652896384584666,3.8987981732492676,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+419,1,174.51789700255102,3.6453016365287634,3.898546814461726,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+43,1,178.7132493622449,6.858084814603715,4.743215471676653,False,True,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+505,1,174.35170200892858,3.9847307880574765,4.022708418329926,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+51,1,181.38578204719389,7.491174410943531,4.8751402285898555,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+600,1,187.9465880102041,5.858253474073045,4.595016485959386,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+653,1,187.68855628188774,6.771125160697148,4.800108915424353,True,False,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+654,1,189.08029735331633,5.744728273897535,4.563869776722027,True,False,False,True,excluded_from_experimental_training_only,"Severely bright/washed-out; excluded for model comparison, NOT judged invalid"
+671,0,174.47413105867346,3.8895136929007457,3.9845174625278292,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+72,1,164.66717155612244,5.573402389365294,4.521837329603009,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+748,0,173.5232780612245,3.9300951063722285,3.995312812571465,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+761,1,182.00695551658163,6.855815319383478,4.802385200947902,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+78,1,164.32208625637756,5.3410729286269705,4.459874037877649,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+815,1,188.5992506377551,6.058125742540826,4.640195514200613,True,False,False,True,excluded_from_experimental_training_only,"Severely bright/washed-out; excluded for model comparison, NOT judged invalid"
+830,1,174.86639030612244,3.903328705132863,4.001606222446705,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+845,1,188.51709980867346,5.800880778004747,4.581709323237887,True,False,False,True,excluded_from_experimental_training_only,"Severely bright/washed-out; excluded for model comparison, NOT judged invalid"
+875,1,175.1416613520408,3.724817312683749,3.929381720301966,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+899,1,185.71964684311226,6.792341794258083,4.804320016697503,False,False,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+923,1,190.08364556760205,6.015826576189331,4.631878627849607,True,False,False,True,excluded_from_experimental_training_only,"Severely bright/washed-out; excluded for model comparison, NOT judged invalid"
+954,0,164.90369897959184,5.2128764329595505,4.416065962197416,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+970,0,164.67364875637756,4.949701160812368,4.342399787115998,True,False,False,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+983,0,174.0078125,3.8911594673770487,3.9547610164369864,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
+999,1,182.51502710459184,7.094687844768014,4.793706507372339,False,True,True,True,retained_for_ablation,Statistically unusual; no obvious corruption in gallery; retained in experimental training
