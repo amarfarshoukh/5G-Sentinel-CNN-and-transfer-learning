@@ -1,0 +1,50 @@
+{
+  "recipe": {
+    "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+    "channel_mean": [
+      0.7035924196243286,
+      0.7657454609870911,
+      0.2506439685821533
+    ],
+    "channel_std": [
+      0.13498222827911377,
+      0.019674260169267654,
+      0.05911459028720856
+    ],
+    "tensorflow_version": "2.19.0",
+    "seed": 42,
+    "filters": [
+      16,
+      32,
+      64
+    ],
+    "activation": "relu",
+    "batchnorm": false,
+    "dropout": 0.0,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 20,
+    "patience": 4
+  },
+  "scores": {
+    "accuracy": 0.7398843930635838,
+    "precision_5g": 0.8208955223880597,
+    "recall_5g": 0.8396946564885496,
+    "recall_no5g": 0.42857142857142855,
+    "f1_5g": 0.8301886792452831,
+    "macro_f1": 0.6373165618448637,
+    "balanced_accuracy": 0.634133042529989,
+    "average_precision_5g": 0.906979710998025,
+    "tn": 18,
+    "fp": 24,
+    "fn": 21,
+    "tp": 110,
+    "model": "cnn4_deeper",
+    "parameters": 27809,
+    "epochs_trained": 13,
+    "best_val_loss": 0.5600993037223816,
+    "training_seconds": 62.3,
+    "model_file": "Final_Results/Step04_CNN_Improvements/Models/cnn4_deeper.keras"
+  }
+}

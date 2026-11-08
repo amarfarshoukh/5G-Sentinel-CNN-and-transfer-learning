@@ -1,0 +1,9 @@
+{
+  "model": "MobileNetV2 fine-tuned",
+  "model_file": "Final_Results/Step06_Transfer_Learning/Models/mobilenetv2_fine_tuned.keras",
+  "threshold": 0.55,
+  "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "stage_selection_threshold": 0.5,
+  "validation_macro_f1_at_0_5": 0.9674812030075188,
+  "validation_macro_f1_at_selected_threshold": 0.975821104122991
+}

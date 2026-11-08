@@ -1,0 +1,50 @@
+{
+  "recipe": {
+    "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+    "channel_mean": [
+      0.7035924196243286,
+      0.7657454609870911,
+      0.2506439685821533
+    ],
+    "channel_std": [
+      0.13498222827911377,
+      0.019674260169267654,
+      0.05911459028720856
+    ],
+    "tensorflow_version": "2.19.0",
+    "seed": 42,
+    "filters": [
+      16,
+      32,
+      64
+    ],
+    "activation": "relu",
+    "batchnorm": false,
+    "dropout": 0.0,
+    "optimizer": "adam",
+    "learning_rate": 0.0003,
+    "batch_size": 32,
+    "epochs": 30,
+    "patience": 6
+  },
+  "scores": {
+    "accuracy": 0.7687861271676301,
+    "precision_5g": 0.8181818181818182,
+    "recall_5g": 0.8931297709923665,
+    "recall_no5g": 0.38095238095238093,
+    "f1_5g": 0.8540145985401459,
+    "macro_f1": 0.6492295214922952,
+    "balanced_accuracy": 0.6370410759723737,
+    "average_precision_5g": 0.8933080097713957,
+    "tn": 16,
+    "fp": 26,
+    "fn": 14,
+    "tp": 117,
+    "model": "t04_batch32",
+    "parameters": 27809,
+    "epochs_trained": 22,
+    "best_val_loss": 0.5700433254241943,
+    "training_seconds": 103.4,
+    "model_file": "Final_Results/Step05_Hyperparameter_Tuning/Models/t04_batch32.keras"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "recipe": {
+    "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+    "channel_mean": [
+      0.7035924196243286,
+      0.7657454609870911,
+      0.2506439685821533
+    ],
+    "channel_std": [
+      0.13498222827911377,
+      0.019674260169267654,
+      0.05911459028720856
+    ],
+    "tensorflow_version": "2.19.0",
+    "seed": 42,
+    "filters": [
+      16,
+      32,
+      64
+    ],
+    "activation": "relu",
+    "batchnorm": false,
+    "dropout": 0.0,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 30,
+    "patience": 6
+  },
+  "scores": {
+    "accuracy": 0.8554913294797688,
+    "precision_5g": 0.9076923076923077,
+    "recall_5g": 0.9007633587786259,
+    "recall_no5g": 0.7142857142857143,
+    "f1_5g": 0.9042145593869731,
+    "macro_f1": 0.8050484561640748,
+    "balanced_accuracy": 0.8075245365321702,
+    "average_precision_5g": 0.965376276919271,
+    "tn": 30,
+    "fp": 12,
+    "fn": 13,
+    "tp": 118,
+    "model": "t01_adam_1e3",
+    "parameters": 27809,
+    "epochs_trained": 25,
+    "best_val_loss": 0.35687264800071716,
+    "training_seconds": 117.9,
+    "model_file": "Final_Results/Step05_Hyperparameter_Tuning/Models/t01_adam_1e3.keras"
+  }
+}

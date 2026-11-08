@@ -13,4 +13,4 @@ __pycache__/
 
 # Model outputs
 models/
-checkpoints/
+checkpoints/Final_Results/**/Cache/

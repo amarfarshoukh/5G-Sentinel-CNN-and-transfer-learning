@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "tensorflow": "2.19.0",
+  "seed": 42,
+  "epochs": 15,
+  "lr": 0.001,
+  "batch_size": 16,
+  "dropout": 0.25,
+  "weights": "imagenet"
+}

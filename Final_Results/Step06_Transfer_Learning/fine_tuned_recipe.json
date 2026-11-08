@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "tensorflow": "2.19.0",
+  "seed": 42,
+  "epochs": 10,
+  "lr": 1e-05,
+  "batch_size": 16,
+  "unfreeze_last_layers": 30,
+  "frozen_model_sha256": "7c68e27ee8c689083713ce43523d0f12ea0ca7c2477ef0bdaf90adabb6768339"
+}

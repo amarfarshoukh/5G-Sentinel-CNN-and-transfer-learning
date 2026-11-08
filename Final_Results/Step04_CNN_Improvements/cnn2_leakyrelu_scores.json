@@ -1,0 +1,49 @@
+{
+  "recipe": {
+    "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+    "channel_mean": [
+      0.7035924196243286,
+      0.7657454609870911,
+      0.2506439685821533
+    ],
+    "channel_std": [
+      0.13498222827911377,
+      0.019674260169267654,
+      0.05911459028720856
+    ],
+    "tensorflow_version": "2.19.0",
+    "seed": 42,
+    "filters": [
+      16,
+      32
+    ],
+    "activation": "leaky_relu",
+    "batchnorm": false,
+    "dropout": 0.0,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 20,
+    "patience": 4
+  },
+  "scores": {
+    "accuracy": 0.7630057803468208,
+    "precision_5g": 0.7616279069767442,
+    "recall_5g": 1.0,
+    "recall_no5g": 0.023809523809523808,
+    "f1_5g": 0.8646864686468647,
+    "macro_f1": 0.4555990482769207,
+    "balanced_accuracy": 0.5119047619047619,
+    "average_precision_5g": 0.8840549824628245,
+    "tn": 1,
+    "fp": 41,
+    "fn": 0,
+    "tp": 131,
+    "model": "cnn2_leakyrelu",
+    "parameters": 7265,
+    "epochs_trained": 7,
+    "best_val_loss": 0.6055722236633301,
+    "training_seconds": 27.9,
+    "model_file": "Final_Results/Step04_CNN_Improvements/Models/cnn2_leakyrelu.keras"
+  }
+}

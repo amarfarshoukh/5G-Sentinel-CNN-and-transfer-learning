@@ -1,0 +1,50 @@
+{
+  "recipe": {
+    "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+    "channel_mean": [
+      0.7035924196243286,
+      0.7657454609870911,
+      0.2506439685821533
+    ],
+    "channel_std": [
+      0.13498222827911377,
+      0.019674260169267654,
+      0.05911459028720856
+    ],
+    "tensorflow_version": "2.19.0",
+    "seed": 42,
+    "filters": [
+      16,
+      32,
+      64
+    ],
+    "activation": "relu",
+    "batchnorm": false,
+    "dropout": 0.2,
+    "optimizer": "adam",
+    "learning_rate": 0.0003,
+    "batch_size": 16,
+    "epochs": 30,
+    "patience": 6
+  },
+  "scores": {
+    "accuracy": 0.7976878612716763,
+    "precision_5g": 0.7891566265060241,
+    "recall_5g": 1.0,
+    "recall_no5g": 0.16666666666666666,
+    "f1_5g": 0.8821548821548821,
+    "macro_f1": 0.583934583934584,
+    "balanced_accuracy": 0.5833333333333334,
+    "average_precision_5g": 0.866626086415489,
+    "tn": 7,
+    "fp": 35,
+    "fn": 0,
+    "tp": 131,
+    "model": "t06_dropout20",
+    "parameters": 27809,
+    "epochs_trained": 9,
+    "best_val_loss": 0.6218110918998718,
+    "training_seconds": 47.8,
+    "model_file": "Final_Results/Step05_Hyperparameter_Tuning/Models/t06_dropout20.keras"
+  }
+}

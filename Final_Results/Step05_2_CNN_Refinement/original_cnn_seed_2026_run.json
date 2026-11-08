@@ -1,0 +1,23 @@
+{
+  "recipe": {
+    "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+    "tensorflow": "2.19.0",
+    "seed": 2026,
+    "schedule": false,
+    "settings": {
+      "filters": [
+        16,
+        32,
+        64
+      ],
+      "activation": "relu",
+      "batchnorm": false,
+      "dropout": 0.0,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "batch_size": 16,
+      "epochs": 30,
+      "patience": 6
+    }
+  }
+}

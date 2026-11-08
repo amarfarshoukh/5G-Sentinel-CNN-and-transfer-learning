@@ -1,0 +1,7 @@
+signal_types,5G absent,5G present
+"5G, DSSS, LTE, Radar",0,484
+"5G, DSSS, Radar",0,143
+"5G, LTE, Radar",0,105
+"5G, Radar",0,137
+"DSSS, LTE, Radar",145,0
+"LTE, Radar",137,0

@@ -1,0 +1,14 @@
+{
+  "model": "original_cnn_seed_2026",
+  "model_file": "Final_Results/Step05_2_CNN_Refinement/Models/original_cnn_seed_2026.keras",
+  "threshold": 0.45,
+  "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "validation_macro_f1_at_0_5": 0.8963539883601506,
+  "validation_macro_f1_at_selected_threshold": 0.9226296958855098,
+  "seed": 2026,
+  "validation_accuracy": 0.9421965317919075,
+  "validation_balanced_accuracy": 0.9294801890221738,
+  "selection_step": "Step 5.2",
+  "decision": "Validation-selected checkpoint: original_cnn_seed_2026",
+  "selection_method": "Validation macro-F1 over refinements and repeat seeds; threshold fixed from Step 5"
+}
