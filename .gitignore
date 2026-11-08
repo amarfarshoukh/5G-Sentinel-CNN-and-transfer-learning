@@ -14,3 +14,5 @@ __pycache__/
 # Model outputs
 models/
 checkpoints/Final_Results/**/Cache/
+*.npy
+*.keras
