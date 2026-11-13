@@ -1,0 +1,32 @@
+{
+  "proposed_split_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "parent_protocol_sha256": "32cec5c6805d0e8589922e4fdf77bb685291d1003289ba1744348a339ee1e50d",
+  "new_recipes": {
+    "noise_adamw": {
+      "label": "Noise + AdamW",
+      "lr": 0.001,
+      "clipnorm": null,
+      "adamw": 0.0001,
+      "noise": 0.03
+    },
+    "noise_clip": {
+      "label": "Noise + clip",
+      "lr": 0.001,
+      "clipnorm": 1.0,
+      "adamw": null,
+      "noise": 0.03
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "threshold": 0.5,
+  "selection_metric": "validation_macro_f1_mean",
+  "minimum_mean_improvement": 0.01,
+  "maximum_seed_sd_increase": 0.015,
+  "maximum_minority_recall_drop": 0.02,
+  "fixed_evaluation_seed": 2026,
+  "source_independence_certified": false
+}

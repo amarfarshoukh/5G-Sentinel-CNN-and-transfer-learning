@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "32cec5c6805d0e8589922e4fdf77bb685291d1003289ba1744348a339ee1e50d",
+  "variant": "noise_adamw",
+  "settings": {
+    "label": "Noise + AdamW",
+    "lr": 0.001,
+    "clipnorm": null,
+    "adamw": 0.0001,
+    "noise": 0.03
+  },
+  "seed": 42
+}

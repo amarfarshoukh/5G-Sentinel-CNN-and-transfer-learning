@@ -1,0 +1,8 @@
+{
+  "selection_sha256": "fddaa725ff1ac19ea55b557e3546a5c919d7455a6d413aaf06ee86c8779b31c1",
+  "test_exploratory_only": true,
+  "external_blind_test": false,
+  "verified_recording_independence": false,
+  "previously_reused_test_in_step29": true,
+  "do_not_use_for_posthoc_selection": true
+}

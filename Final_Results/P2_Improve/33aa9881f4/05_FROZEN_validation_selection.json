@@ -1,0 +1,11 @@
+{
+  "selected_recipe": "mild_noise",
+  "evaluation_seed_predeclared": 2026,
+  "threshold_fixed": 0.5,
+  "selected_only_using_validation": true,
+  "manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "combo_protocol_sha256": "7448d8fc0e8c652de6d82b4b2e471bec5daf5cca2bd438642ebb96922332659e",
+  "checkpoint_sha256": "08de34b28979f30c5958feb28f80ef57ec93c6c9bd93d361197aed6879464331",
+  "validation_results_sha256": "a8f3a7142a0e6e1b1bf4e02987ecd48256f8105abc86e8c62a3aacba0a96f704",
+  "limitations": "Only 3 seeds; provisional source grouping; WALDO test already used in Step 2.9."
+}
