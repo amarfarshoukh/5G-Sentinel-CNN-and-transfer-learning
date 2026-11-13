@@ -1,0 +1,4 @@
+model,original_test_n,proposed_test_n,original_accuracy,proposed_accuracy,original_macro_f1,proposed_macro_f1,original_threshold,proposed_threshold,interpretation
+Selected custom CNN,173,174,0.8959537572254336,0.8563218390804598,0.8607334525939176,0.7988625329449299,0.45,0.4,Descriptive only; different partitions and retrained weights
+MobileNetV2 frozen,173,174,0.930635838150289,0.913793103448276,0.9041019955654102,0.8850574712643677,0.5,0.5,Descriptive only; different partitions and retrained weights
+MobileNetV2 fine-tuned,173,174,0.9653179190751444,0.971264367816092,0.952835332606325,0.9622576027070407,0.55,0.55,Descriptive only; different partitions and retrained weights

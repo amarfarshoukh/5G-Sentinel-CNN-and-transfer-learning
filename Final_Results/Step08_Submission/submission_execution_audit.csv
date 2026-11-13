@@ -1,0 +1,10 @@
+item,status,exists,source_file
+Original split manifest,RESEARCH_ARCHIVE,True,Final_Results\Step02_Preprocessing\split_manifest.csv
+Training-only preprocessing settings,RESEARCH_ARCHIVE,True,Final_Results\Step02_Preprocessing\preprocessing_settings.json
+Step 4 architecture comparison,RESEARCH_ARCHIVE,True,Final_Results\Step04_CNN_Improvements\architecture_comparison.csv
+Step 5 hyperparameter search,RESEARCH_ARCHIVE,True,Final_Results\Step05_Hyperparameter_Tuning\hyperparameter_results.csv
+Step 7 original test evaluation,RESEARCH_ARCHIVE,True,Final_Results\Step07_Final_Evaluation\final_test_metrics.csv
+Step 6.4 proposed sensitivity evaluation,RESEARCH_ARCHIVE,True,Final_Results\S29\run_33aa9881f4c1\Records\04_test_results.csv
+Step 6.5 three-seed validation,RESEARCH_ARCHIVE,True,Final_Results\P2_Seeds\33aa9881f4\02_seed_summary.csv
+Step 6.6 CNN improvement comparison,RESEARCH_ARCHIVE,True,Final_Results\P2_Improve\33aa9881f4\02_three_seed_summary.csv
+Step 6.8 MobileNetV2 refinement,RESEARCH_ARCHIVE,True,Final_Results\P2_MNet\33aa9881f4\02_validation_three_seed_summary.csv

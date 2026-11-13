@@ -1,0 +1,5 @@
+protocol,model,accuracy,macro_f1,input_origin,input_file
+Original image-level split,Selected custom CNN,0.8959537572254336,0.8607334525939176,RESEARCH_ARCHIVE,Final_Results\Step07_Final_Evaluation\final_test_metrics.csv
+Original image-level split,MobileNetV2 fine-tuned,0.9653179190751444,0.952835332606325,RESEARCH_ARCHIVE,Final_Results\Step07_Final_Evaluation\final_test_metrics.csv
+Provisional group-aware sensitivity,Selected custom CNN,0.8563218390804598,0.7988625329449299,RESEARCH_ARCHIVE,Final_Results\S29\run_33aa9881f4c1\Records\04_test_results.csv
+Provisional group-aware sensitivity,MobileNetV2 fine-tuned,0.971264367816092,0.9622576027070407,RESEARCH_ARCHIVE,Final_Results\S29\run_33aa9881f4c1\Records\04_test_results.csv
