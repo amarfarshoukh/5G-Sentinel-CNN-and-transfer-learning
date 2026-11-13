@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "537d916c9ed1674ce54a08e98ad2602eff07fcb77dfbca392f7d17c6eca8949f",
+  "seed": 123,
+  "variant": "gentle_lr",
+  "recipe": {
+    "label": "30 layers + lower LR",
+    "last_layers": 30,
+    "learning_rate": 3e-06
+  }
+}

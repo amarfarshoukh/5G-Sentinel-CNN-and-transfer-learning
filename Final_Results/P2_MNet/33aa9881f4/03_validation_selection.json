@@ -1,0 +1,9 @@
+{
+  "manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "validation_summary_sha256": "3c4232c241f3919267b4c38428323d2c74b9bc8113b2d974201fed86c644de78",
+  "selected_recipe": "original_30",
+  "fixed_threshold": 0.5,
+  "selection_rule": ">=+0.01 mean F1; <=+0.005 seed SD; >=-0.02 mean no5g recall",
+  "test_used": false,
+  "source_independence_certified": false
+}
