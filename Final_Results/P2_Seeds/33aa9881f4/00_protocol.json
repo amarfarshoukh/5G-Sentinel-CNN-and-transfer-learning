@@ -1,0 +1,50 @@
+{
+  "study": "Priority 2 \u2014 descriptive seed stability, validation only",
+  "split_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "predeclared_thresholds": {
+    "Custom CNN": 0.5,
+    "MobileNetV2 fine-tuned": 0.5
+  },
+  "cnn_recipe": {
+    "filters": [
+      16,
+      32,
+      64
+    ],
+    "activation": "relu",
+    "batchnorm": false,
+    "dropout": 0.0,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 30,
+    "patience": 6,
+    "seed": 2026
+  },
+  "head_recipe": {
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 15,
+    "patience": 4,
+    "dropout": 0.25,
+    "seed": 42,
+    "imagenet_pretrained": true
+  },
+  "fine_recipe": {
+    "learning_rate": 1e-05,
+    "batch_size": 16,
+    "epochs": 10,
+    "patience": 4,
+    "last_backbone_layers": 30,
+    "batchnorm_trainable": false,
+    "seed": 42
+  },
+  "tensorflow_version": "2.19.0",
+  "source_independence_certified": false,
+  "test_set_used": false
+}

@@ -1,0 +1,29 @@
+{
+  "original_manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "proposed_manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "grouping_mode": "PROVISIONAL_VISUAL_FAMILIES",
+  "status": "PLAN_ONLY_NOT_APPLIED",
+  "image_size": [
+    224,
+    224
+  ],
+  "proposed_train_count": 805,
+  "proposed_train_class_counts": {
+    "0": 197,
+    "1": 608
+  },
+  "proposed_train_class_weights": {
+    "0": 2.0431472081218276,
+    "1": 0.6620065789473685
+  },
+  "proposed_rgb_mean": null,
+  "proposed_rgb_std": null,
+  "next_actions": [
+    "Confirm source recording identities; provisional visual groups are not authority.",
+    "Freeze new manifest in a separate run folder before model selection.",
+    "Compute mean/std and class weights from only the new training partition.",
+    "Rebuild split-bound caches; refit ALL model stages and tune on new validation only.",
+    "Test once on a genuinely independent acquisition batch where feasible.",
+    "Preserve old results labelled original image-level evaluation."
+  ]
+}

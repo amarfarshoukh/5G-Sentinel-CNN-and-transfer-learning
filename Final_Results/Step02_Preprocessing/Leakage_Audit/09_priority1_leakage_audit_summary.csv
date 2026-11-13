@@ -1,0 +1,7 @@
+check,status,evidence,next_action
+Frozen manifest integrity,PASS,SHA-256 unchanged=True; unique IDs=True; rows=1151,
+Cross-split IDs,PASS,0 shared IDs across the three split pairs,
+Exact cross-split RGB pixels,PASS,0 shared MD5-of-decoded-RGB pixel hashes across split pairs,"If nonzero, previously reported test estimates require a revised split and retraining."
+Cross-split near-duplicate screen,WARNING,49 perceptual-threshold hits; 2 high-similarity pairs in 74 SSIM reviews; 0 additional pairs not SSIM-scored,Review the contact sheet and candidate CSV; confirm origins before declaring leakage.
+Recording/session-level split independence,NOT VERIFIABLE,No independently verified per-image recording/session identifiers supplied.,Obtain source capture IDs from the dataset provider; complete the verified mapping only if defensible.
+Train-fitted preprocessing integrity,PASS,"6/6 automated checks passed; code review: class weights, channel statistics, resize comparison, and outlier screening use train only",Maintain train-only fitting for all future experiments.

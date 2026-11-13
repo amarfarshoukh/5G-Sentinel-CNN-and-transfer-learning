@@ -1,0 +1,58 @@
+{
+  "split_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "seed_list": [
+    42,
+    123,
+    2026
+  ],
+  "threshold": 0.5,
+  "control_recipe": {
+    "filters": [
+      16,
+      32,
+      64
+    ],
+    "activation": "relu",
+    "batchnorm": false,
+    "dropout": 0.0,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 30,
+    "patience": 6,
+    "seed": 2026
+  },
+  "variant_recipes": {
+    "lower_lr": {
+      "label": "Lower LR",
+      "lr": 0.0003,
+      "clipnorm": null,
+      "adamw": null,
+      "noise": 0.0
+    },
+    "clip_adam": {
+      "label": "Gradient clip",
+      "lr": 0.001,
+      "clipnorm": 1.0,
+      "adamw": null,
+      "noise": 0.0
+    },
+    "adamw": {
+      "label": "AdamW decay",
+      "lr": 0.001,
+      "clipnorm": null,
+      "adamw": 0.0001,
+      "noise": 0.0
+    },
+    "mild_noise": {
+      "label": "Small input noise",
+      "lr": 0.001,
+      "clipnorm": null,
+      "adamw": null,
+      "noise": 0.03
+    }
+  },
+  "tf_version": "2.19.0",
+  "validation_only": true,
+  "source_independence_certified": false
+}

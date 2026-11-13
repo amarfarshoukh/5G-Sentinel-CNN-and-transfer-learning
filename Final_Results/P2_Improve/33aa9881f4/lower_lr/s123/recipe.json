@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "32cec5c6805d0e8589922e4fdf77bb685291d1003289ba1744348a339ee1e50d",
+  "variant": "lower_lr",
+  "settings": {
+    "label": "Lower LR",
+    "lr": 0.0003,
+    "clipnorm": null,
+    "adamw": null,
+    "noise": 0.0
+  },
+  "seed": 123
+}

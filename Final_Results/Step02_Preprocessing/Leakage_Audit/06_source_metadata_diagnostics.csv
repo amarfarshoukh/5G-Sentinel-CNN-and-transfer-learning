@@ -1,0 +1,7 @@
+field,metadata_value,n_images,n_splits,splits
+original_folder,images,495,3,"test,train,val"
+original_folder,images_v1,1,1,train
+original_folder,images_v2,655,3,"test,train,val"
+original_path_folder,images,495,3,"test,train,val"
+original_path_folder,images_v1,1,1,train
+original_path_folder,images_v2,655,3,"test,train,val"

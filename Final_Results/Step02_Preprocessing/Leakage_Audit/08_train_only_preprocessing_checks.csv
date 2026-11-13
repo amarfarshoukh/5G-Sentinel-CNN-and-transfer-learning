@@ -1,0 +1,7 @@
+condition,passed
+manifest_checksum_matches,True
+mean_matches_training_statistics,True
+std_matches_training_statistics,True
+class_weights_match_train_counts,True
+train_images_count_matches_manifest,True
+validation_images_count_matches_manifest,True

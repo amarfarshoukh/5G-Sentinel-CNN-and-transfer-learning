@@ -1,0 +1,33 @@
+{
+  "audit_section": "2.7 \u2014 source / duplicate-family follow-up",
+  "manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "source_independence_certified": false,
+  "status": "WARNING \u2014 suspected cross-split image families; recording identity unverified",
+  "id_gaps_examined": [
+    948,
+    949,
+    950,
+    951,
+    952,
+    953,
+    954
+  ],
+  "offset_pairs_examined": 1876,
+  "cross_split_offset_pairs": 890,
+  "same_label_random_control_pairs": 200,
+  "flagged_offset_pairs": 2,
+  "candidate_families_crossing_splits": 2,
+  "test_images_in_provisional_families": 1,
+  "verified_recording_mapping_detected": false,
+  "original_test_accuracy": 0.9653,
+  "original_test_macro_f1": 0.9528,
+  "original_test_result_note": "Original image-level split results; NOT recalculated or independently verified here.",
+  "limitations": [
+    "Numeric image IDs are not acquisition identifiers.",
+    "Image similarity does not prove recording identity.",
+    "Targeted ID gaps were chosen after examining prior audit results.",
+    "A shared chart template or visual texture can yield high similarity for distinct recordings.",
+    "No model, threshold, manifest, or test score was updated by this follow-up."
+  ],
+  "recommended_next_action": "If provenance confirms that correlated captures cross splits: create versioned group-disjoint train/validation/test partitions and retrain all experiments from scratch. Otherwise, obtain recording metadata or an external independent test collection; report the limitation explicitly."
+}

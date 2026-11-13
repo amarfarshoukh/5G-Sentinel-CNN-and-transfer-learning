@@ -1,0 +1,14 @@
+{
+  "type": "EXPLORATORY_GROUP_AWARE_SENSITIVITY_NOT_CERTIFIED_SOURCE_INDEPENDENT",
+  "original_manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "proposed_manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "grouping_mode": "PROVISIONAL_VISUAL_FAMILIES",
+  "provisional_source_groups_unverified": true,
+  "source_independence_certified": false,
+  "visual_pair_crossings": 0,
+  "fixed_cnn_seed_from_original_selection": 2026,
+  "fixed_transfer_seed": 42,
+  "tensorflow_version": null,
+  "selection_data": "proposed validation only",
+  "proposed_test_status": "reused WALDO images, not an external blinded test"
+}

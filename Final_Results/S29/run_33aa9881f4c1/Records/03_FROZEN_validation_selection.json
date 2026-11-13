@@ -1,0 +1,33 @@
+{
+  "proposed_manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "original_manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "selection_only_on": "proposed validation partition",
+  "model_recipes_fixed_before_training": true,
+  "custom_cnn_seed": 2026,
+  "selected_mobilenet_stage": "MobileNetV2 fine-tuned",
+  "selection_stage_threshold": 0.5,
+  "threshold_grid": [
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75
+  ],
+  "thresholds": {
+    "Selected custom CNN": 0.4,
+    "MobileNetV2 frozen": 0.5,
+    "MobileNetV2 fine-tuned": 0.55
+  },
+  "checkpoint_sha256": {
+    "Selected custom CNN": "954e3fc5131806a41ed3e8ea4020cecc1dedac4ec2c851166032e2d748a1cf7f",
+    "MobileNetV2 frozen": "efb1ff4922b3c7ae54871043d6157f65553b934376d56dbdf3cef88268c61674",
+    "MobileNetV2 fine-tuned": "3c8772d577224b9d6934745e49c9a70b6636e3a069bcc0078d367461c199ea11"
+  },
+  "test_images_read_during_selection": false
+}

@@ -1,0 +1,7 @@
+WALDO provenance checklist (provider / source repository)
+1. Does each image ID correspond to an independent spectrum capture?
+2. Are images and images_v2 distinct sessions, re-exports, or overlapping image batches?
+3. Do IDs differing by 950/952 refer to the same capture or transformed image?
+4. Are session IDs, device IDs, collection timestamps or raw IQ file identifiers available?
+5. Can the provider supply an authoritative per-image recording/session mapping?
+6. Can we obtain a genuinely independent recording batch for external evaluation?

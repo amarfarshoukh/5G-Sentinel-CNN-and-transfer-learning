@@ -1,0 +1,15 @@
+{
+  "split_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "seed": 2026,
+  "stage": "frozen",
+  "recipe": {
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "epochs": 15,
+    "patience": 4,
+    "dropout": 0.25,
+    "seed": 42,
+    "imagenet_pretrained": true
+  },
+  "tensorflow_version": "2.19.0"
+}

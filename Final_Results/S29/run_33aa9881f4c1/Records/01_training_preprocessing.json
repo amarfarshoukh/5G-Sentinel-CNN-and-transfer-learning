@@ -1,0 +1,20 @@
+{
+  "proposed_manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "train_ids_sha256": "f69bb58f3b29d240da998992c4443590412f55493c9953fcbebfefcbbae47fa9",
+  "cnn_rgb_channel_mean": [
+    0.7080341577529907,
+    0.7653356790542603,
+    0.24900171160697937
+  ],
+  "cnn_rgb_channel_std": [
+    0.1348869800567627,
+    0.019673412665724754,
+    0.05834834277629852
+  ],
+  "train_only_class_weights": {
+    "0": 2.0431472081218276,
+    "1": 0.6620065789473685
+  },
+  "mobilenet_preprocessing": "raw RGB 0..255; internal Rescaling(1/127.5,offset=-1)",
+  "test_images_loaded_for_selection": false
+}

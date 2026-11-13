@@ -1,0 +1,8 @@
+condition,result
+Frozen manifest unchanged,True
+Previously confirmed exact pixel overlap,False
+Verified source-group overlap found,False
+Authoritative source groups available,False
+Suspected cross-split families (not proof),2
+Suspected-family test images (not proof),1
+Recording-level independence certified by this audit,False

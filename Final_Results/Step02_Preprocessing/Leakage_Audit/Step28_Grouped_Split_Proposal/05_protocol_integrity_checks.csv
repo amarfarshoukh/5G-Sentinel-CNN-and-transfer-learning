@@ -1,0 +1,8 @@
+check,result,interpretation
+Original manifest unchanged,True,Hard integrity condition
+Each image assigned exactly once,True,Hard integrity condition
+Proposed groups disjoint,True,Only relative to grouping rules
+Exact image hashes disjoint,True,Exact-image overlap is absent
+Both labels present in each split,True,Class coverage
+Authoritative recording/session mapping provided,False,Required to claim source-level independence
+External independent test set provided,False,Not established by a reshuffle of WALDO

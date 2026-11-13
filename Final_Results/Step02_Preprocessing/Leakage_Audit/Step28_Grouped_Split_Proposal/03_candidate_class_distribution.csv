@@ -1,0 +1,4 @@
+proposed_split,5G_absent,5G_present,total,positive_rate
+train,197,608,805,0.7552795031055901
+val,42,130,172,0.7558139534883721
+test,43,131,174,0.7528735632183908

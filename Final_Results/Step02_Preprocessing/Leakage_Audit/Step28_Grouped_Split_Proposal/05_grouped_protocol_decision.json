@@ -1,0 +1,42 @@
+{
+  "original_manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "proposed_manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "grouping_mode": "PROVISIONAL_VISUAL_FAMILIES",
+  "status": "PROVISIONAL SENSITIVITY-ANALYSIS SPLIT \u2014 NOT verified leakage correction",
+  "source_independence_certified": false,
+  "proposal_uses_previous_test_image_content_for_audit": true,
+  "images": 1151,
+  "group_count": 1148,
+  "groups_crossing_original_splits": 2,
+  "candidate_pairs_still_crossing_proposed_splits": 0,
+  "expanded_candidate_edges_original_same_and_cross_split": 3,
+  "new_split_counts": [
+    {
+      "split": "train",
+      "5G_absent": 197,
+      "5G_present": 608,
+      "total": 805,
+      "positive_rate": 0.7552795031055901
+    },
+    {
+      "split": "val",
+      "5G_absent": 42,
+      "5G_present": 130,
+      "total": 172,
+      "positive_rate": 0.7558139534883721
+    },
+    {
+      "split": "test",
+      "5G_absent": 43,
+      "5G_present": 131,
+      "total": 174,
+      "positive_rate": 0.7528735632183908
+    }
+  ],
+  "class_balance_selection_seed": 115,
+  "model_predictions_or_previous_test_metrics_used_for_split_selection": false,
+  "original_test_metrics_preserved": true,
+  "training_performed_by_step28": false,
+  "required_next_action": "Validate provenance; if corrected protocol justified, freeze it and retrain all models in a versioned run.",
+  "important_limitation": "Even group-disjointness under visually inferred groups does not establish independent recordings. An external holdout is stronger."
+}

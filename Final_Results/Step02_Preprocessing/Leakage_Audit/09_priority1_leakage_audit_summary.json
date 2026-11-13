@@ -1,0 +1,45 @@
+{
+  "split_manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "cross_split_pair_comparisons": 308459,
+  "perceptual_candidates": 49,
+  "ssim_pairs_inspected": 74,
+  "manual_source_metadata_required": true,
+  "findings": [
+    {
+      "check": "Frozen manifest integrity",
+      "status": "PASS",
+      "evidence": "SHA-256 unchanged=True; unique IDs=True; rows=1151",
+      "next_action": ""
+    },
+    {
+      "check": "Cross-split IDs",
+      "status": "PASS",
+      "evidence": "0 shared IDs across the three split pairs",
+      "next_action": ""
+    },
+    {
+      "check": "Exact cross-split RGB pixels",
+      "status": "PASS",
+      "evidence": "0 shared MD5-of-decoded-RGB pixel hashes across split pairs",
+      "next_action": "If nonzero, previously reported test estimates require a revised split and retraining."
+    },
+    {
+      "check": "Cross-split near-duplicate screen",
+      "status": "WARNING",
+      "evidence": "49 perceptual-threshold hits; 2 high-similarity pairs in 74 SSIM reviews; 0 additional pairs not SSIM-scored",
+      "next_action": "Review the contact sheet and candidate CSV; confirm origins before declaring leakage."
+    },
+    {
+      "check": "Recording/session-level split independence",
+      "status": "NOT VERIFIABLE",
+      "evidence": "No independently verified per-image recording/session identifiers supplied.",
+      "next_action": "Obtain source capture IDs from the dataset provider; complete the verified mapping only if defensible."
+    },
+    {
+      "check": "Train-fitted preprocessing integrity",
+      "status": "PASS",
+      "evidence": "6/6 automated checks passed; code review: class weights, channel statistics, resize comparison, and outlier screening use train only",
+      "next_action": "Maintain train-only fitting for all future experiments."
+    }
+  ]
+}

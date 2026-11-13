@@ -1,0 +1,16 @@
+{
+  "split_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "seed": 123,
+  "stage": "fine",
+  "recipe": {
+    "learning_rate": 1e-05,
+    "batch_size": 16,
+    "epochs": 10,
+    "patience": 4,
+    "last_backbone_layers": 30,
+    "batchnorm_trainable": false,
+    "seed": 42
+  },
+  "tensorflow_version": "2.19.0",
+  "frozen_sha256": "193c2b004eec0a3e4d830cabdfd0cbb6da38cfe8596a068f788897494c09fbbf"
+}

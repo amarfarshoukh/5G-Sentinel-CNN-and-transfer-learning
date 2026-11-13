@@ -1,0 +1,12 @@
+{
+  "proposed_manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "original_manifest_sha256": "5d80371432e86297a35d31ba13ca4b37e420c7a4b85afdc3d3e28ce0c709cbe1",
+  "selection_sha256": "a2144ea518976cf3ee31a58eb30b9ab2782045b1b3aa668094250f5c81299d42",
+  "test_evaluated_once": true,
+  "test_type": "previously audited WALDO images, NOT external unseen recordings",
+  "verified_recording_independence": false,
+  "claim": "Exploratory sensitivity to three detected visual-family constraints",
+  "no_posthoc_model_selection": true,
+  "n_test": 174,
+  "caveat": "Metrics across old and proposed splits are not paired causal evidence of leakage."
+}

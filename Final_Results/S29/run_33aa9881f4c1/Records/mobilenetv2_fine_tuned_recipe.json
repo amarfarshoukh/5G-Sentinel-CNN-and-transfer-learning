@@ -1,0 +1,16 @@
+{
+  "proposed_manifest_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "tensorflow_version": "2.19.0",
+  "stage": "mobilenetv2_fine_tuned",
+  "model_recipe": {
+    "learning_rate": 1e-05,
+    "batch_size": 16,
+    "epochs": 10,
+    "patience": 4,
+    "last_backbone_layers": 30,
+    "batchnorm_trainable": false,
+    "seed": 42,
+    "frozen_checkpoint_sha256": "efb1ff4922b3c7ae54871043d6157f65553b934376d56dbdf3cef88268c61674"
+  },
+  "kind": "mobilenet"
+}
