@@ -1,0 +1,10 @@
+{
+  "split_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "protocol_sha256": "25716d1c3a7f24c9798ec6afb419a1d09b2c5c60e6caf3cb9126a3995beeb28c",
+  "validation_summary_sha256": "255006364bf2a4ec1cbc4e858ac35b877a2d8e817364bd5abe79b3eadc85c268",
+  "selected_variant": "mild_noise",
+  "threshold": 0.5,
+  "validation_only": true,
+  "test_used_for_selection": false,
+  "note": "Only 3 seeds. No new test use; independent recording sources unavailable."
+}

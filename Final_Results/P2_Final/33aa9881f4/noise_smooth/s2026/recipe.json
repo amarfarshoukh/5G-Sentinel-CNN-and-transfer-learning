@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "25716d1c3a7f24c9798ec6afb419a1d09b2c5c60e6caf3cb9126a3995beeb28c",
+  "variant": "noise_smooth",
+  "settings": {
+    "label": "Noise + mild smoothing",
+    "learning_rate": 0.001,
+    "gaussian_noise": 0.03,
+    "smoothing": true
+  },
+  "seed": 2026
+}

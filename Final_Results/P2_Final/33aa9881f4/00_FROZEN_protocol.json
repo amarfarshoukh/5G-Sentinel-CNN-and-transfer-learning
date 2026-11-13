@@ -1,0 +1,34 @@
+{
+  "study": "Step 6.6 \u2014 two final validation-only experiments",
+  "split_sha256": "33aa9881f4c19742b5d9aec4f5cc41a2686227d5b98461c20e6c43cfa177da73",
+  "parent_selection_sha256": "fddaa725ff1ac19ea55b557e3546a5c919d7455a6d413aaf06ee86c8779b31c1",
+  "baseline_csv_sha256": "a8f3a7142a0e6e1b1bf4e02987ecd48256f8105abc86e8c62a3aacba0a96f704",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "classification_threshold": 0.5,
+  "recipes": {
+    "noise_low_lr": {
+      "label": "Noise + lower LR",
+      "learning_rate": 0.0003,
+      "gaussian_noise": 0.03,
+      "smoothing": false
+    },
+    "noise_smooth": {
+      "label": "Noise + mild smoothing",
+      "learning_rate": 0.001,
+      "gaussian_noise": 0.03,
+      "smoothing": true
+    }
+  },
+  "epochs": 30,
+  "patience": 6,
+  "batch_size": 16,
+  "smoothing": "training only: for 25% of images, 85% original + 15% local 3x3 average; reflect edges",
+  "selection": "mean validation macro-F1 +0.01, SD <= reference +0.015, no-5G recall >= reference -0.02",
+  "test_used": false,
+  "recording_independence_certified": false,
+  "tensorflow_version": "2.19.0"
+}
