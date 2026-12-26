@@ -16,3 +16,5 @@ models/
 checkpoints/Final_Results/**/Cache/
 *.npy
 *.keras
+
+/data/
